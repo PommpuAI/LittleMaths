@@ -1,0 +1,68 @@
+using Newtonsoft.Json.Linq;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+using LeanTweenNew;
+
+public class FillInTheBlankTemplate : BaseTemplate {
+    [SerializeField] private Transform   _sequenceRow;
+    [SerializeField] private GameObject  _filledCardPrefab;
+    [SerializeField] private GameObject  _blankCardPrefab;
+    [SerializeField] private Button[]    _optionButtons;
+    [SerializeField] private TMP_Text[]  _optionTexts;
+    [SerializeField] private TMP_Text    _feedbackText;
+
+    private FillInTheBlankData _data;
+    private TMP_Text _blankFillText;
+    private bool _answered;
+
+    protected override void OnPopulate(JToken data) {
+        _data     = data.ToObject<FillInTheBlankData>();
+        _answered = false;
+        if (_feedbackText != null) _feedbackText.text = string.Empty;
+
+        foreach (Transform child in _sequenceRow) Destroy(child.gameObject);
+
+        foreach (var val in _data.sequence) {
+            if (val.HasValue) {
+                var card = Instantiate(_filledCardPrefab, _sequenceRow);
+                BaseTemplate.EnableInstance(card);
+                var lbl  = card.GetComponentInChildren<TMP_Text>();
+                if (lbl != null) lbl.text = val.Value.ToString();
+            } else {
+                var blank = Instantiate(_blankCardPrefab, _sequenceRow);
+                BaseTemplate.EnableInstance(blank);
+                _blankFillText = blank.GetComponentInChildren<TMP_Text>();
+                if (_blankFillText != null) _blankFillText.text = "?";
+            }
+        }
+
+        for (int i = 0; i < _optionButtons.Length; i++) {
+            if (i < _data.options.Count) {
+                _optionTexts[i].text = _data.options[i];
+                _optionButtons[i].gameObject.SetActive(true);
+                string opt = _data.options[i];
+                _optionButtons[i].onClick.RemoveAllListeners();
+                _optionButtons[i].onClick.AddListener(() => CheckAnswer(opt));
+            } else {
+                _optionButtons[i].gameObject.SetActive(false);
+            }
+        }
+    }
+
+    private void CheckAnswer(string chosen) {
+        if (_answered) return;
+        if (int.TryParse(chosen, out int val) && val == _data.correctAnswer) {
+            _answered = true;
+            if (_blankFillText != null) {
+                _blankFillText.text = chosen;
+                LTHelper.PunchScale(_blankFillText.gameObject, Vector3.one * 0.3f, 0.3f);
+            }
+            if (_feedbackText != null) _feedbackText.text = "Correct!";
+            LeanTween.delayedCall(gameObject, 0.8f, () => Complete(true));
+        } else {
+            _wrongAnswers++;
+            if (_feedbackText != null) _feedbackText.text = "Try again!";
+        }
+    }
+}

@@ -1,0 +1,505 @@
+{
+  "version": "1.0.0",
+  "grades": [
+    { "gradeId": "PRE_K",        "label": "Pre-K",        "ageRange": "3-4" },
+    { "gradeId": "KINDERGARTEN", "label": "Kindergarten", "ageRange": "4-5" },
+    { "gradeId": "GRADE_1",      "label": "Grade 1",      "ageRange": "5-6" }
+  ],
+  "topics": [
+
+    {
+      "topicId": "t01_counting_1_5",
+      "title": "Counting 1–5",
+      "gradeId": "PRE_K",
+      "icon": "sprites/topics/counting_small.png",
+      "description": "Meet numbers 1 to 5 — see them, count them, name them!",
+      "accent": "#8E44E0",
+      "sources": [
+        {
+          "unitId": "unit_01",
+          "templateTypes": ["NUMBER_INTRO", "COUNT_AND_TAP", "DRAG_TO_COUNT", "MATCH_NUMBER_TO_GROUP", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t03_counting_6_10",
+      "title": "Counting 6–10",
+      "gradeId": "PRE_K",
+      "icon": "sprites/topics/counting_big.png",
+      "description": "Keep going — count all the way to 10!",
+      "accent": "#3DA43F",
+      "sources": [
+        {
+          "unitId": "unit_02",
+          "templateTypes": ["NUMBER_INTRO", "COUNT_AND_TAP", "DRAG_TO_COUNT", "MATCH_NUMBER_TO_GROUP", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t05_more_or_less",
+      "title": "More or Less",
+      "gradeId": "PRE_K",
+      "icon": "sprites/topics/compare.png",
+      "description": "Which group has more? Which has fewer? Put them in order!",
+      "accent": "#E85D9E",
+      "sources": [
+        {
+          "unitId": "unit_01",
+          "templateTypes": ["COMPARE_GROUPS", "NUMBER_ORDER", "NUMBER_LINE"]
+        },
+        {
+          "unitId": "unit_02",
+          "templateTypes": ["COMPARE_GROUPS", "NUMBER_ORDER", "NUMBER_LINE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t06_shapes_around_us",
+      "title": "Shapes Around Us",
+      "gradeId": "PRE_K",
+      "icon": "sprites/topics/shapes.png",
+      "description": "Meet circles, squares, triangles and more — then spot them everywhere!",
+      "accent": "#8E44E0",
+      "sources": [
+        {
+          "unitId": "unit_05",
+          "templateTypes": ["SHAPE_INTRO", "IDENTIFY_SHAPE", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t07_sorting",
+      "title": "Sorting & Matching",
+      "gradeId": "PRE_K",
+      "icon": "sprites/topics/sorting.png",
+      "description": "Sort things by color, size and kind — find what belongs together!",
+      "accent": "#12A28F",
+      "sources": [
+        {
+          "unitId": "unit_05",
+          "templateTypes": ["SORT_AND_CLASSIFY", "QUIZ_MULTIPLE_CHOICE"]
+        },
+        {
+          "unitId": "unit_06",
+          "templateTypes": ["SORT_AND_CLASSIFY"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t08_numbers_11_15",
+      "title": "Numbers 11–15",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/teens1.png",
+      "description": "Say hello to the teen numbers — count, match, order and quiz!",
+      "accent": "#2E7CD6",
+      "sources": [
+        {
+          "unitId": "unit_03",
+          "templateTypes": ["NUMBER_INTRO", "COUNT_AND_TAP", "DRAG_TO_COUNT", "MATCH_NUMBER_TO_GROUP", "NUMBER_ORDER", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t09_numbers_16_20",
+      "title": "Numbers 16–20",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/teens2.png",
+      "description": "Big teen numbers — all the way to 20!",
+      "accent": "#F07818",
+      "sources": [
+        {
+          "unitId": "unit_04",
+          "templateTypes": ["NUMBER_INTRO", "COUNT_AND_TAP", "DRAG_TO_COUNT", "MATCH_NUMBER_TO_GROUP", "NUMBER_ORDER", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t10_number_order",
+      "title": "Number Order",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/order.png",
+      "description": "What comes before? What comes after? Fill the gaps in the number chain!",
+      "accent": "#8E44E0",
+      "sources": [
+        {
+          "unitId": "unit_01",
+          "templateTypes": ["NUMBER_ORDER", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        },
+        {
+          "unitId": "unit_02",
+          "templateTypes": ["NUMBER_ORDER", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        },
+        {
+          "unitId": "unit_03",
+          "templateTypes": ["NUMBER_ORDER", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        },
+        {
+          "unitId": "unit_04",
+          "templateTypes": ["NUMBER_ORDER", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t11_number_line",
+      "title": "Number Line Hops",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/numberline.png",
+      "description": "Hop forward and back along the number line — and fill the missing stops!",
+      "accent": "#2E7CD6",
+      "sources": [
+        {
+          "unitId": "unit_01",
+          "templateTypes": ["NUMBER_LINE", "FILL_IN_THE_BLANK"]
+        },
+        {
+          "unitId": "unit_02",
+          "templateTypes": ["NUMBER_LINE", "FILL_IN_THE_BLANK"]
+        },
+        {
+          "unitId": "unit_03",
+          "templateTypes": ["NUMBER_LINE", "FILL_IN_THE_BLANK"]
+        },
+        {
+          "unitId": "unit_04",
+          "templateTypes": ["NUMBER_LINE", "FILL_IN_THE_BLANK"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t12_match_numbers",
+      "title": "Match Numbers to Groups",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/match.png",
+      "description": "Count the objects, drag and match — connect every number to its group!",
+      "accent": "#3DA43F",
+      "sources": [
+        {
+          "unitId": "unit_01",
+          "templateTypes": ["MATCH_NUMBER_TO_GROUP", "COUNT_AND_TAP", "DRAG_TO_COUNT"]
+        },
+        {
+          "unitId": "unit_02",
+          "templateTypes": ["MATCH_NUMBER_TO_GROUP", "COUNT_AND_TAP", "DRAG_TO_COUNT"]
+        },
+        {
+          "unitId": "unit_03",
+          "templateTypes": ["MATCH_NUMBER_TO_GROUP", "COUNT_AND_TAP", "DRAG_TO_COUNT"]
+        },
+        {
+          "unitId": "unit_04",
+          "templateTypes": ["MATCH_NUMBER_TO_GROUP", "COUNT_AND_TAP", "DRAG_TO_COUNT"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t13_compare_to_20",
+      "title": "Compare Numbers to 20",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/compare2.png",
+      "description": "More, fewer or equal — compare and order numbers up to 20!",
+      "accent": "#F07818",
+      "sources": [
+        {
+          "unitId": "unit_01",
+          "templateTypes": ["COMPARE_GROUPS", "NUMBER_ORDER"]
+        },
+        {
+          "unitId": "unit_02",
+          "templateTypes": ["COMPARE_GROUPS", "NUMBER_ORDER"]
+        },
+        {
+          "unitId": "unit_03",
+          "templateTypes": ["COMPARE_GROUPS", "NUMBER_ORDER", "QUIZ_MULTIPLE_CHOICE"]
+        },
+        {
+          "unitId": "unit_04",
+          "templateTypes": ["COMPARE_GROUPS", "NUMBER_ORDER", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t14_shape_quiz",
+      "title": "Shape Challenge",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/shapequiz.png",
+      "description": "Identify shapes, sort them and take the big shape quiz!",
+      "accent": "#E85D9E",
+      "sources": [
+        {
+          "unitId": "unit_05",
+          "templateTypes": ["IDENTIFY_SHAPE", "SORT_AND_CLASSIFY", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t15_addition_5",
+      "title": "Addition up to 5",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/add5.png",
+      "description": "Count groups, then put them together — your very first sums!",
+      "accent": "#12A28F",
+      "sources": [
+        {
+          "unitId": "unit_01",
+          "templateTypes": ["COUNT_AND_TAP", "DRAG_TO_COUNT"]
+        },
+        {
+          "unitId": "unit_07",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t16_addition_10",
+      "title": "Addition up to 10",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/add10.png",
+      "description": "Start with 5, build to 10 — add on the line and with pictures!",
+      "accent": "#8E44E0",
+      "sources": [
+        {
+          "unitId": "unit_07",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE"]
+        },
+        {
+          "unitId": "unit_08",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t17_subtraction_5",
+      "title": "Subtraction up to 5",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/sub5.png",
+      "description": "Count a group, take some away — see what is left!",
+      "accent": "#2E7CD6",
+      "sources": [
+        {
+          "unitId": "unit_01",
+          "templateTypes": ["COUNT_AND_TAP", "DRAG_TO_COUNT"]
+        },
+        {
+          "unitId": "unit_11",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t18_subtraction_10",
+      "title": "Subtraction up to 10",
+      "gradeId": "KINDERGARTEN",
+      "icon": "sprites/topics/sub10.png",
+      "description": "Build on subtraction with 5, then subtract up to 10 on the number line!",
+      "accent": "#F07818",
+      "sources": [
+        {
+          "unitId": "unit_11",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE"]
+        },
+        {
+          "unitId": "unit_12",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t19_numbers_21_30",
+      "title": "Numbers 21–30",
+      "gradeId": "GRADE_1",
+      "icon": "sprites/topics/n2130.png",
+      "description": "Big numbers — count, match, compare and order from 21 to 30!",
+      "accent": "#8E44E0",
+      "sources": [
+        {
+          "unitId": "unit_15",
+          "templateTypes": ["NUMBER_INTRO", "COUNT_AND_TAP", "DRAG_TO_COUNT", "MATCH_NUMBER_TO_GROUP", "NUMBER_ORDER", "COMPARE_GROUPS", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t20_numbers_31_40",
+      "title": "Numbers 31–40",
+      "gradeId": "GRADE_1",
+      "icon": "sprites/topics/n3140.png",
+      "description": "Keep counting — all the ways to understand 31 to 40!",
+      "accent": "#2E7CD6",
+      "sources": [
+        {
+          "unitId": "unit_16",
+          "templateTypes": ["NUMBER_INTRO", "COUNT_AND_TAP", "DRAG_TO_COUNT", "MATCH_NUMBER_TO_GROUP", "NUMBER_ORDER", "COMPARE_GROUPS", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t21_numbers_41_50",
+      "title": "Numbers 41–50",
+      "gradeId": "GRADE_1",
+      "icon": "sprites/topics/n4150.png",
+      "description": "All the way to 50 — the full toolkit of counting activities!",
+      "accent": "#3DA43F",
+      "sources": [
+        {
+          "unitId": "unit_17",
+          "templateTypes": ["NUMBER_INTRO", "COUNT_AND_TAP", "DRAG_TO_COUNT", "MATCH_NUMBER_TO_GROUP", "NUMBER_ORDER", "COMPARE_GROUPS", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t22_addition_15",
+      "title": "Addition up to 15",
+      "gradeId": "GRADE_1",
+      "icon": "sprites/topics/add15.png",
+      "description": "Build from 10 to 15 — add visually, on the number line, then quiz!",
+      "accent": "#F07818",
+      "sources": [
+        {
+          "unitId": "unit_07",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE"]
+        },
+        {
+          "unitId": "unit_08",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE"]
+        },
+        {
+          "unitId": "unit_09",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t23_addition_20",
+      "title": "Addition up to 20",
+      "gradeId": "GRADE_1",
+      "icon": "sprites/topics/add20.png",
+      "description": "Bridge from 15 to 20 — add bigger sums with pictures and the number line!",
+      "accent": "#E85D9E",
+      "sources": [
+        {
+          "unitId": "unit_09",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE"]
+        },
+        {
+          "unitId": "unit_10",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t24_subtraction_15",
+      "title": "Subtraction up to 15",
+      "gradeId": "GRADE_1",
+      "icon": "sprites/topics/sub15.png",
+      "description": "Take away up to 15 — build from smaller sums to bigger differences!",
+      "accent": "#12A28F",
+      "sources": [
+        {
+          "unitId": "unit_11",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE"]
+        },
+        {
+          "unitId": "unit_12",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE"]
+        },
+        {
+          "unitId": "unit_13",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t25_subtraction_20",
+      "title": "Subtraction up to 20",
+      "gradeId": "GRADE_1",
+      "icon": "sprites/topics/sub20.png",
+      "description": "Master subtraction up to 20 — bridge from 15 and finish with a quiz!",
+      "accent": "#8E44E0",
+      "sources": [
+        {
+          "unitId": "unit_13",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE"]
+        },
+        {
+          "unitId": "unit_14",
+          "templateTypes": ["ADDITION_VISUAL", "NUMBER_LINE", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t26_patterns",
+      "title": "Patterns & Skip Counting",
+      "gradeId": "GRADE_1",
+      "icon": "sprites/topics/patterns.png",
+      "description": "Find what comes next — fill patterns, order sequences and spot the rule!",
+      "accent": "#2E7CD6",
+      "sources": [
+        {
+          "unitId": "unit_20",
+          "templateTypes": ["NUMBER_ORDER", "FILL_IN_THE_BLANK", "COMPARE_GROUPS", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t27_big_review",
+      "title": "Big Review Challenge",
+      "gradeId": "GRADE_1",
+      "icon": "sprites/topics/review.png",
+      "description": "Mix of counting, comparing, ordering and more — show what you know!",
+      "accent": "#F07818",
+      "sources": [
+        {
+          "unitId": "unit_18",
+          "templateTypes": ["NUMBER_INTRO", "COUNT_AND_TAP", "DRAG_TO_COUNT", "MATCH_NUMBER_TO_GROUP", "COMPARE_GROUPS", "NUMBER_ORDER", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        },
+        {
+          "unitId": "unit_19",
+          "templateTypes": ["NUMBER_INTRO", "COUNT_AND_TAP", "DRAG_TO_COUNT", "MATCH_NUMBER_TO_GROUP", "COMPARE_GROUPS", "NUMBER_ORDER", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    },
+
+    {
+      "topicId": "t28_grand_quiz",
+      "title": "Grand Champion Quiz",
+      "gradeId": "GRADE_1",
+      "icon": "sprites/topics/trophy.png",
+      "description": "The final challenge — compare, sequence and quiz across everything you learned!",
+      "accent": "#E6A817",
+      "sources": [
+        {
+          "unitId": "unit_21",
+          "templateTypes": ["COMPARE_GROUPS", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        },
+        {
+          "unitId": "unit_22",
+          "templateTypes": ["COMPARE_GROUPS", "FILL_IN_THE_BLANK", "QUIZ_MULTIPLE_CHOICE"]
+        }
+      ]
+    }
+
+  ]
+}

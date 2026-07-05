@@ -1,0 +1,81 @@
+using System.Collections.Generic;
+using System.Linq;
+using Newtonsoft.Json.Linq;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+using LeanTweenNew;
+
+public class IdentifyShapeTemplate : BaseTemplate {
+    [SerializeField] private TMP_Text        _questionText;
+    [SerializeField] private GridLayoutGroup _grid;
+    [SerializeField] private GameObject      _tapCardPrefab;
+    [SerializeField] private Button          _checkButton;
+    [SerializeField] private TMP_Text        _feedbackText;
+
+    private IdentifyShapeData _data;
+    private HashSet<int>      _selectedIndices = new();
+    private List<TapCard>     _cards = new();
+
+    protected override void OnPopulate(JToken data) {
+        _data = data.ToObject<IdentifyShapeData>();
+        _selectedIndices.Clear();
+        _cards.Clear();
+        _questionText.text = _data.question;
+        if (_feedbackText != null) _feedbackText.text = string.Empty;
+
+        foreach (Transform child in _grid.transform) Destroy(child.gameObject);
+
+        for (int i = 0; i < _data.shapesToShow.Count; i++) {
+            var item = _data.shapesToShow[i];
+            var card = Instantiate(_tapCardPrefab, _grid.transform);
+            BaseTemplate.EnableInstance(card);
+            var tc   = card.GetComponent<TapCard>();
+            _cards.Add(tc);
+            if (tc == null) {
+                Debug.LogError("IdentifyShapeTemplate: TapCard component missing on tap card prefab; skipping card wiring.");
+                continue;
+            }
+            SpriteLoader.Load(item.sprite, s => { if (tc != null) tc.SetSprite(s); });
+            int captured = i;
+            tc.OnTap += () => ToggleSelect(captured);
+        }
+
+        _checkButton.onClick.RemoveAllListeners();
+        _checkButton.onClick.AddListener(CheckAnswer);
+    }
+
+    private void ToggleSelect(int idx) {
+        if (_selectedIndices.Contains(idx)) { _selectedIndices.Remove(idx); _cards[idx].Deselect(); }
+        else                                { _selectedIndices.Add(idx);    _cards[idx].Select();   }
+    }
+
+    private void CheckAnswer() {
+        bool allTargetsSelected = _data.shapesToShow
+            .Select((item, i) => (item, i))
+            .Where(x => x.item.isTarget)
+            .All(x => _selectedIndices.Contains(x.i));
+        bool noWrongSelected = _data.shapesToShow
+            .Select((item, i) => (item, i))
+            .Where(x => !x.item.isTarget)
+            .All(x => !_selectedIndices.Contains(x.i));
+
+        bool correct = allTargetsSelected && noWrongSelected;
+        if (correct) {
+            if (_feedbackText != null) _feedbackText.text = "Great job!";
+            _checkButton.interactable = false;
+            LeanTween.delayedCall(gameObject, 1f, () => Complete(true));
+        } else {
+            _wrongAnswers++;
+            if (_feedbackText != null) _feedbackText.text = "Try again!";
+        }
+    }
+
+    protected override int CalculateStars(bool allCorrect) {
+        if (!allCorrect) return 0;
+        int max = _meta != null ? _meta.starsAvailable : 3;
+        if (_wrongAnswers == 0) return max;
+        if (_wrongAnswers == 1) return Mathf.Max(1, max - 1);
+        return 1;
+    }
+}

@@ -1,0 +1,567 @@
+{
+  "bg/open_box": {
+    "prompt": "cute cartoon open empty cardboard box seen from front, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "buckets/blue_bucket": {
+    "prompt": "glossy cartoon blue toy bucket basket, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/brown_bucket": {
+    "prompt": "glossy cartoon brown toy bucket basket, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/circle_bucket": {
+    "prompt": "glossy cartoon gray toy bucket with a white circle symbol printed on the front, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/diamond_bucket": {
+    "prompt": "glossy cartoon gray toy bucket with a white diamond symbol printed on the front, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/green_bucket": {
+    "prompt": "glossy cartoon green toy bucket basket, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/hexagon_bucket": {
+    "prompt": "glossy cartoon gray toy bucket with a white hexagon symbol printed on the front, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/large_bucket": {
+    "prompt": "glossy cartoon gray toy bucket basket, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/medium_bucket": {
+    "copyFrom": "buckets/large_bucket",
+    "scale": 0.78
+  },
+  "buckets/orange_bucket": {
+    "prompt": "glossy cartoon orange toy bucket basket, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/oval_bucket": {
+    "prompt": "glossy cartoon gray toy bucket with a white oval symbol printed on the front, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/pentagon_bucket": {
+    "prompt": "glossy cartoon gray toy bucket with a white pentagon symbol printed on the front, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/pink_bucket": {
+    "prompt": "glossy cartoon pink toy bucket basket, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/purple_bucket": {
+    "prompt": "glossy cartoon purple toy bucket basket, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/rectangle_bucket": {
+    "prompt": "glossy cartoon gray toy bucket with a white rectangle symbol printed on the front, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/red_bucket": {
+    "prompt": "glossy cartoon red toy bucket basket, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/small_bucket": {
+    "copyFrom": "buckets/large_bucket",
+    "scale": 0.55
+  },
+  "buckets/square_bucket": {
+    "prompt": "glossy cartoon gray toy bucket with a white square symbol printed on the front, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/star_bucket": {
+    "prompt": "glossy cartoon gray toy bucket with a white star symbol printed on the front, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/triangle_bucket": {
+    "prompt": "glossy cartoon gray toy bucket with a white triangle symbol printed on the front, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "buckets/yellow_bucket": {
+    "prompt": "glossy cartoon yellow toy bucket basket, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "characters/frog": {
+    "prompt": "adorable cartoon cute green frog sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/acrobat": {
+    "prompt": "adorable cartoon happy circus acrobat kid with arms up, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/airplane": {
+    "prompt": "cute cartoon cartoon passenger airplane, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/anchor": {
+    "prompt": "cute cartoon navy blue ship anchor, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/asteroid": {
+    "prompt": "cute cartoon gray space asteroid with craters, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/ball_brown": {
+    "prompt": "glossy cartoon brown bouncy ball with highlight, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/ball_green": {
+    "prompt": "glossy cartoon green bouncy ball with highlight, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/ball_orange": {
+    "prompt": "glossy cartoon orange bouncy ball with highlight, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/ball_purple": {
+    "prompt": "glossy cartoon purple bouncy ball with highlight, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/bear_large": {
+    "prompt": "adorable cartoon brown teddy bear cub sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/bear_medium": {
+    "copyFrom": "objects/bear_large",
+    "scale": 0.78
+  },
+  "objects/bear_small": {
+    "copyFrom": "objects/bear_large",
+    "scale": 0.55
+  },
+  "objects/bee": {
+    "prompt": "adorable cartoon chubby bumblebee flying, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/bicycle": {
+    "prompt": "cute cartoon red kids bicycle, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/block_brown": {
+    "prompt": "glossy cartoon brown toy building block cube, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/block_green": {
+    "prompt": "glossy cartoon green toy building block cube, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/block_orange": {
+    "prompt": "glossy cartoon orange toy building block cube, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/block_pink": {
+    "prompt": "glossy cartoon pink toy building block cube, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/block_purple": {
+    "prompt": "glossy cartoon purple toy building block cube, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/block_red": {
+    "prompt": "glossy cartoon red toy building block cube, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/block_yellow": {
+    "prompt": "glossy cartoon yellow toy building block cube, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/boat": {
+    "prompt": "cute cartoon small sailboat with red sail, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/brachiosaurus": {
+    "prompt": "adorable cartoon baby brachiosaurus long neck dinosaur, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/bus": {
+    "prompt": "cute cartoon yellow school bus, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/butterfly": {
+    "prompt": "adorable cartoon butterfly with purple and pink wings, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/cake": {
+    "prompt": "cute cartoon pink birthday cake with candle, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/castle": {
+    "prompt": "cute cartoon fairy tale castle with red roofs, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/cat_large": {
+    "prompt": "adorable cartoon gray and white kitten sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/cat_medium": {
+    "copyFrom": "objects/cat_large",
+    "scale": 0.78
+  },
+  "objects/cat_small": {
+    "copyFrom": "objects/cat_large",
+    "scale": 0.55
+  },
+  "objects/chicken": {
+    "prompt": "adorable cartoon baby chick standing, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/clown": {
+    "prompt": "adorable cartoon friendly circus clown with red nose, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/comet": {
+    "prompt": "cute cartoon golden comet with glowing tail, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/cone": {
+    "prompt": "cute cartoon orange traffic cone, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/cookie": {
+    "prompt": "cute cartoon chocolate chip cookie, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/cow": {
+    "prompt": "adorable cartoon baby cow sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/crab": {
+    "prompt": "adorable cartoon red baby crab with claws, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/cupcake": {
+    "prompt": "cute cartoon cupcake with pink frosting and cherry, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/deer": {
+    "prompt": "adorable cartoon baby deer fawn sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/dog_large": {
+    "prompt": "adorable cartoon brown and white puppy sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/dog_medium": {
+    "copyFrom": "objects/dog_large",
+    "scale": 0.78
+  },
+  "objects/dog_small": {
+    "copyFrom": "objects/dog_large",
+    "scale": 0.55
+  },
+  "objects/dolphin": {
+    "prompt": "adorable cartoon baby dolphin jumping, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/donut": {
+    "prompt": "cute cartoon donut with pink frosting and sprinkles, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/door": {
+    "prompt": "cute cartoon wooden door with golden knob, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/dragon": {
+    "prompt": "adorable cartoon baby green dragon with tiny wings, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/egg": {
+    "prompt": "cute cartoon white egg, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/elephant": {
+    "prompt": "adorable cartoon baby elephant sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/elephant_large": {
+    "prompt": "adorable cartoon baby elephant sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/elephant_medium": {
+    "copyFrom": "objects/elephant_large",
+    "scale": 0.78
+  },
+  "objects/elephant_small": {
+    "copyFrom": "objects/elephant_large",
+    "scale": 0.55
+  },
+  "objects/fish": {
+    "prompt": "adorable cartoon cute goldfish swimming, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/flower": {
+    "prompt": "adorable cartoon {color} flower with green stem, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/flower_brown": {
+    "prompt": "glossy cartoon brown flower with green stem, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/flower_green": {
+    "prompt": "glossy cartoon green flower with green stem, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/flower_orange": {
+    "prompt": "glossy cartoon orange flower with green stem, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/flower_purple": {
+    "prompt": "glossy cartoon purple flower with green stem, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/fox": {
+    "prompt": "adorable cartoon baby fox sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/gem": {
+    "prompt": "adorable cartoon sparkling {color} gemstone crystal, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/gem_blue": {
+    "prompt": "glossy cartoon sparkling blue gemstone crystal, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/gem_brown": {
+    "prompt": "glossy cartoon sparkling brown gemstone crystal, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/gem_pink": {
+    "prompt": "glossy cartoon sparkling pink gemstone crystal, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/gem_purple": {
+    "prompt": "glossy cartoon sparkling purple gemstone crystal, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/gem_yellow": {
+    "prompt": "glossy cartoon sparkling yellow gemstone crystal, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/giraffe": {
+    "prompt": "adorable cartoon baby giraffe sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/heart": {
+    "prompt": "adorable cartoon glossy {color} heart, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/heart_blue": {
+    "prompt": "glossy cartoon glossy blue heart, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/heart_brown": {
+    "prompt": "glossy cartoon glossy brown heart, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/heart_pink": {
+    "prompt": "glossy cartoon glossy pink heart, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/heart_purple": {
+    "prompt": "glossy cartoon glossy purple heart, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/heart_yellow": {
+    "prompt": "glossy cartoon glossy yellow heart, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "objects/honeycomb": {
+    "prompt": "cute cartoon golden honeycomb piece, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/house": {
+    "prompt": "cute cartoon cozy little house with red roof, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/jellyfish": {
+    "prompt": "adorable cartoon pink baby jellyfish, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/juggler": {
+    "prompt": "adorable cartoon circus juggler juggling three colorful balls, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/knight": {
+    "prompt": "adorable cartoon brave little knight in silver armor, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/ladybug": {
+    "prompt": "adorable cartoon red ladybug with black dots, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/lighthouse": {
+    "prompt": "cute cartoon red and white striped lighthouse, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/lion": {
+    "prompt": "adorable cartoon baby lion cub sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/monkey": {
+    "prompt": "adorable cartoon baby monkey sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/mouse_large": {
+    "prompt": "adorable cartoon gray baby mouse sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/mouse_medium": {
+    "copyFrom": "objects/mouse_large",
+    "scale": 0.78
+  },
+  "objects/mouse_small": {
+    "copyFrom": "objects/mouse_large",
+    "scale": 0.55
+  },
+  "objects/muffin": {
+    "prompt": "cute cartoon chocolate chip muffin, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/octopus": {
+    "prompt": "adorable cartoon purple baby octopus, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/owl": {
+    "prompt": "adorable cartoon baby owl perched, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/parrot": {
+    "prompt": "adorable cartoon colorful baby parrot perched, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/pig": {
+    "prompt": "adorable cartoon baby piglet sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/pirate": {
+    "prompt": "adorable cartoon friendly kid pirate with red bandana and eyepatch, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/planet": {
+    "prompt": "cute cartoon purple planet with golden ring, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/princess": {
+    "prompt": "adorable cartoon little princess with golden crown, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/pterodactyl": {
+    "prompt": "adorable cartoon baby pterodactyl flying dinosaur, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/rabbit": {
+    "prompt": "adorable cartoon baby bunny rabbit sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/rabbit_large": {
+    "prompt": "adorable cartoon baby bunny rabbit sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/rabbit_medium": {
+    "copyFrom": "objects/rabbit_large",
+    "scale": 0.78
+  },
+  "objects/rabbit_small": {
+    "copyFrom": "objects/rabbit_large",
+    "scale": 0.55
+  },
+  "objects/rocket": {
+    "prompt": "cute cartoon red and white space rocket, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/seal": {
+    "prompt": "adorable cartoon baby seal pup, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/shark": {
+    "prompt": "adorable cartoon friendly baby shark, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/shell": {
+    "prompt": "cute cartoon pink seashell, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/ship": {
+    "prompt": "cute cartoon cartoon cruise ship, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/snail": {
+    "prompt": "adorable cartoon cute snail with orange spiral shell, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/squirrel": {
+    "prompt": "adorable cartoon baby squirrel with fluffy tail, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/star": {
+    "prompt": "adorable cartoon glossy {color} star with smiling face, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/star_brown": {
+    "prompt": "adorable cartoon glossy brown star with smiling face, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/star_green": {
+    "prompt": "adorable cartoon glossy green star with smiling face, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/star_orange": {
+    "prompt": "adorable cartoon glossy orange star with smiling face, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/star_pink": {
+    "prompt": "adorable cartoon glossy pink star with smiling face, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/star_purple": {
+    "prompt": "adorable cartoon glossy purple star with smiling face, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/star_red": {
+    "prompt": "adorable cartoon glossy red star with smiling face, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/star_yellow": {
+    "prompt": "adorable cartoon glossy yellow star with smiling face, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/starfish": {
+    "prompt": "adorable cartoon orange smiling starfish, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/stegosaurus": {
+    "prompt": "adorable cartoon baby stegosaurus with orange back plates, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/taxi": {
+    "prompt": "cute cartoon yellow taxi cab, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/tiger": {
+    "prompt": "adorable cartoon baby tiger cub sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/train": {
+    "prompt": "cute cartoon blue toy train engine, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/treasure": {
+    "prompt": "cute cartoon open treasure chest full of gold coins, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/trex": {
+    "prompt": "adorable cartoon baby green T-rex dinosaur, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/triceratops": {
+    "prompt": "adorable cartoon baby triceratops dinosaur, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/wave": {
+    "prompt": "cute cartoon ocean wave curling, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/whale": {
+    "prompt": "adorable cartoon baby blue whale, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/window": {
+    "prompt": "cute cartoon wooden window frame with blue sky, children's picture book illustration, soft airbrush shading, smooth gradients, clean thick outlines, bright cheerful colors, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/wizard": {
+    "prompt": "adorable cartoon friendly wizard with purple pointed hat and white beard, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "objects/zebra": {
+    "prompt": "adorable cartoon baby zebra sitting, children's picture book illustration, big glossy expressive eyes, soft airbrush shading, smooth gradients, clean thick outlines, friendly smiling, full body, centered, isolated on transparent background, no text, no watermark, sticker style"
+  },
+  "shapes/circle": {
+    "prompt": "glossy cartoon red circle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/circle_blue": {
+    "prompt": "glossy cartoon blue circle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/circle_green": {
+    "prompt": "glossy cartoon green circle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/circle_red": {
+    "prompt": "glossy cartoon red circle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/circle_small": {
+    "copyFrom": "shapes/circle",
+    "scale": 0.8
+  },
+  "shapes/circle_yellow": {
+    "prompt": "glossy cartoon yellow circle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/diamond": {
+    "prompt": "glossy cartoon pink diamond geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/diamond_blue": {
+    "prompt": "glossy cartoon blue diamond geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/diamond_green": {
+    "prompt": "glossy cartoon green diamond geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/diamond_red": {
+    "prompt": "glossy cartoon red diamond geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/diamond_small": {
+    "copyFrom": "shapes/diamond",
+    "scale": 0.8
+  },
+  "shapes/diamond_yellow": {
+    "prompt": "glossy cartoon yellow diamond geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/heart": {
+    "prompt": "glossy cartoon red heart geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/hexagon": {
+    "prompt": "glossy cartoon purple hexagon geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/hexagon_small": {
+    "copyFrom": "shapes/hexagon",
+    "scale": 0.8
+  },
+  "shapes/oval": {
+    "prompt": "glossy cartoon purple oval geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/oval_green": {
+    "prompt": "glossy cartoon green oval geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/oval_yellow": {
+    "prompt": "glossy cartoon yellow oval geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/pentagon": {
+    "prompt": "glossy cartoon orange pentagon geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/pentagon_small": {
+    "copyFrom": "shapes/pentagon",
+    "scale": 0.8
+  },
+  "shapes/rectangle": {
+    "prompt": "glossy cartoon green rectangle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/rectangle_blue": {
+    "prompt": "glossy cartoon blue rectangle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/rectangle_green": {
+    "prompt": "glossy cartoon green rectangle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/rectangle_small": {
+    "copyFrom": "shapes/rectangle",
+    "scale": 0.8
+  },
+  "shapes/rectangle_yellow": {
+    "prompt": "glossy cartoon yellow rectangle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/square": {
+    "prompt": "glossy cartoon blue square geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/square_blue": {
+    "prompt": "glossy cartoon blue square geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/square_green": {
+    "prompt": "glossy cartoon green square geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/square_red": {
+    "prompt": "glossy cartoon red square geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/square_small": {
+    "copyFrom": "shapes/square",
+    "scale": 0.8
+  },
+  "shapes/star": {
+    "prompt": "glossy cartoon yellow star geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/star_small": {
+    "copyFrom": "shapes/star",
+    "scale": 0.8
+  },
+  "shapes/triangle": {
+    "prompt": "glossy cartoon yellow triangle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/triangle_blue": {
+    "prompt": "glossy cartoon blue triangle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/triangle_green": {
+    "prompt": "glossy cartoon green triangle geometric shape, soft 3D look with gentle highlight and shadow, clean thick outline, vibrant flat color, centered, isolated on transparent background, no text, sticker style"
+  },
+  "shapes/triangle_small": {
+    "copyFrom": "shapes/triangle",
+    "scale": 0.8
+  }
+}

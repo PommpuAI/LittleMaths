@@ -1,0 +1,81 @@
+using Newtonsoft.Json.Linq;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+using LeanTweenNew;
+
+public class AdditionVisualTemplate : BaseTemplate {
+    [SerializeField] private Transform   _groupAContainer;
+    [SerializeField] private Transform   _groupBContainer;
+    [SerializeField] private Transform   _mergeTarget;
+    [SerializeField] private GameObject  _objectItemPrefab;
+    [SerializeField] private TMP_Text    _equationText;
+    [SerializeField] private Button[]    _answerButtons;
+    [SerializeField] private TMP_Text[]  _answerTexts;
+
+    private AdditionVisualData _data;
+    private bool _answered;
+
+    protected override void OnPopulate(JToken data) {
+        _data     = data.ToObject<AdditionVisualData>();
+        _answered = false;
+
+        foreach (Transform child in _groupAContainer) Destroy(child.gameObject);
+        foreach (Transform child in _groupBContainer) Destroy(child.gameObject);
+
+        SpawnGroup(_groupAContainer, _data.groupA);
+        SpawnGroup(_groupBContainer, _data.groupB);
+
+        _equationText.text = _data.showEquation ? _data.equation : _data.question;
+
+        for (int i = 0; i < _answerButtons.Length; i++) {
+            if (i < _data.options.Count) {
+                _answerTexts[i].text = _data.options[i];
+                _answerButtons[i].gameObject.SetActive(true);
+                string opt = _data.options[i];
+                _answerButtons[i].onClick.RemoveAllListeners();
+                _answerButtons[i].onClick.AddListener(() => HandleAnswer(opt));
+            } else {
+                _answerButtons[i].gameObject.SetActive(false);
+            }
+        }
+    }
+
+    private void SpawnGroup(Transform container, GroupVisual g) {
+        for (int i = 0; i < g.count; i++) {
+            var go  = Instantiate(_objectItemPrefab, container);
+            BaseTemplate.EnableInstance(go);
+            var img = go.GetComponent<Image>();
+            SpriteLoader.Load(g.sprite, s => { if (img != null) img.sprite = s; });
+
+            go.transform.localScale = Vector3.zero;
+            int captured = i;
+            LeanTween.delayedCall(gameObject, captured * 0.1f, () =>
+                LeanTween.scale(go, Vector3.one, 0.25f).setEase(LeanTweenType.easeOutBack));
+        }
+    }
+
+    private void HandleAnswer(string chosen) {
+        if (_answered) return;
+        bool correct = int.TryParse(chosen, out int val) && val == _data.correctAnswer;
+        if (correct) {
+            _answered = true;
+            foreach (var btn in _answerButtons) btn.interactable = false;
+            AnimateMerge();
+            LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
+        } else {
+            _wrongAnswers++;
+        }
+    }
+
+    private void AnimateMerge() {
+        if (_mergeTarget == null) return;
+        Vector3 target = _mergeTarget.position;
+        foreach (Transform t in _groupBContainer) {
+            var captured = t.gameObject;
+            LeanTween.move(captured, target, 0.4f)
+                .setEase(LeanTweenType.easeInBack)
+                .setOnComplete(() => captured.SetActive(false));
+        }
+    }
+}
