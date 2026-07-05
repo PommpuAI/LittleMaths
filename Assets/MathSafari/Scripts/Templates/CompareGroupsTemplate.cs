@@ -10,6 +10,8 @@ public class CompareGroupsTemplate : BaseTemplate {
 
     private bool _interactable = true;
 
+    protected override string GetVoicePrompt() => _questionText?.text;
+
     protected override void OnPopulate(JToken data) {
         var d = data.ToObject<CompareGroupsData>();
         _interactable = true;
@@ -30,7 +32,7 @@ public class CompareGroupsTemplate : BaseTemplate {
             (tapped == "A" ? _panelA : _panelB).AnimateCorrect();
             LeanTween.delayedCall(gameObject, 1f, () => Complete(true));
         } else {
-            _wrongAnswers++;
+            RecordWrong();
             (tapped == "A" ? _panelA : _panelB).AnimateWrong();
             LeanTween.delayedCall(gameObject, 0.6f, () => _interactable = true);
         }

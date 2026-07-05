@@ -54,7 +54,8 @@ public class ProgressManager : MonoBehaviour {
 
     /// <summary>Full completion record — preferred entry point.</summary>
     public void RecordCompletion(ActivityData activity, string unitId, int stars,
-                                 int wrongAnswers = 0, float durationSeconds = 0f) {
+                                 int wrongAnswers = 0, float durationSeconds = 0f,
+                                 string topicId = null) {
         string now = DateTime.UtcNow.ToString("o");
 
         if (!Data.activities.TryGetValue(activity.activityId, out var rec)) {
@@ -77,6 +78,7 @@ public class ProgressManager : MonoBehaviour {
             profileId       = Data.profileId,
             activityId      = activity.activityId,
             unitId          = unitId,
+            topicId         = topicId,
             templateType    = activity.templateType,
             starsEarned     = stars,
             wrongAnswers    = wrongAnswers,

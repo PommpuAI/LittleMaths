@@ -1,3 +1,4 @@
+using Newtonsoft.Json.Linq;
 using UnityEngine;
 
 public class ActivityLoader : MonoBehaviour {
@@ -39,6 +40,9 @@ public class ActivityLoader : MonoBehaviour {
 
         _currentTemplate.OnComplete += HandleActivityComplete;
         _activityStartTime = Time.realtimeSinceStartup;
+
+        // Pre-warm question VO for fast playback (fire-and-forget)
+        PrewarmVoice(data);
 
         RefreshHUD();
 
@@ -102,6 +106,18 @@ public class ActivityLoader : MonoBehaviour {
         } else {
             GameManager.Instance.Screens.Show("UnitMap");
         }
+    }
+
+    // Try to extract the "question" field from templateData for voice pre-warming.
+    // Covers all templates that have a top-level "question" key in their data JSON.
+    private void PrewarmVoice(ActivityData data) {
+        if (data?.extraFields == null || !data.extraFields.ContainsKey("templateData")) return;
+        try {
+            var token    = data.extraFields["templateData"];
+            var question = token?["question"]?.Value<string>();
+            if (!string.IsNullOrWhiteSpace(question))
+                VoiceGuide.Instance?.PrewarmQuestion(question);
+        } catch { /* best-effort */ }
     }
 
     private void RefreshHUD() {

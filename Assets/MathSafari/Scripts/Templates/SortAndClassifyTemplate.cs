@@ -16,6 +16,8 @@ public class SortAndClassifyTemplate : BaseTemplate {
     private SortAndClassifyData _data;
     private int _correctlyPlaced;
 
+    protected override string GetVoicePrompt() => _data?.question;
+
     protected override void OnPopulate(JToken data) {
         _data = data.ToObject<SortAndClassifyData>();
         _correctlyPlaced = 0;
@@ -110,7 +112,7 @@ public class SortAndClassifyTemplate : BaseTemplate {
             if (_correctlyPlaced >= _data.items.Count)
                 LeanTween.delayedCall(gameObject, 0.5f, () => Complete(true));
         } else {
-            _wrongAnswers++;
+            RecordWrong();
             LTHelper.ShakeX(zone.gameObject, 0.3f, 5f);
             GameManager.Instance.Audio.PlaySFX("audio/sfx/wrong.mp3");
         }

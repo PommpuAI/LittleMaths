@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using Newtonsoft.Json;
 
 /// <summary>
 /// Full saved state for one child profile. Serialized to
@@ -27,6 +28,11 @@ public class ProfileProgress {
 
     // Monotonic counter for event ordering / server reconciliation.
     public long   revision;
+
+    // Populated only when RestProgressBackend fetches from server.
+    // Not persisted to the local save file — local activities dict is always authoritative.
+    [JsonIgnore]
+    public Dictionary<string, ApiTopicSummary> apiTopics = new();
 }
 
 [Serializable]
@@ -45,6 +51,7 @@ public class ProgressEvent {
     public string profileId;
     public string activityId;
     public string unitId;
+    public string topicId;             // required by server to update topic counters; null for path/unit mode
     public string templateType;
     public int    starsEarned;
     public int    wrongAnswers;

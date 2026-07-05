@@ -77,6 +77,8 @@ public class DragToCountTemplate : BaseTemplate {
             _counterText.text = $"{_itemsInZone} / {_data.targetCount}";
     }
 
+    protected override string GetVoicePrompt() => _data?.question;
+
     private void CheckAnswer() {
         bool correct = _itemsInZone == _data.targetCount;
         if (correct) {
@@ -84,9 +86,29 @@ public class DragToCountTemplate : BaseTemplate {
             _checkButton.interactable = false;
             LeanTween.delayedCall(gameObject, 1f, () => Complete(true));
         } else {
-            _wrongAnswers++;
             if (_feedbackText != null) _feedbackText.text = _data.feedbackWrong;
+            RecordWrong();
         }
+    }
+
+    // Hint + Tutorial: drag from the first pool item into the target zone
+    protected override void ShowHint() {
+        var poolItem = _poolItems.Find(go => go != null && go.transform.parent == _itemPool);
+        if (poolItem == null) return;
+        var fromRT = poolItem.GetComponent<RectTransform>();
+        var toRT   = _targetZone.GetComponent<RectTransform>();
+        if (fromRT != null && toRT != null)
+            HandGestureUI.Instance?.ShowDrag(fromRT, toRT);
+    }
+
+    protected override void ShowTutorial(System.Action onDone) {
+        if (_poolItems.Count == 0) { onDone?.Invoke(); return; }
+        var fromRT = _poolItems[0].GetComponent<RectTransform>();
+        var toRT   = _targetZone.GetComponent<RectTransform>();
+        if (fromRT != null && toRT != null)
+            HandGestureUI.Instance?.ShowDrag(fromRT, toRT, onDone);
+        else
+            onDone?.Invoke();
     }
 }
 

@@ -1,0 +1,997 @@
+# MathSafari — Voice-Over Text List
+
+**Total: 934 audio files**
+- 51 common phrases (feedback, hints, nudges, streak, fast, encouragement)
+- 883 unique question texts
+
+Voice settings: `en-US-AriaNeural` · rate `-5%` · pitch `+5Hz`
+
+---
+
+## Common Phrases
+
+### Correct Feedback (15)
+- Nice job!
+- You did it!
+- Great thinking!
+- You're a math star!
+- High five!
+- Fantastic work!
+- You nailed it!
+- Spot on!
+- Math champion!
+- Roar-some job!
+- You found it!
+- Brilliant counting!
+- Incredible work!
+- Safari success!
+- You're shining like a star!
+
+### Wrong / Try Again Feedback (12)
+- Almost!
+- Good try!
+- Keep exploring!
+- You're getting closer!
+- One more try!
+- Nearly there!
+- You can do this!
+- Let's try together!
+- Take another look!
+- You're learning!
+- Almost solved!
+- We're close!
+
+### Inactivity Nudges (12)
+- Ready for the next challenge?
+- Let's discover the answer!
+- Can you spot it?
+- Tap your answer!
+- Time to explore!
+- Let's solve this together!
+- What should we choose?
+- Can you figure it out?
+- Your turn!
+- I'm waiting for your answer!
+- Look carefully!
+- Find the answer!
+
+### Streak Celebrations (8)
+- Awesome streak!
+- You're on fire!
+- Math superstar!
+- Keep the streak going!
+- You're unstoppable!
+- What a smart explorer!
+- Fantastic momentum!
+- Brilliant work today!
+
+### Fast Answer (6)
+- Quick thinking!
+- Speedy solving!
+- That was fast!
+- Lightning quick!
+- Super speedy!
+- Fast and smart!
+
+### Encouragement After Mistakes (8)
+- Mistakes help us learn!
+- Keep trying!
+- Every try makes you stronger!
+- You've got this!
+- Practice makes progress!
+- You're a great learner!
+- Believe in yourself!
+- You're doing wonderfully!
+
+### Hint & Tutorial (2)
+- Here's a clue!
+- Follow along with me!
+
+---
+
+## Question Texts (883)
+
+### Tap & Count (45)
+- Tap all the monkeys!
+- Tap all the elephants!
+- Tap all the giraffes!
+- Tap all the zebras!
+- Tap all the tigers!
+- Tap all the dolphins!
+- Tap all the sharks!
+- Tap all the octopuss!
+- Tap all the jellyfish!
+- Tap all the starfishs!
+- Tap all the crabs!
+- Tap all the shells!
+- Tap all the waves!
+- Tap all the boats!
+- Tap all the anchors!
+- Tap all the ships!
+- Tap all the lighthouses!
+- Tap all the parrots!
+- Tap all the pirates!
+- Tap all the treasures!
+- Tap all the pterodactyls!
+- Tap all the trexs!
+- Tap all the stegosauruss!
+- Tap all the triceratopss!
+- Tap all the brachiosauruss!
+- Tap all the seals!
+- Tap all the rockets!
+- Tap all the stars!
+- Tap all the dragons!
+- Tap all the wizards!
+- Tap all the castles!
+- Tap all the princesss!
+- Tap all the jugglers!
+- Tap all the acrobats!
+- Tap all the clowns!
+- Tap all the jellyfishs!
+- Tap all the Circles!
+- Tap all the Triangles!
+- Tap all the Squares!
+- Tap all the Rectangles!
+- Tap all the Stars!
+- Tap all the Hearts!
+- Tap all the Ovals!
+- Tap all the Hexagons!
+- Tap all the Pentagons!
+- Tap all the Diamonds!
+
+### How Many? (44)
+- How many monkeys?
+- How many elephants?
+- How many giraffes?
+- How many zebras?
+- How many tigers?
+- How many dolphins?
+- How many sharks?
+- How many octopuss?
+- How many fishs?
+- How many jellyfish?
+- How many jellyfishs?
+- How many starfishs?
+- How many crabs?
+- How many shells?
+- How many waves?
+- How many boats?
+- How many anchors?
+- How many ships?
+- How many lighthouses?
+- How many parrots?
+- How many pirates?
+- How many treasures?
+- How many pterodactyls?
+- How many trexs?
+- How many stegosauruss?
+- How many triceratopss?
+- How many brachiosauruss?
+- How many seals?
+- How many rockets?
+- How many stars?
+- How many dragons?
+- How many wizards?
+- How many castles?
+- How many princesss?
+- How many jugglers?
+- How many acrobats?
+- How many clowns?
+
+### Shape Questions (8)
+- What shape is this?
+- How many sides does a Triangle have?
+- How many sides does a Square have?
+- How many sides does a Rectangle have?
+- How many sides does a Pentagon have?
+- How many sides does a Hexagon have?
+- How many sides does a Diamond have?
+- How many sides does a Star have?
+
+### Drag to Count (54)
+- Drag 1 monkeys into the box!
+- Drag 1 boats into the box!
+- Drag 1 pterodactyls into the box!
+- Drag 2 elephants into the box!
+- Drag 2 stegosauruss into the box!
+- Drag 2 trexs into the box!
+- Drag 3 giraffes into the box!
+- Drag 3 pirates into the box!
+- Drag 3 triceratopss into the box!
+- Drag 4 zebras into the box!
+- Drag 4 parrots into the box!
+- Drag 4 brachiosauruss into the box!
+- Drag 5 tigers into the box!
+- Drag 5 treasures into the box!
+- Drag 5 pterodactyls into the box!
+- Drag 6 dolphins into the box!
+- Drag 6 anchors into the box!
+- Drag 6 stegosauruss into the box!
+- Drag 7 ships into the box!
+- Drag 7 pirates into the box!
+- Drag 7 octopuss into the box!
+- Drag 8 zebras into the box!
+- Drag 8 lighthouses into the box!
+- Drag 8 brachiosauruss into the box!
+- Drag 9 boats into the box!
+- Drag 9 tigers into the box!
+- Drag 9 pterodactyls into the box!
+- Drag 10 parrots into the box!
+- Drag 10 stegosauruss into the box!
+- Drag 10 trexs into the box!
+- Drag 11 octopuss into the box!
+- Drag 12 sharks into the box!
+- Drag 13 starfishs into the box!
+- Drag 14 jellyfishs into the box!
+- Drag 15 rockets into the box!
+- Drag 16 sharks into the box!
+- Drag 17 starfishs into the box!
+- Drag 18 jellyfishs into the box!
+- Drag 19 rockets into the box!
+- Drag 20 stars into the box!
+- Drag 21 jugglers into the box!
+- Drag 22 acrobats into the box!
+- Drag 23 elephants into the box!
+- Drag 24 dragons into the box!
+- Drag 25 princesss into the box!
+- Drag 26 wizards into the box!
+- Drag 27 castles into the box!
+- Drag 28 clowns into the box!
+- Drag 29 jugglers into the box!
+- Drag 30 acrobats into the box!
+- Drag 31 waves into the box!
+- Drag 32 clowns into the box!
+- Drag 33 jugglers into the box!
+- Drag 34 acrobats into the box!
+- Drag 35 elephants into the box!
+- Drag 36 seals into the box!
+- Drag 37 crabs into the box!
+- Drag 38 shells into the box!
+- Drag 39 waves into the box!
+- Drag 40 clowns into the box!
+- Drag 41 crabs into the box!
+- Drag 42 shells into the box!
+- Drag 43 waves into the box!
+- Drag 44 lighthouses into the box!
+- Drag 45 boats into the box!
+- Drag 46 trexs into the box!
+- Drag 47 triceratopss into the box!
+- Drag 48 seals into the box!
+- Drag 49 crabs into the box!
+- Drag 50 shells into the box!
+
+### Number Intro (50)
+- The number One!
+- The number Two!
+- The number Three!
+- The number Four!
+- The number Five!
+- The number Six!
+- The number Seven!
+- The number Eight!
+- The number Nine!
+- The number Ten!
+- The number Eleven!
+- The number Twelve!
+- The number Thirteen!
+- The number Fourteen!
+- The number Fifteen!
+- The number Sixteen!
+- The number Seventeen!
+- The number Eighteen!
+- The number Nineteen!
+- The number Twenty!
+- The number Twenty-One!
+- The number Twenty-Two!
+- The number Twenty-Three!
+- The number Twenty-Four!
+- The number Twenty-Five!
+- The number Twenty-Six!
+- The number Twenty-Seven!
+- The number Twenty-Eight!
+- The number Twenty-Nine!
+- The number Thirty!
+- The number Thirty-One!
+- The number Thirty-Two!
+- The number Thirty-Three!
+- The number Thirty-Four!
+- The number Thirty-Five!
+- The number Thirty-Six!
+- The number Thirty-Seven!
+- The number Thirty-Eight!
+- The number Thirty-Nine!
+- The number Forty!
+- The number Forty-One!
+- The number Forty-Two!
+- The number Forty-Three!
+- The number Forty-Four!
+- The number Forty-Five!
+- The number Forty-Six!
+- The number Forty-Seven!
+- The number Forty-Eight!
+- The number Forty-Nine!
+- The number Fifty!
+
+### Addition (444)
+- 0 + 0 = ?
+- 0 + 1 = ?
+- 0 + 2 = ?
+- 0 + 3 = ?
+- 0 + 4 = ?
+- 0 + 5 = ?
+- 0 + 6 = ?
+- 0 + 7 = ?
+- 0 + 8 = ?
+- 0 + 9 = ?
+- 0 + 10 = ?
+- 0 + 11 = ?
+- 0 + 12 = ?
+- 0 + 13 = ?
+- 0 + 14 = ?
+- 0 + 15 = ?
+- 0 + 16 = ?
+- 0 + 17 = ?
+- 0 + 18 = ?
+- 0 + 19 = ?
+- 0 + 20 = ?
+- 1 + 0 = ?
+- 1 + 1 = ?
+- 1 + 2 = ?
+- 1 + 3 = ?
+- 1 + 4 = ?
+- 1 + 5 = ?
+- 1 + 6 = ?
+- 1 + 7 = ?
+- 1 + 8 = ?
+- 1 + 9 = ?
+- 1 + 10 = ?
+- 1 + 11 = ?
+- 1 + 12 = ?
+- 1 + 13 = ?
+- 1 + 14 = ?
+- 1 + 15 = ?
+- 1 + 16 = ?
+- 1 + 17 = ?
+- 1 + 18 = ?
+- 1 + 19 = ?
+- 2 + 0 = ?
+- 2 + 1 = ?
+- 2 + 2 = ?
+- 2 + 3 = ?
+- 2 + 4 = ?
+- 2 + 5 = ?
+- 2 + 6 = ?
+- 2 + 7 = ?
+- 2 + 8 = ?
+- 2 + 9 = ?
+- 2 + 10 = ?
+- 2 + 11 = ?
+- 2 + 12 = ?
+- 2 + 13 = ?
+- 2 + 14 = ?
+- 2 + 15 = ?
+- 2 + 16 = ?
+- 2 + 17 = ?
+- 2 + 18 = ?
+- 3 + 0 = ?
+- 3 + 1 = ?
+- 3 + 2 = ?
+- 3 + 3 = ?
+- 3 + 4 = ?
+- 3 + 5 = ?
+- 3 + 6 = ?
+- 3 + 7 = ?
+- 3 + 8 = ?
+- 3 + 9 = ?
+- 3 + 10 = ?
+- 3 + 11 = ?
+- 3 + 12 = ?
+- 3 + 13 = ?
+- 3 + 14 = ?
+- 3 + 15 = ?
+- 3 + 16 = ?
+- 3 + 17 = ?
+- 4 + 0 = ?
+- 4 + 1 = ?
+- 4 + 2 = ?
+- 4 + 3 = ?
+- 4 + 4 = ?
+- 4 + 5 = ?
+- 4 + 6 = ?
+- 4 + 7 = ?
+- 4 + 8 = ?
+- 4 + 9 = ?
+- 4 + 10 = ?
+- 4 + 11 = ?
+- 4 + 12 = ?
+- 4 + 13 = ?
+- 4 + 14 = ?
+- 4 + 15 = ?
+- 4 + 16 = ?
+- 5 + 0 = ?
+- 5 + 1 = ?
+- 5 + 2 = ?
+- 5 + 3 = ?
+- 5 + 4 = ?
+- 5 + 5 = ?
+- 5 + 6 = ?
+- 5 + 7 = ?
+- 5 + 8 = ?
+- 5 + 9 = ?
+- 5 + 10 = ?
+- 5 + 11 = ?
+- 5 + 12 = ?
+- 5 + 13 = ?
+- 5 + 14 = ?
+- 5 + 15 = ?
+- 6 + 0 = ?
+- 6 + 1 = ?
+- 6 + 2 = ?
+- 6 + 3 = ?
+- 6 + 4 = ?
+- 6 + 5 = ?
+- 6 + 6 = ?
+- 6 + 7 = ?
+- 6 + 8 = ?
+- 6 + 9 = ?
+- 6 + 10 = ?
+- 6 + 11 = ?
+- 6 + 12 = ?
+- 6 + 13 = ?
+- 6 + 14 = ?
+- 7 + 0 = ?
+- 7 + 1 = ?
+- 7 + 2 = ?
+- 7 + 3 = ?
+- 7 + 4 = ?
+- 7 + 5 = ?
+- 7 + 6 = ?
+- 7 + 7 = ?
+- 7 + 8 = ?
+- 7 + 9 = ?
+- 7 + 10 = ?
+- 7 + 11 = ?
+- 7 + 12 = ?
+- 7 + 13 = ?
+- 8 + 0 = ?
+- 8 + 1 = ?
+- 8 + 2 = ?
+- 8 + 3 = ?
+- 8 + 4 = ?
+- 8 + 5 = ?
+- 8 + 6 = ?
+- 8 + 7 = ?
+- 8 + 8 = ?
+- 8 + 9 = ?
+- 8 + 10 = ?
+- 8 + 11 = ?
+- 8 + 12 = ?
+- 9 + 0 = ?
+- 9 + 1 = ?
+- 9 + 2 = ?
+- 9 + 3 = ?
+- 9 + 4 = ?
+- 9 + 5 = ?
+- 9 + 6 = ?
+- 9 + 7 = ?
+- 9 + 8 = ?
+- 9 + 9 = ?
+- 9 + 10 = ?
+- 9 + 11 = ?
+- 10 + 0 = ?
+- 10 + 1 = ?
+- 10 + 2 = ?
+- 10 + 3 = ?
+- 10 + 4 = ?
+- 10 + 5 = ?
+- 10 + 6 = ?
+- 10 + 7 = ?
+- 10 + 8 = ?
+- 10 + 9 = ?
+- 10 + 10 = ?
+- 11 + 0 = ?
+- 11 + 1 = ?
+- 11 + 2 = ?
+- 11 + 3 = ?
+- 11 + 4 = ?
+- 11 + 5 = ?
+- 11 + 6 = ?
+- 11 + 7 = ?
+- 11 + 8 = ?
+- 11 + 9 = ?
+- 12 + 0 = ?
+- 12 + 1 = ?
+- 12 + 2 = ?
+- 12 + 3 = ?
+- 12 + 4 = ?
+- 12 + 5 = ?
+- 12 + 6 = ?
+- 12 + 7 = ?
+- 12 + 8 = ?
+- 13 + 0 = ?
+- 13 + 1 = ?
+- 13 + 2 = ?
+- 13 + 3 = ?
+- 13 + 4 = ?
+- 13 + 5 = ?
+- 13 + 6 = ?
+- 13 + 7 = ?
+- 14 + 0 = ?
+- 14 + 1 = ?
+- 14 + 2 = ?
+- 14 + 3 = ?
+- 14 + 4 = ?
+- 14 + 5 = ?
+- 14 + 6 = ?
+- 15 + 0 = ?
+- 15 + 1 = ?
+- 15 + 2 = ?
+- 15 + 3 = ?
+- 15 + 4 = ?
+- 15 + 5 = ?
+- 16 + 0 = ?
+- 16 + 1 = ?
+- 16 + 2 = ?
+- 16 + 3 = ?
+- 16 + 4 = ?
+- 17 + 0 = ?
+- 17 + 1 = ?
+- 17 + 2 = ?
+- 17 + 3 = ?
+- 18 + 0 = ?
+- 18 + 1 = ?
+- 18 + 2 = ?
+- 19 + 0 = ?
+- 19 + 1 = ?
+- 20 + 0 = ?
+
+### Subtraction (212)
+- 0 - 0 = ?
+- 1 - 0 = ?
+- 1 - 1 = ?
+- 2 - 0 = ?
+- 2 - 1 = ?
+- 2 - 2 = ?
+- 3 - 0 = ?
+- 3 - 1 = ?
+- 3 - 2 = ?
+- 3 - 3 = ?
+- 4 - 0 = ?
+- 4 - 1 = ?
+- 4 - 2 = ?
+- 4 - 3 = ?
+- 4 - 4 = ?
+- 5 - 0 = ?
+- 5 - 1 = ?
+- 5 - 2 = ?
+- 5 - 3 = ?
+- 5 - 4 = ?
+- 5 - 5 = ?
+- 6 - 0 = ?
+- 6 - 1 = ?
+- 6 - 2 = ?
+- 6 - 3 = ?
+- 6 - 4 = ?
+- 6 - 5 = ?
+- 6 - 6 = ?
+- 7 - 0 = ?
+- 7 - 1 = ?
+- 7 - 2 = ?
+- 7 - 3 = ?
+- 7 - 4 = ?
+- 7 - 5 = ?
+- 7 - 6 = ?
+- 7 - 7 = ?
+- 8 - 0 = ?
+- 8 - 1 = ?
+- 8 - 2 = ?
+- 8 - 3 = ?
+- 8 - 4 = ?
+- 8 - 5 = ?
+- 8 - 6 = ?
+- 8 - 7 = ?
+- 8 - 8 = ?
+- 9 - 0 = ?
+- 9 - 1 = ?
+- 9 - 2 = ?
+- 9 - 3 = ?
+- 9 - 4 = ?
+- 9 - 5 = ?
+- 9 - 6 = ?
+- 9 - 7 = ?
+- 9 - 8 = ?
+- 9 - 9 = ?
+- 10 - 0 = ?
+- 10 - 1 = ?
+- 10 - 2 = ?
+- 10 - 3 = ?
+- 10 - 4 = ?
+- 10 - 5 = ?
+- 10 - 6 = ?
+- 10 - 7 = ?
+- 10 - 8 = ?
+- 10 - 9 = ?
+- 10 - 10 = ?
+- 11 - 0 = ?
+- 11 - 1 = ?
+- 11 - 2 = ?
+- 11 - 3 = ?
+- 11 - 4 = ?
+- 11 - 5 = ?
+- 11 - 6 = ?
+- 11 - 7 = ?
+- 11 - 8 = ?
+- 11 - 9 = ?
+- 11 - 10 = ?
+- 11 - 11 = ?
+- 12 - 0 = ?
+- 12 - 1 = ?
+- 12 - 2 = ?
+- 12 - 3 = ?
+- 12 - 4 = ?
+- 12 - 5 = ?
+- 12 - 6 = ?
+- 12 - 7 = ?
+- 12 - 8 = ?
+- 12 - 9 = ?
+- 12 - 10 = ?
+- 12 - 11 = ?
+- 12 - 12 = ?
+- 13 - 0 = ?
+- 13 - 1 = ?
+- 13 - 2 = ?
+- 13 - 3 = ?
+- 13 - 4 = ?
+- 13 - 5 = ?
+- 13 - 6 = ?
+- 13 - 7 = ?
+- 13 - 8 = ?
+- 13 - 9 = ?
+- 13 - 10 = ?
+- 13 - 11 = ?
+- 13 - 12 = ?
+- 13 - 13 = ?
+- 14 - 0 = ?
+- 14 - 1 = ?
+- 14 - 2 = ?
+- 14 - 3 = ?
+- 14 - 4 = ?
+- 14 - 5 = ?
+- 14 - 6 = ?
+- 14 - 7 = ?
+- 14 - 8 = ?
+- 14 - 9 = ?
+- 14 - 10 = ?
+- 14 - 11 = ?
+- 14 - 12 = ?
+- 14 - 13 = ?
+- 14 - 14 = ?
+- 15 - 0 = ?
+- 15 - 1 = ?
+- 15 - 2 = ?
+- 15 - 3 = ?
+- 15 - 4 = ?
+- 15 - 5 = ?
+- 15 - 6 = ?
+- 15 - 7 = ?
+- 15 - 8 = ?
+- 15 - 9 = ?
+- 15 - 10 = ?
+- 15 - 11 = ?
+- 15 - 12 = ?
+- 15 - 13 = ?
+- 15 - 14 = ?
+- 15 - 15 = ?
+- 16 - 0 = ?
+- 16 - 1 = ?
+- 16 - 2 = ?
+- 16 - 3 = ?
+- 16 - 4 = ?
+- 16 - 5 = ?
+- 16 - 6 = ?
+- 16 - 7 = ?
+- 16 - 8 = ?
+- 16 - 9 = ?
+- 16 - 10 = ?
+- 16 - 11 = ?
+- 16 - 12 = ?
+- 16 - 13 = ?
+- 16 - 14 = ?
+- 16 - 15 = ?
+- 16 - 16 = ?
+- 17 - 0 = ?
+- 17 - 1 = ?
+- 17 - 2 = ?
+- 17 - 3 = ?
+- 17 - 4 = ?
+- 17 - 5 = ?
+- 17 - 6 = ?
+- 17 - 7 = ?
+- 17 - 8 = ?
+- 17 - 9 = ?
+- 17 - 10 = ?
+- 17 - 11 = ?
+- 17 - 12 = ?
+- 17 - 13 = ?
+- 17 - 14 = ?
+- 17 - 15 = ?
+- 17 - 16 = ?
+- 17 - 17 = ?
+- 18 - 0 = ?
+- 18 - 1 = ?
+- 18 - 2 = ?
+- 18 - 3 = ?
+- 18 - 4 = ?
+- 18 - 5 = ?
+- 18 - 6 = ?
+- 18 - 7 = ?
+- 18 - 8 = ?
+- 18 - 9 = ?
+- 18 - 10 = ?
+- 18 - 11 = ?
+- 18 - 12 = ?
+- 18 - 13 = ?
+- 18 - 14 = ?
+- 18 - 15 = ?
+- 18 - 16 = ?
+- 18 - 17 = ?
+- 18 - 18 = ?
+- 19 - 0 = ?
+- 19 - 1 = ?
+- 19 - 2 = ?
+- 19 - 3 = ?
+- 19 - 4 = ?
+- 19 - 5 = ?
+- 19 - 6 = ?
+- 19 - 7 = ?
+- 19 - 8 = ?
+- 19 - 9 = ?
+- 19 - 10 = ?
+- 19 - 11 = ?
+- 19 - 12 = ?
+- 19 - 13 = ?
+- 19 - 14 = ?
+- 19 - 15 = ?
+- 19 - 16 = ?
+- 19 - 17 = ?
+- 19 - 18 = ?
+- 19 - 19 = ?
+- 20 - 0 = ?
+- 20 - 1 = ?
+- 20 - 2 = ?
+- 20 - 3 = ?
+- 20 - 4 = ?
+- 20 - 5 = ?
+- 20 - 6 = ?
+- 20 - 7 = ?
+- 20 - 8 = ?
+- 20 - 9 = ?
+- 20 - 10 = ?
+- 20 - 11 = ?
+- 20 - 12 = ?
+- 20 - 13 = ?
+- 20 - 14 = ?
+- 20 - 15 = ?
+- 20 - 16 = ?
+- 20 - 17 = ?
+- 20 - 18 = ?
+- 20 - 19 = ?
+- 20 - 20 = ?
+
+### Number Line / Hopping (174)
+- Start at 0, hop 1 times forward. Where do you land?
+- Start at 0, hop 2 times forward. Where do you land?
+- Start at 0, hop 3 times forward. Where do you land?
+- Start at 1, hop 1 times forward. Where do you land?
+- Start at 1, hop 2 times forward. Where do you land?
+- Start at 1, hop 3 times forward. Where do you land?
+- Start at 2, hop 1 times forward. Where do you land?
+- Start at 2, hop 2 times forward. Where do you land?
+- Start at 2, hop 3 times forward. Where do you land?
+- Start at 2, hop 1 times back. Where do you land?
+- Start at 2, hop 2 times back. Where do you land?
+- Start at 3, hop 1 times forward. Where do you land?
+- Start at 3, hop 2 times forward. Where do you land?
+- Start at 3, hop 3 times forward. Where do you land?
+- Start at 3, hop 1 times back. Where do you land?
+- Start at 3, hop 2 times back. Where do you land?
+- Start at 3, hop 3 times back. Where do you land?
+- Start at 4, hop 1 times forward. Where do you land?
+- Start at 4, hop 2 times forward. Where do you land?
+- Start at 4, hop 3 times forward. Where do you land?
+- Start at 4, hop 1 times back. Where do you land?
+- Start at 4, hop 2 times back. Where do you land?
+- Start at 4, hop 3 times back. Where do you land?
+- Start at 5, hop 1 times forward. Where do you land?
+- Start at 5, hop 2 times forward. Where do you land?
+- Start at 5, hop 3 times forward. Where do you land?
+- Start at 5, hop 1 times back. Where do you land?
+- Start at 5, hop 2 times back. Where do you land?
+- Start at 5, hop 3 times back. Where do you land?
+- Start at 6, hop 1 times forward. Where do you land?
+- Start at 6, hop 2 times forward. Where do you land?
+- Start at 6, hop 3 times forward. Where do you land?
+- Start at 6, hop 1 times back. Where do you land?
+- Start at 6, hop 2 times back. Where do you land?
+- Start at 6, hop 3 times back. Where do you land?
+- Start at 7, hop 1 times forward. Where do you land?
+- Start at 7, hop 2 times forward. Where do you land?
+- Start at 7, hop 3 times forward. Where do you land?
+- Start at 7, hop 1 times back. Where do you land?
+- Start at 7, hop 2 times back. Where do you land?
+- Start at 7, hop 3 times back. Where do you land?
+- Start at 8, hop 1 times forward. Where do you land?
+- Start at 8, hop 2 times forward. Where do you land?
+- Start at 8, hop 3 times forward. Where do you land?
+- Start at 8, hop 1 times back. Where do you land?
+- Start at 8, hop 2 times back. Where do you land?
+- Start at 8, hop 3 times back. Where do you land?
+- Start at 9, hop 1 times forward. Where do you land?
+- Start at 9, hop 2 times forward. Where do you land?
+- Start at 9, hop 3 times forward. Where do you land?
+- Start at 9, hop 1 times back. Where do you land?
+- Start at 9, hop 2 times back. Where do you land?
+- Start at 9, hop 3 times back. Where do you land?
+- Start at 10, hop 1 times forward. Where do you land?
+- Start at 10, hop 2 times forward. Where do you land?
+- Start at 10, hop 3 times forward. Where do you land?
+- Start at 10, hop 1 times back. Where do you land?
+- Start at 10, hop 2 times back. Where do you land?
+- Start at 10, hop 3 times back. Where do you land?
+- Start at 11, hop 1 times forward. Where do you land?
+- Start at 11, hop 2 times forward. Where do you land?
+- Start at 11, hop 3 times forward. Where do you land?
+- Start at 11, hop 1 times back. Where do you land?
+- Start at 11, hop 2 times back. Where do you land?
+- Start at 11, hop 3 times back. Where do you land?
+- Start at 12, hop 1 times forward. Where do you land?
+- Start at 12, hop 2 times forward. Where do you land?
+- Start at 12, hop 3 times forward. Where do you land?
+- Start at 12, hop 1 times back. Where do you land?
+- Start at 12, hop 2 times back. Where do you land?
+- Start at 12, hop 3 times back. Where do you land?
+- Start at 13, hop 1 times forward. Where do you land?
+- Start at 13, hop 2 times forward. Where do you land?
+- Start at 13, hop 3 times forward. Where do you land?
+- Start at 13, hop 1 times back. Where do you land?
+- Start at 13, hop 2 times back. Where do you land?
+- Start at 13, hop 3 times back. Where do you land?
+- Start at 14, hop 1 times forward. Where do you land?
+- Start at 14, hop 2 times forward. Where do you land?
+- Start at 14, hop 3 times forward. Where do you land?
+- Start at 14, hop 1 times back. Where do you land?
+- Start at 14, hop 2 times back. Where do you land?
+- Start at 14, hop 3 times back. Where do you land?
+- Start at 15, hop 1 times forward. Where do you land?
+- Start at 15, hop 2 times forward. Where do you land?
+- Start at 15, hop 3 times forward. Where do you land?
+- Start at 15, hop 1 times back. Where do you land?
+- Start at 15, hop 2 times back. Where do you land?
+- Start at 15, hop 3 times back. Where do you land?
+- Start at 16, hop 1 times forward. Where do you land?
+- Start at 16, hop 2 times forward. Where do you land?
+- Start at 16, hop 3 times forward. Where do you land?
+- Start at 16, hop 1 times back. Where do you land?
+- Start at 16, hop 2 times back. Where do you land?
+- Start at 16, hop 3 times back. Where do you land?
+- Start at 17, hop 1 times forward. Where do you land?
+- Start at 17, hop 2 times forward. Where do you land?
+- Start at 17, hop 3 times forward. Where do you land?
+- Start at 17, hop 1 times back. Where do you land?
+- Start at 17, hop 2 times back. Where do you land?
+- Start at 17, hop 3 times back. Where do you land?
+- Start at 18, hop 1 times forward. Where do you land?
+- Start at 18, hop 2 times forward. Where do you land?
+- Start at 18, hop 3 times forward. Where do you land?
+- Start at 18, hop 1 times back. Where do you land?
+- Start at 18, hop 2 times back. Where do you land?
+- Start at 18, hop 3 times back. Where do you land?
+- Start at 19, hop 1 times back. Where do you land?
+- Start at 19, hop 2 times back. Where do you land?
+- Start at 19, hop 3 times back. Where do you land?
+- Start at 20, hop 1 times back. Where do you land?
+- Start at 20, hop 2 times back. Where do you land?
+- Start at 20, hop 3 times back. Where do you land?
+- Start at 21, hop 1 times forward. Where do you land?
+- Start at 21, hop 2 times forward. Where do you land?
+- Start at 21, hop 3 times forward. Where do you land?
+- Start at 22, hop 1 times forward. Where do you land?
+- Start at 22, hop 2 times forward. Where do you land?
+- Start at 22, hop 3 times forward. Where do you land?
+- Start at 23, hop 1 times forward. Where do you land?
+- Start at 23, hop 2 times forward. Where do you land?
+- Start at 23, hop 3 times forward. Where do you land?
+- Start at 24, hop 1 times forward. Where do you land?
+- Start at 24, hop 2 times forward. Where do you land?
+- Start at 24, hop 3 times forward. Where do you land?
+- Start at 25, hop 1 times forward. Where do you land?
+- Start at 25, hop 2 times forward. Where do you land?
+- Start at 25, hop 3 times forward. Where do you land?
+- Start at 26, hop 1 times forward. Where do you land?
+- Start at 26, hop 2 times forward. Where do you land?
+- Start at 26, hop 3 times forward. Where do you land?
+- Start at 27, hop 1 times forward. Where do you land?
+- Start at 27, hop 2 times forward. Where do you land?
+- Start at 27, hop 3 times forward. Where do you land?
+- Start at 28, hop 1 times forward. Where do you land?
+- Start at 28, hop 2 times forward. Where do you land?
+- Start at 28, hop 3 times forward. Where do you land?
+- Start at 31, hop 1 times forward. Where do you land?
+- Start at 31, hop 2 times forward. Where do you land?
+- Start at 31, hop 3 times forward. Where do you land?
+- Start at 32, hop 1 times forward. Where do you land?
+- Start at 32, hop 2 times forward. Where do you land?
+- Start at 32, hop 3 times forward. Where do you land?
+- Start at 33, hop 1 times forward. Where do you land?
+- Start at 33, hop 2 times forward. Where do you land?
+- Start at 33, hop 3 times forward. Where do you land?
+- Start at 34, hop 1 times forward. Where do you land?
+- Start at 34, hop 2 times forward. Where do you land?
+- Start at 34, hop 3 times forward. Where do you land?
+- Start at 35, hop 1 times forward. Where do you land?
+- Start at 35, hop 2 times forward. Where do you land?
+- Start at 35, hop 3 times forward. Where do you land?
+- Start at 36, hop 1 times forward. Where do you land?
+- Start at 36, hop 2 times forward. Where do you land?
+- Start at 36, hop 3 times forward. Where do you land?
+- Start at 37, hop 1 times forward. Where do you land?
+- Start at 37, hop 2 times forward. Where do you land?
+- Start at 37, hop 3 times forward. Where do you land?
+- Start at 38, hop 1 times forward. Where do you land?
+- Start at 38, hop 2 times forward. Where do you land?
+- Start at 38, hop 3 times forward. Where do you land?
+- Start at 41, hop 1 times forward. Where do you land?
+- Start at 41, hop 2 times forward. Where do you land?
+- Start at 41, hop 3 times forward. Where do you land?
+- Start at 42, hop 1 times forward. Where do you land?
+- Start at 42, hop 2 times forward. Where do you land?
+- Start at 42, hop 3 times forward. Where do you land?
+- Start at 43, hop 1 times forward. Where do you land?
+- Start at 43, hop 2 times forward. Where do you land?
+- Start at 43, hop 3 times forward. Where do you land?
+- Start at 44, hop 1 times forward. Where do you land?
+- Start at 44, hop 2 times forward. Where do you land?
+- Start at 44, hop 3 times forward. Where do you land?
+- Start at 45, hop 1 times forward. Where do you land?
+- Start at 45, hop 2 times forward. Where do you land?
+- Start at 45, hop 3 times forward. Where do you land?
+- Start at 46, hop 1 times forward. Where do you land?
+- Start at 46, hop 2 times forward. Where do you land?
+- Start at 46, hop 3 times forward. Where do you land?
+- Start at 47, hop 1 times forward. Where do you land?
+- Start at 47, hop 2 times forward. Where do you land?
+- Start at 47, hop 3 times forward. Where do you land?
+- Start at 48, hop 1 times forward. Where do you land?
+- Start at 48, hop 2 times forward. Where do you land?
+- Start at 48, hop 3 times forward. Where do you land?
+
+### Sorting & Ordering (9)
+- Put the numbers in order from small to big!
+- Which number is missing?
+- Which box has MORE?
+- Drag each number to the right group!
+- Sort by color!
+- Sort the shapes!
+- Sort the bears by size!
+- Sort the cats by size!
+- Sort the dogs by size!
+- Sort the elephants by size!
+- Sort the mouses by size!
+- Sort the rabbits by size!
+
+### Patterns (15)
+- What comes next? 1, 2, 3, 1, 2, ?
+- What comes next? apple, banana, apple, banana, ?
+- What comes next? big, medium, small, big, medium, ?
+- What comes next? big, small, big, small, ?
+- What comes next? cat, dog, bird, cat, dog, ?
+- What comes next? cat, dog, cat, dog, ?
+- What comes next? circle, square, circle, square, ?
+- What comes next? circle, triangle, square, circle, triangle, ?
+- What comes next? hot, cold, hot, cold, ?
+- What comes next? lion, tiger, lion, tiger, ?
+- What comes next? red, blue, red, blue, ?
+- What comes next? red, green, blue, red, green, ?
+- What comes next? star, heart, star, heart, ?
+- What comes next? sun, moon, sun, moon, ?
+- What comes next? up, down, up, down, ?

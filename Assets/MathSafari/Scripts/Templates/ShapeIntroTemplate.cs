@@ -50,16 +50,35 @@ public class ShapeIntroTemplate : BaseTemplate {
         }
     }
 
+    protected override string GetVoicePrompt() =>
+        _shapes != null && _current < _shapes.Count
+            ? $"This is a {_shapes[_current].name}. {_shapes[_current].description}"
+            : null;
+
+    // Hint + Tutorial: tap the Next button
+    protected override void ShowHint() {
+        if (_nextButton != null)
+            HandGestureUI.Instance?.ShowTap(_nextButton.GetComponent<RectTransform>());
+    }
+
+    protected override void ShowTutorial(System.Action onDone) {
+        if (_nextButton != null)
+            HandGestureUI.Instance?.ShowTap(_nextButton.GetComponent<RectTransform>(), onDone, repeatCount: 2);
+        else
+            onDone?.Invoke();
+    }
+
     private void OnNext() {
+        InactivityMonitor.Instance?.Reset();
         if (_current < _shapes.Count - 1) {
             _current++;
-            // Slide-in animation: pop scale up from small
             if (_shapeImage != null) {
                 _shapeImage.transform.localScale = Vector3.one * 0.7f;
                 LeanTween.scale(_shapeImage.gameObject, Vector3.one, 0.3f)
                     .setEase(LeanTweenType.easeOutBack);
             }
             ShowShape(_current);
+            VoiceGuide.Instance?.SpeakQuestion(GetVoicePrompt());
         } else {
             Complete(true);
         }

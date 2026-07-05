@@ -16,6 +16,10 @@ public class QuizMultipleChoiceTemplate : BaseTemplate {
     private int _qIndex;
     private int _correct;
 
+    protected override string GetVoicePrompt() =>
+        (_data?.questions != null && _qIndex < _data.questions.Count)
+            ? _data.questions[_qIndex].questionText : null;
+
     protected override void OnPopulate(JToken data) {
         _data    = data.ToObject<QuizMultipleChoiceData>();
         _correct = 0;
@@ -26,6 +30,13 @@ public class QuizMultipleChoiceTemplate : BaseTemplate {
         _qIndex = idx;
         var q   = _data.questions[idx];
         _questionText.text = q.questionText;
+        // Speak each question as the quiz advances (first question is spoken by BaseTemplate).
+        // Inactivity timer restarts only after the VO finishes so the timer doesn't
+        // count down while the child is listening.
+        if (idx > 0) {
+            InactivityMonitor.Instance?.Unregister();
+            VoiceGuide.Instance?.SpeakQuestion(q.questionText, StartInactivityWatch);
+        }
 
         foreach (Transform t in _spritesRow) Destroy(t.gameObject);
         if (q.questionSprites != null) {
@@ -74,7 +85,7 @@ public class QuizMultipleChoiceTemplate : BaseTemplate {
             _correct++;
             FlashButton(_optionButtons[chosen], Color.green);
         } else {
-            _wrongAnswers++;
+            RecordWrong();
             FlashButton(_optionButtons[chosen], Color.red);
             FlashButton(_optionButtons[correct], Color.green);
         }

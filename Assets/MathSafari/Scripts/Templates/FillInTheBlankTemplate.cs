@@ -16,6 +16,8 @@ public class FillInTheBlankTemplate : BaseTemplate {
     private TMP_Text _blankFillText;
     private bool _answered;
 
+    protected override string GetVoicePrompt() => _data?.question;
+
     protected override void OnPopulate(JToken data) {
         _data     = data.ToObject<FillInTheBlankData>();
         _answered = false;
@@ -61,7 +63,7 @@ public class FillInTheBlankTemplate : BaseTemplate {
             if (_feedbackText != null) _feedbackText.text = "Correct!";
             LeanTween.delayedCall(gameObject, 0.8f, () => Complete(true));
         } else {
-            _wrongAnswers++;
+            RecordWrong();
             if (_feedbackText != null) _feedbackText.text = "Try again!";
         }
     }

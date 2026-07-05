@@ -16,6 +16,8 @@ public class MatchNumberToGroupTemplate : BaseTemplate {
     private MatchNumberToGroupData _data;
     private int _matchedCount;
 
+    protected override string GetVoicePrompt() => _data?.question;
+
     protected override void OnPopulate(JToken data) {
         _data = data.ToObject<MatchNumberToGroupData>();
         _matchedCount = 0;
@@ -61,7 +63,7 @@ public class MatchNumberToGroupTemplate : BaseTemplate {
             if (_matchedCount >= _data.pairs.Count)
                 LeanTween.delayedCall(gameObject, 0.5f, () => Complete(true));
         } else {
-            _wrongAnswers++;
+            RecordWrong();
             var drag = numGO.GetComponent<DraggableNumber>();
             if (drag != null) drag.BounceBack();
             GameManager.Instance.Audio.PlaySFX("audio/sfx/wrong.mp3");

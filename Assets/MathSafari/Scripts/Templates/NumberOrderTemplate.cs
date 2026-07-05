@@ -19,6 +19,8 @@ public class NumberOrderTemplate : BaseTemplate {
     private List<GameObject> _slots     = new();
     private int              _nextSlot;
 
+    protected override string GetVoicePrompt() => _data?.question;
+
     protected override void OnPopulate(JToken data) {
         _data     = data.ToObject<NumberOrderData>();
         _nextSlot = 0;
@@ -73,7 +75,7 @@ public class NumberOrderTemplate : BaseTemplate {
             if (_nextSlot >= _sortedOrder.Count)
                 LeanTween.delayedCall(gameObject, 0.5f, () => Complete(true));
         } else {
-            _wrongAnswers++;
+            RecordWrong();
             LTHelper.ShakeX(card, 0.4f, 8f);
             if (_feedbackText != null) _feedbackText.text = "Find the right order!";
         }

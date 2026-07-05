@@ -17,6 +17,8 @@ public class IdentifyShapeTemplate : BaseTemplate {
     private HashSet<int>      _selectedIndices = new();
     private List<TapCard>     _cards = new();
 
+    protected override string GetVoicePrompt() => _data?.question;
+
     protected override void OnPopulate(JToken data) {
         _data = data.ToObject<IdentifyShapeData>();
         _selectedIndices.Clear();
@@ -66,7 +68,7 @@ public class IdentifyShapeTemplate : BaseTemplate {
             _checkButton.interactable = false;
             LeanTween.delayedCall(gameObject, 1f, () => Complete(true));
         } else {
-            _wrongAnswers++;
+            RecordWrong();
             if (_feedbackText != null) _feedbackText.text = "Try again!";
         }
     }

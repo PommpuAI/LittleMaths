@@ -16,6 +16,8 @@ public class AdditionVisualTemplate : BaseTemplate {
     private AdditionVisualData _data;
     private bool _answered;
 
+    protected override string GetVoicePrompt() => _data?.question;
+
     protected override void OnPopulate(JToken data) {
         _data     = data.ToObject<AdditionVisualData>();
         _answered = false;
@@ -64,7 +66,7 @@ public class AdditionVisualTemplate : BaseTemplate {
             AnimateMerge();
             LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
         } else {
-            _wrongAnswers++;
+            RecordWrong();
         }
     }
 

@@ -20,6 +20,8 @@ public class NumberLineTemplate : BaseTemplate {
     private int                  _hopsLeft;
     private List<RectTransform>  _tokens = new();
 
+    protected override string GetVoicePrompt() => _data?.question;
+
     protected override void OnPopulate(JToken data) {
         _data = data.ToObject<NumberLineData>();
         if (_data.correctAnswer > _data.lineEnd) {
@@ -99,7 +101,7 @@ public class NumberLineTemplate : BaseTemplate {
         if (_currentPos == _data.correctAnswer) {
             Complete(true);
         } else {
-            _wrongAnswers++;
+            RecordWrong();
             if (_hopperImage != null)
                 LTHelper.ShakeXWorld(_hopperImage.gameObject, 0.4f, 10f);
             LeanTween.delayedCall(gameObject, 0.45f, () => {

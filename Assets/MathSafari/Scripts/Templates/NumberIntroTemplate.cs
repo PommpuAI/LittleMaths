@@ -13,8 +13,14 @@ public class NumberIntroTemplate : BaseTemplate {
     [SerializeField] private GameObject  _objectPrefab;
     [SerializeField] private Button      _continueButton;
 
+    private string _numberWord;
+
+    protected override string GetVoicePrompt() =>
+        _numberWord != null ? $"The number {_numberWord}!" : null;
+
     protected override void OnPopulate(JToken data) {
         var d = data.ToObject<NumberIntroData>();
+        _numberWord = d.numberWord;
 
         _numberText.text  = d.number.ToString();
         _wordText.text    = d.numberWord;

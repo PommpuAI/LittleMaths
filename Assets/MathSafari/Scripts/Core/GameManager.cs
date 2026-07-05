@@ -4,13 +4,16 @@ using UnityEngine;
 public class GameManager : MonoBehaviour {
     public static GameManager Instance { get; private set; }
 
-    public CurriculumManager   Curriculum { get; private set; }
-    public ActivityLoader      Loader     { get; private set; }
-    public ProgressManager     Progress   { get; private set; }
-    public AudioManager        Audio      { get; private set; }
-    public ScreenManager       Screens    { get; private set; }
-    public TopicManager        Topics     { get; private set; }
-    public LearningPathManager Path       { get; private set; }
+    public CurriculumManager   Curriculum  { get; private set; }
+    public ActivityLoader      Loader      { get; private set; }
+    public ProgressManager     Progress    { get; private set; }
+    public AudioManager        Audio       { get; private set; }
+    public ScreenManager       Screens     { get; private set; }
+    public TopicManager        Topics      { get; private set; }
+    public LearningPathManager Path        { get; private set; }
+    public VoiceGuide          Voice       { get; private set; }
+    public InactivityMonitor   Inactivity  { get; private set; }
+    public TutorialManager     Tutorial    { get; private set; }
 
     void Awake() {
         if (Instance != null) { Destroy(gameObject); return; }
@@ -26,6 +29,15 @@ public class GameManager : MonoBehaviour {
         Screens    = GetOrAdd<ScreenManager>();
         Topics     = GetOrAdd<TopicManager>();
         Path       = GetOrAdd<LearningPathManager>();
+        Voice      = GetOrAdd<VoiceGuide>();
+        Inactivity = GetOrAdd<InactivityMonitor>();
+        Tutorial   = GetOrAdd<TutorialManager>();
+
+        // HandGestureUI needs its own Canvas — create it separately
+        if (FindFirstObjectByType<HandGestureUI>() == null) {
+            var hg = new GameObject("HandGestureUI", typeof(Canvas), typeof(HandGestureUI));
+            DontDestroyOnLoad(hg);
+        }
 
         Progress.LoadProgress();
         Curriculum.LoadCurriculum();

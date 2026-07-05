@@ -42,6 +42,8 @@ public class CountAndTapTemplate : BaseTemplate {
         else                        { _selected.Add(id);    card.Select();   }
     }
 
+    protected override string GetVoicePrompt() => _data?.question;
+
     private void CheckAnswer() {
         bool allTargetSelected  = _data.objects.Where(o =>  o.isTappable).All(o => _selected.Contains(o.id));
         bool noDistractorPicked = _data.objects.Where(o => !o.isTappable).All(o => !_selected.Contains(o.id));
@@ -52,8 +54,26 @@ public class CountAndTapTemplate : BaseTemplate {
             _checkButton.interactable = false;
             LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
         } else {
-            _wrongAnswers++;
             if (_feedbackText != null) _feedbackText.text = _data.feedbackWrong;
+            RecordWrong();
         }
+    }
+
+    // Hint: tap on the first un-selected tappable card
+    protected override void ShowHint() {
+        var firstUnselected = _data.objects.FirstOrDefault(o => o.isTappable && !_selected.Contains(o.id));
+        if (firstUnselected == null) return;
+        int idx = _data.objects.IndexOf(firstUnselected);
+        if (idx < 0 || idx >= _grid.transform.childCount) return;
+        var cardRT = _grid.transform.GetChild(idx).GetComponent<RectTransform>();
+        if (cardRT != null) HandGestureUI.Instance?.ShowTap(cardRT);
+    }
+
+    // Tutorial: tap gesture on the first card
+    protected override void ShowTutorial(System.Action onDone) {
+        if (_grid.transform.childCount == 0) { onDone?.Invoke(); return; }
+        var cardRT = _grid.transform.GetChild(0).GetComponent<RectTransform>();
+        if (cardRT != null) HandGestureUI.Instance?.ShowTap(cardRT, onDone);
+        else onDone?.Invoke();
     }
 }
