@@ -329,6 +329,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   voiceName: en-us-libritts-high
   speakerId: 0
+  oldVoiceName: 
+  oldSpeakerId: 0
 --- !u!114 &205483250
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -356,6 +358,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04d0d7f3d8bb4a7caaa42f37f6c8b72, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  <Loaded>k__BackingField: 0
+  <Disposed>k__BackingField: 0
 --- !u!4 &205483252
 Transform:
   m_ObjectHideFlags: 0
@@ -843,6 +847,14 @@ MonoBehaviour:
   _musicSource: {fileID: 0}
   _sfxSource: {fileID: 0}
   _voiceSource: {fileID: 0}
+  _bgmClip: {fileID: 8300000, guid: 6e3dacedc501c4541a6e99bc031ae42a, type: 3}
+  _bgmVolume: 0.1
+  _sfxCorrect: {fileID: 8300000, guid: 427527e83b56e409e97811342985a889, type: 3}
+  _sfxWrong: {fileID: 8300000, guid: 417f2878d677a452e92f0a66ca432bf1, type: 3}
+  _sfxWin: {fileID: 8300000, guid: fff0e9d6d39b6415c9236404dfab3d60, type: 3}
+  _sfxStar: {fileID: 8300000, guid: b3c99e959cc4c4b6786dbd58a95d45c0, type: 3}
+  _sfxCollect: {fileID: 8300000, guid: fe0fdf42eff5b449da733b4e9617de85, type: 3}
+  _sfxButton: {fileID: 8300000, guid: 46a09c2864c9d422a96ca13320145e57, type: 3}
 --- !u!1 &948664806
 GameObject:
   m_ObjectHideFlags: 0

@@ -21,6 +21,11 @@ using Random = UnityEngine.Random;
 public class VoiceGuide : MonoBehaviour {
     public static VoiceGuide Instance { get; private set; }
 
+    // Fired when voice playback starts / fully stops (queue drained).
+    // AudioManager subscribes to these for BGM ducking.
+    public static event Action OnSpeechStart;
+    public static event Action OnSpeechEnd;
+
     private AudioSource _audioSource;
 
     // ── Phrase banks ─────────────────────────────────────────────────────────
@@ -240,6 +245,7 @@ public class VoiceGuide : MonoBehaviour {
         }
         _draining        = false;
         _speechRequested = false;
+        OnSpeechEnd?.Invoke();
         var cb = _onQueueEmpty;
         _onQueueEmpty = null;
         cb?.Invoke();
@@ -287,6 +293,7 @@ public class VoiceGuide : MonoBehaviour {
     private void PlayClip(AudioClip clip) {
         _audioSource.clip = clip;
         _audioSource.Play();
+        OnSpeechStart?.Invoke();
     }
 
     // ── Helpers ───────────────────────────────────────────────────────────────

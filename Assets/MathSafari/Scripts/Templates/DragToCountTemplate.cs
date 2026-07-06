@@ -63,6 +63,7 @@ public class DragToCountTemplate : BaseTemplate {
     private void OnItemEnterZone() {
         _itemsInZone++;
         UpdateCounter();
+        GameManager.Instance?.Audio.PlayCollect();
         _checkButton.gameObject.SetActive(_itemsInZone > 0);
     }
 
@@ -80,6 +81,7 @@ public class DragToCountTemplate : BaseTemplate {
     protected override string GetVoicePrompt() => _data?.question;
 
     private void CheckAnswer() {
+        GameManager.Instance?.Audio.PlayButton();
         bool correct = _itemsInZone == _data.targetCount;
         if (correct) {
             if (_feedbackText != null) _feedbackText.text = _data.feedbackCorrect;

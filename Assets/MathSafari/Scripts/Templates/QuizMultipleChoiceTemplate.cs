@@ -78,6 +78,7 @@ public class QuizMultipleChoiceTemplate : BaseTemplate {
     }
 
     private void HandleAnswer(int chosen, int correct) {
+        GameManager.Instance?.Audio.PlayButton();
         for (int i = 0; i < _optionButtons.Length; i++)
             _optionButtons[i].interactable = false;
 

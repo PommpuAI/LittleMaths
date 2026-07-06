@@ -85,6 +85,7 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
     protected void RecordWrong() {
         _wrongAnswers++;
         InactivityMonitor.Instance?.Reset();
+        GameManager.Instance?.Audio.PlayWrong();
 
         if (_wrongAnswers >= HintThreshold) {
             VoiceGuide.Instance?.SpeakHint();
@@ -104,6 +105,7 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
         HandGestureUI.Instance?.Hide();
 
         int stars = CalculateStars(allCorrect);
+        GameManager.Instance?.Audio.PlayCorrect();
         VoiceGuide.Instance?.SpeakCorrect();
         OnComplete?.Invoke(stars);
     }

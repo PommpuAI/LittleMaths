@@ -30,6 +30,8 @@ public class StarRewardUI : MonoBehaviour {
             LeanTween.scale(_panel, Vector3.one, 0.35f).setEase(LeanTweenType.easeOutBack);
         }
 
+        if (earned > 0) GameManager.Instance?.Audio.PlayWin();
+
         if (_congratsText != null) {
             _congratsText.text = earned >= available && available > 0 ? "Perfect!" :
                                  earned > 0                           ? "Great job!" :
@@ -46,14 +48,14 @@ public class StarRewardUI : MonoBehaviour {
                 LeanTween.delayedCall(_panel != null ? _panel : gameObject, 0.4f + c * 0.22f, () => {
                     LTHelper.ColorImage(_stars[c], Color.yellow, 0.18f);
                     LTHelper.PunchScale(_stars[c].gameObject, Vector3.one * 0.5f, 0.3f);
-                    if (GameManager.Instance != null)
-                        GameManager.Instance.Audio.PlaySFX("star_pop");
+                    GameManager.Instance?.Audio.PlayStar();
                 });
             }
         }
 
         _nextButton.onClick.RemoveAllListeners();
         _nextButton.onClick.AddListener(() => {
+            GameManager.Instance?.Audio.PlayButton();
             var target = _panel != null ? _panel : gameObject;
             LeanTween.scale(target, Vector3.zero, 0.2f)
                 .setEase(LeanTweenType.easeInBack)
