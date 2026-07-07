@@ -327,10 +327,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 53c8adc20bfe94222a20e74d6d1ca0b0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  voiceName: en-us-libritts-high
-  speakerId: 0
-  oldVoiceName: 
-  oldSpeakerId: 0
 --- !u!114 &205483250
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -343,9 +339,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb1eb0f3a0f2b456882f6776aa6644e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Engine: {fileID: 205483251}
-  Voice: {fileID: 205483249}
-  source: {fileID: 205483248}
 --- !u!114 &205483251
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -358,8 +351,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04d0d7f3d8bb4a7caaa42f37f6c8b72, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  <Loaded>k__BackingField: 0
-  <Disposed>k__BackingField: 0
 --- !u!4 &205483252
 Transform:
   m_ObjectHideFlags: 0
@@ -844,17 +835,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4337adca929394c0b89961eb04515646, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _musicSource: {fileID: 0}
-  _sfxSource: {fileID: 0}
-  _voiceSource: {fileID: 0}
-  _bgmClip: {fileID: 8300000, guid: 6e3dacedc501c4541a6e99bc031ae42a, type: 3}
-  _bgmVolume: 0.1
-  _sfxCorrect: {fileID: 8300000, guid: 427527e83b56e409e97811342985a889, type: 3}
-  _sfxWrong: {fileID: 8300000, guid: 417f2878d677a452e92f0a66ca432bf1, type: 3}
-  _sfxWin: {fileID: 8300000, guid: fff0e9d6d39b6415c9236404dfab3d60, type: 3}
-  _sfxStar: {fileID: 8300000, guid: b3c99e959cc4c4b6786dbd58a95d45c0, type: 3}
-  _sfxCollect: {fileID: 8300000, guid: fe0fdf42eff5b449da733b4e9617de85, type: 3}
-  _sfxButton: {fileID: 8300000, guid: 46a09c2864c9d422a96ca13320145e57, type: 3}
 --- !u!1 &948664806
 GameObject:
   m_ObjectHideFlags: 0
@@ -1385,7 +1365,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.06, g: 0.05, b: 0.18, a: 1}
+  m_Color: {r: 0.40392157, g: 0.7058824, b: 0.16862746, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1489,15 +1469,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: Loading...
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 1b4ea0d038b774921a9fa8334f74e33e, type: 2}
+  m_sharedMaterial: {fileID: 4469447628973817882, guid: 1b4ea0d038b774921a9fa8334f74e33e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4280738047
-  m_fontColor: {r: 1, g: 0.88, b: 0.15, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1514,8 +1494,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 44
-  m_fontSizeBase: 44
+  m_fontSize: 70
+  m_fontSizeBase: 70
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
