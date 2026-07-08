@@ -2671,7 +2671,8 @@ MonoBehaviour:
   _topicsButton: {fileID: 5141722177885563688}
   _worldsButton: {fileID: 443013375394082208}
   _settingsButton: {fileID: 1863317597357698417}
-  _pathProgressText: {fileID: 6676456226290934097}
+  _activitiesCompletedText: {fileID: 6262143765452264490}
+  _starsCollectedText: {fileID: 4986066227680851294}
 --- !u!1 &6062529649701684223
 GameObject:
   m_ObjectHideFlags: 0

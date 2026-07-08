@@ -18,9 +18,16 @@ public class TopicListController : MonoBehaviour {
     private const string ALL_GRADES = "ALL";
     private string _selectedGrade = ALL_GRADES;
 
-    private readonly System.Collections.Generic.Dictionary<string, Image> _tabImages = new();
-    private static readonly Color TabIdle     = new Color(0.2f, 0.35f, 0.6f);
-    private static readonly Color TabSelected = new Color(0.32f, 0.62f, 0.95f);
+    [System.Serializable]
+    public struct TabTheme {
+        public string gradeId;
+        public Sprite buttonSprite;
+        public Sprite iconSprite;
+    }
+
+    [SerializeField] private List<TabTheme> _tabThemes;
+
+    private readonly Dictionary<string, GradeTab> _tabs = new();
 
     IEnumerator Start() {
         if (_backButton != null) {
@@ -39,22 +46,40 @@ public class TopicListController : MonoBehaviour {
 
     private void BuildGradeTabs(TopicCatalogRoot catalog) {
         foreach (Transform child in _gradeTabBar) Destroy(child.gameObject);
-        _tabImages.Clear();
+        _tabs.Clear();
 
         AddTab("All Topics", ALL_GRADES);
         foreach (var grade in catalog.grades)
             AddTab($"{grade.label} ({grade.ageRange})", grade.gradeId);
         RefreshTabHighlight();
+        RebuildTabBarLayout();
+    }
+
+    private TabTheme GetThemeForGrade(string gradeId) {
+        if (_tabThemes != null) {
+            foreach (var theme in _tabThemes) {
+                if (theme.gradeId == gradeId) return theme;
+            }
+        }
+        return default;
     }
 
     private void AddTab(string label, string gradeId) {
-        var tab = Instantiate(_gradeTabPrefab, _gradeTabBar);
-        BaseTemplate.EnableInstance(tab);
-        var lbl = tab.GetComponentInChildren<TMP_Text>();
-        if (lbl != null) lbl.text = label;
-        var img = tab.GetComponent<Image>();
-        if (img != null) _tabImages[gradeId] = img;
-        var btn = tab.GetComponent<Button>();
+        var tabGO = Instantiate(_gradeTabPrefab, _gradeTabBar);
+        BaseTemplate.EnableInstance(tabGO);
+
+        var tab = tabGO.GetComponent<GradeTab>();
+        if (tab == null) tab = tabGO.AddComponent<GradeTab>();
+
+        _tabs[gradeId] = tab;
+
+        bool isSelected = (gradeId == _selectedGrade);
+
+        var theme = GetThemeForGrade(gradeId);
+        tab.Setup(label, theme.buttonSprite, theme.iconSprite, isSelected);
+        RebuildTabBarLayout();
+
+        var btn = tab.Button != null ? tab.Button : tabGO.GetComponent<Button>();
         if (btn != null) {
             btn.onClick.RemoveAllListeners();
             btn.onClick.AddListener(() => {
@@ -66,8 +91,34 @@ public class TopicListController : MonoBehaviour {
     }
 
     private void RefreshTabHighlight() {
-        foreach (var kv in _tabImages)
-            kv.Value.color = kv.Key == _selectedGrade ? TabSelected : TabIdle;
+        foreach (var kv in _tabs) {
+            var gradeId = kv.Key;
+            var tab = kv.Value;
+            if (tab != null) {
+                tab.SetSelected(gradeId == _selectedGrade);
+            }
+        }
+    }
+
+    private void RebuildTabBarLayout() {
+        StartCoroutine(CoRebuildLayout());
+    }
+
+    private IEnumerator CoRebuildLayout() {
+        yield return null;
+        if (_gradeTabBar == null) yield break;
+
+        Canvas.ForceUpdateCanvases();
+
+        foreach (Transform child in _gradeTabBar) {
+            if (child is RectTransform childRect) {
+                LayoutRebuilder.ForceRebuildLayoutImmediate(childRect);
+            }
+        }
+
+        if (_gradeTabBar is RectTransform parentRect) {
+            LayoutRebuilder.ForceRebuildLayoutImmediate(parentRect);
+        }
     }
 
     private void BuildTopicGrid() {

@@ -8,7 +8,8 @@ public class MainMenuController : MonoBehaviour {
     [SerializeField] private Button   _topicsButton;    // pick a topic by grade
     [SerializeField] private Button   _worldsButton;    // classic unit map
     [SerializeField] private Button   _settingsButton;
-    [SerializeField] private TMP_Text _pathProgressText;
+    [SerializeField] private TMP_Text _activitiesCompletedText;
+    [SerializeField] private TMP_Text _starsCollectedText;
 
     private IEnumerator Start() {
         _playButton.onClick.AddListener(OnContinuePath);
@@ -22,12 +23,15 @@ public class MainMenuController : MonoBehaviour {
     }
 
     private void RefreshPathProgress() {
-        if (_pathProgressText == null) return;
         var (done, total) = GameManager.Instance.Path.GetPathProgress();
         int stars = GameManager.Instance.Progress.GetTotalStars();
-        _pathProgressText.text = done == 0
-            ? "Start your adventure!"
-            : $"{done}/{total} activities  •  {stars} stars";
+
+        if (_activitiesCompletedText != null) {
+            _activitiesCompletedText.text = $"{done}/{total}";
+        }
+        if (_starsCollectedText != null) {
+            _starsCollectedText.text = stars.ToString();
+        }
     }
 
     private void OnContinuePath() {
