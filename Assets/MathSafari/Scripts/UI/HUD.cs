@@ -27,7 +27,8 @@ public class HUD : MonoBehaviour {
         _progressBar.value  = totalActivities > 0 ? (float)currentIndex / totalActivities : 0f;
 
         int stars = GameManager.Instance.Progress.GetUnitStars(unit.unitId);
-        _starCountText.text = $"Stars: {stars}";
+        // _starCountText.text = $"Stars: {stars}";
+        _starCountText.text = $"{stars}";
     }
 
     private void OnHomePressed() {
