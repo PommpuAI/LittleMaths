@@ -2509,17 +2509,25 @@ PrefabInstance:
       propertyPath: m_SortingLayer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 931758449130320623, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: looping
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 931758449130320623, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: lengthInSec
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1564201578157175634, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_Name
       value: Confetti ground simple
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalScale.x
-      value: 100
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalScale.y
-      value: 100
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2527,7 +2535,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -26
+      value: -200
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2568,6 +2576,10 @@ PrefabInstance:
     - target: {fileID: 3641027349087545214, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_SortingLayer
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3641027349087545214, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3816042065775552096, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_SortingLayer
@@ -2615,17 +2627,25 @@ PrefabInstance:
       propertyPath: m_SortingLayer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 931758449130320623, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: looping
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 931758449130320623, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: lengthInSec
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1564201578157175634, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_Name
       value: Confetti ground simple (1)
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalScale.x
-      value: 100
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalScale.y
-      value: 100
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2633,7 +2653,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -26
+      value: -200
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2674,6 +2694,10 @@ PrefabInstance:
     - target: {fileID: 3641027349087545214, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_SortingLayer
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3641027349087545214, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3816042065775552096, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_SortingLayer
