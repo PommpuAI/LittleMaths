@@ -44,6 +44,40 @@ public class AdditionVisualTemplate : BaseTemplate {
     }
 
     private void SpawnGroup(Transform container, GroupVisual g) {
+        var grid = container.GetComponent<GridLayoutGroup>();
+        if (grid != null) {
+            Canvas.ForceUpdateCanvases();
+            var rt = container.GetComponent<RectTransform>();
+            float maxW = rt != null ? rt.rect.width - 20f : 430f;
+            float maxH = rt != null ? rt.rect.height - 20f : 180f;
+            
+            float bestCell = 100f;
+            float bestSpace = 10f;
+            int bestCols = g.count;
+            
+            // Loop cell sizes from 100 down to 25 to find the largest fitting cell size
+            for (float s = 100f; s >= 25f; s -= 2f) {
+                float space = s > 80f ? 10f : (s > 50f ? 8f : (s > 35f ? 6f : 4f));
+                int maxCols = Mathf.FloorToInt((maxW + space) / (s + space));
+                int limitCols = Mathf.Min(g.count, maxCols);
+                if (limitCols < 1) continue;
+                
+                int r = Mathf.CeilToInt((float)g.count / limitCols);
+                float h = r * s + (r - 1) * space;
+                if (h <= maxH) {
+                    bestCell = s;
+                    bestSpace = space;
+                    bestCols = limitCols;
+                    break;
+                }
+            }
+            
+            grid.cellSize = new Vector2(bestCell, bestCell);
+            grid.spacing = new Vector2(bestSpace, bestSpace);
+            grid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
+            grid.constraintCount = bestCols;
+        }
+
         for (int i = 0; i < g.count; i++) {
             var go  = Instantiate(_objectItemPrefab, container);
             BaseTemplate.EnableInstance(go);
