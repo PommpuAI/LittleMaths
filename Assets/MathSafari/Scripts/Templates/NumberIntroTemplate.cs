@@ -35,6 +35,30 @@ public class NumberIntroTemplate : BaseTemplate {
             if (_characterImage != null) _characterImage.sprite = s;
         });
 
+        // Clear any existing children
+        foreach (Transform child in _objectsContainer) {
+            Destroy(child.gameObject);
+        }
+
+        // Adjust layout group dynamically to prevent items from being squished when count increases
+        var horiz = _objectsContainer.GetComponent<HorizontalLayoutGroup>();
+        if (horiz != null) DestroyImmediate(horiz);
+
+        var grid = _objectsContainer.GetComponent<GridLayoutGroup>();
+        if (grid == null) grid = _objectsContainer.gameObject.AddComponent<GridLayoutGroup>();
+
+        int count = d.objects.Count;
+        float cell = 150f;
+        if (count > 15) cell = 75f;
+        else if (count > 10) cell = 90f;
+        else if (count > 5) cell = 115f;
+
+        grid.cellSize       = new Vector2(cell, cell);
+        grid.spacing        = new Vector2(10f, 10f);
+        grid.padding        = new RectOffset(10, 10, 10, 10);
+        grid.childAlignment = TextAnchor.MiddleCenter;
+        grid.constraint     = GridLayoutGroup.Constraint.Flexible;
+
         foreach (var obj in d.objects) {
             var go  = Instantiate(_objectPrefab, _objectsContainer);
             BaseTemplate.EnableInstance(go);
