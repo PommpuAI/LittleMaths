@@ -128,6 +128,60 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
             b.enabled = true;
     }
 
+    protected virtual void Start() {
+        #if UNITY_EDITOR || DEVELOPMENT_BUILD
+        CreateDebugCompleteButton();
+        #endif
+    }
+
+    protected virtual void Update() {
+        #if UNITY_EDITOR || DEVELOPMENT_BUILD
+        if (Input.GetKeyDown(KeyCode.C)) {
+            Debug.Log($"[BaseTemplate] Keyboard shortcut: Completing level immediately.");
+            Complete(true);
+        }
+        #endif
+    }
+
+    private void CreateDebugCompleteButton() {
+        var canvas = GetComponentInParent<Canvas>();
+        if (canvas == null) canvas = FindFirstObjectByType<Canvas>();
+        if (canvas == null) return;
+
+        var btnGO = new GameObject("DebugCompleteButton", typeof(RectTransform), typeof(CanvasRenderer), typeof(UnityEngine.UI.Image), typeof(UnityEngine.UI.Button));
+        var btnRT = btnGO.GetComponent<RectTransform>();
+        btnRT.SetParent(canvas.transform, false);
+        
+        btnRT.anchorMin = new Vector2(1f, 0f);
+        btnRT.anchorMax = new Vector2(1f, 0f);
+        btnRT.pivot = new Vector2(1f, 0f);
+        btnRT.anchoredPosition = new Vector2(-10f, 10f); // bottom-right corner offset
+        btnRT.sizeDelta = new Vector2(120f, 40f);
+
+        var img = btnGO.GetComponent<UnityEngine.UI.Image>();
+        img.color = new Color(0.8f, 0.2f, 0.2f, 0.7f); // semi-transparent red
+
+        var textGO = new GameObject("Text", typeof(RectTransform), typeof(CanvasRenderer), typeof(TMPro.TextMeshProUGUI));
+        var textRT = textGO.GetComponent<RectTransform>();
+        textRT.SetParent(btnRT, false);
+        textRT.anchorMin = Vector2.zero;
+        textRT.anchorMax = Vector2.one;
+        textRT.sizeDelta = Vector2.zero;
+        
+        var txt = textGO.GetComponent<TMPro.TextMeshProUGUI>();
+        txt.text = "SKIP LEVEL";
+        txt.fontSize = 14;
+        txt.fontStyle = TMPro.FontStyles.Bold;
+        txt.alignment = TMPro.TextAlignmentOptions.Center;
+        txt.color = Color.white;
+
+        var btn = btnGO.GetComponent<UnityEngine.UI.Button>();
+        btn.onClick.AddListener(() => {
+            Debug.Log($"[BaseTemplate] Debug button: Completing activity immediately!");
+            Complete(true);
+        });
+    }
+
     // ── Private ──────────────────────────────────────────────────────────────
 
     private void OnTutorialDone() {

@@ -30,12 +30,45 @@ public class DragToCountTemplate : BaseTemplate {
         foreach (Transform child in _targetZone) Destroy(child.gameObject);
         _poolItems.Clear();
 
-        // Dropped items arrange in a grid inside the box instead of stacking.
-        float cell = displayCount > 24 ? 72f : 96f;
-        DragDropUtil.EnsureGrid(_targetZone, new Vector2(cell, cell), new Vector2(4, 4));
+        // Adjust layout sizes dynamically based on screen resolution and count to prevent overflow.
+        Canvas.ForceUpdateCanvases();
+        var poolRT = _itemPool.GetComponent<RectTransform>();
+        float maxW = poolRT != null ? poolRT.rect.width - 20f : 1300f;
+        float maxH = poolRT != null ? poolRT.rect.height - 20f : 240f;
+        float space = 4f;
+
+        float finalCell = 96f;
+
+        // Try cell sizes from 150 down to 30 to find the largest fitting cell size
+        for (float s = 150f; s >= 30f; s -= 2f) {
+            space = s > 100f ? 8f : (s > 70f ? 6f : 4f);
+            int maxColsForWidth = Mathf.FloorToInt((maxW + space) / (s + space));
+            int limitCols = Mathf.Min(displayCount, maxColsForWidth);
+            if (limitCols < 1) continue;
+
+            int r = Mathf.CeilToInt((float)displayCount / limitCols);
+            float h = r * s + (r - 1) * space;
+            if (h <= maxH) {
+                finalCell = s;
+                break;
+            }
+        }
+
+        float finalSpace = finalCell > 100f ? 8f : (finalCell > 70f ? 6f : 4f);
+
+        // Apply grid sizing to both target zone and pool
+        DragDropUtil.EnsureGrid(_targetZone, new Vector2(finalCell, finalCell), new Vector2(finalSpace, finalSpace));
+        var zoneGrid = _targetZone.GetComponent<GridLayoutGroup>();
+        if (zoneGrid != null) {
+            zoneGrid.cellSize = new Vector2(finalCell, finalCell);
+            zoneGrid.spacing  = new Vector2(finalSpace, finalSpace);
+        }
+
         var poolGrid = _itemPool.GetComponent<GridLayoutGroup>();
-        if (poolGrid != null && displayCount > 24)
-            poolGrid.cellSize = new Vector2(cell, cell);   // keep big counts on screen
+        if (poolGrid != null) {
+            poolGrid.cellSize = new Vector2(finalCell, finalCell);
+            poolGrid.spacing  = new Vector2(finalSpace, finalSpace);
+        }
 
         for (int i = 0; i < displayCount; i++) {
             var go   = Instantiate(_draggablePrefab, _itemPool);

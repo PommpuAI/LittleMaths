@@ -131,6 +131,38 @@ public class GroupDropZone : MonoBehaviour, IDropHandler {
     public void Setup(int expectedNumber, List<string> sprites, System.Action<int, int, GameObject, GroupDropZone> onDrop) {
         _expectedNumber = expectedNumber;
         _onDrop = onDrop;
+
+        Canvas.ForceUpdateCanvases();
+        var rt = GetComponent<RectTransform>();
+        var grid = GetComponent<GridLayoutGroup>();
+        if (grid != null && rt != null) {
+            int count = sprites.Count;
+            float maxW = rt.rect.width - 24f; // margin padding
+            float maxH = rt.rect.height - 20f;
+            
+            float bestCell = 100f;
+            float bestSpace = 5f;
+            
+            // Loop cell sizes from 100 down to 20 to find the largest fitting cell size
+            for (float s = 100f; s >= 20f; s -= 2f) {
+                float space = s > 60f ? 5f : (s > 40f ? 4f : 2f);
+                int maxCols = Mathf.FloorToInt((maxW + space) / (s + space));
+                int limitCols = Mathf.Min(count, maxCols);
+                if (limitCols < 1) continue;
+                
+                int r = Mathf.CeilToInt((float)count / limitCols);
+                float h = r * s + (r - 1) * space;
+                if (h <= maxH) {
+                    bestCell = s;
+                    bestSpace = space;
+                    break;
+                }
+            }
+            
+            grid.cellSize = new Vector2(bestCell, bestCell);
+            grid.spacing = new Vector2(bestSpace, bestSpace);
+        }
+
         foreach (var sp in sprites) {
             var go  = new GameObject("sprite", typeof(RectTransform), typeof(Image));
             go.transform.SetParent(transform, false);
