@@ -14,6 +14,7 @@ public class NumberLineTemplate : BaseTemplate {
     [SerializeField] private Button     _backBtn;
     [SerializeField] private Button     _checkBtn;
     [SerializeField] private TMP_Text   _hopCountText;
+    [SerializeField] private Sprite     _highlightSprite;
 
     private NumberLineData       _data;
     private int                  _currentPos;
@@ -38,6 +39,16 @@ public class NumberLineTemplate : BaseTemplate {
 
         BuildNumberLine();
         LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)_lineContainer);
+
+        // Force the hopper RectTransform to non-stretching layout coordinates
+        var hopperRT = _hopperImage.GetComponent<RectTransform>();
+        if (hopperRT != null) {
+            hopperRT.anchorMin = new Vector2(0.5f, 0.5f);
+            hopperRT.anchorMax = new Vector2(0.5f, 0.5f);
+            hopperRT.pivot     = new Vector2(0.5f, 0f); // Pivot at bottom center
+            hopperRT.sizeDelta = new Vector2(120f, 120f);
+        }
+
         UpdateHopperPosition(animate: false);
         UpdateHopCounter();
 
@@ -63,8 +74,14 @@ public class NumberLineTemplate : BaseTemplate {
             var lbl = go.GetComponentInChildren<TMP_Text>();
             if (lbl != null) lbl.text = n.ToString();
             var img = go.GetComponent<Image>();
-            if (img != null && n == _data.startPosition)
-                img.color = new Color(1f, 0.6f, 0.2f);
+            if (img != null && n == _data.startPosition) {
+                if (_highlightSprite != null) {
+                    img.sprite = _highlightSprite;
+                    img.color = Color.white;
+                } else {
+                    img.color = new Color(1f, 0.6f, 0.2f);
+                }
+            }
             _tokens.Add(go.GetComponent<RectTransform>());
         }
     }
@@ -90,7 +107,8 @@ public class NumberLineTemplate : BaseTemplate {
         if (_tokens == null || _tokens.Count == 0 || _hopperImage == null) return;
         int idx = _currentPos - _data.lineStart;
         if (idx < 0 || idx >= _tokens.Count) return;
-        Vector3 targetPos = _tokens[idx].position + Vector3.up * 60f;
+        // Use TransformPoint to scale the offset correctly with the canvas scaling
+        Vector3 targetPos = _tokens[idx].TransformPoint(new Vector3(0f, 30f, 0f));
         if (animate)
             LeanTween.move(_hopperImage.gameObject, targetPos, 0.3f).setEase(LeanTweenType.easeOutBack);
         else
