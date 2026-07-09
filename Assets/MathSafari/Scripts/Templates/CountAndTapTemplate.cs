@@ -24,6 +24,42 @@ public class CountAndTapTemplate : BaseTemplate {
 
         foreach (Transform child in _grid.transform) Destroy(child.gameObject);
 
+        // Adjust grid layout dynamically to handle high item counts by widening the grid horizontally.
+        // We read the parent container's width dynamically so it spans the sides perfectly on both iPad and iPhone.
+        int count = _data.objects.Count;
+        Canvas.ForceUpdateCanvases();
+        var parentRT = _grid.transform.parent as RectTransform;
+        float maxW = parentRT != null ? parentRT.rect.width - 80f : 1500f;
+        float maxH = parentRT != null ? parentRT.rect.height - 280f : 370f;
+        float space = 10f;
+
+        float finalCell = 80f;
+        int finalCols = 5;
+
+        // Try cell sizes from 160 down to 35 to find the largest fitting cell size
+        for (float s = 160f; s >= 35f; s -= 5f) {
+            int maxColsForWidth = Mathf.FloorToInt((maxW + space) / (s + space));
+            int limitCols = Mathf.Min(count, maxColsForWidth);
+            if (limitCols < 1) continue;
+
+            for (int c = limitCols; c >= 1; c--) {
+                int r = Mathf.CeilToInt((float)count / c);
+                float h = r * s + (r - 1) * space;
+                if (h <= maxH) {
+                    finalCell = s;
+                    finalCols = c;
+                    goto Found;
+                }
+            }
+        }
+    Found:
+        float finalSpace = finalCell > 100f ? 12f : (finalCell > 70f ? 8f : 6f);
+
+        _grid.cellSize = new Vector2(finalCell, finalCell);
+        _grid.spacing = new Vector2(finalSpace, finalSpace);
+        _grid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
+        _grid.constraintCount = finalCols;
+
         foreach (var obj in _data.objects) {
             var card = Instantiate(_tapCardPrefab, _grid.transform);
             BaseTemplate.EnableInstance(card);
