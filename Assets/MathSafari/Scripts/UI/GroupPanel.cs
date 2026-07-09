@@ -15,6 +15,41 @@ public class GroupPanel : MonoBehaviour {
         _count = count;
         _countLabel.text = showCount ? count.ToString() : "";
         foreach (Transform child in _grid.transform) Destroy(child.gameObject);
+
+        int spriteCount = sprites.Count;
+        if (spriteCount > 0) {
+            Canvas.ForceUpdateCanvases();
+            var gridRT = _grid.GetComponent<RectTransform>();
+            float maxW = gridRT != null ? gridRT.rect.width - 10f : 450f;
+            float maxH = gridRT != null ? gridRT.rect.height - 10f : 300f;
+            float space = 6f;
+
+            float finalCell = 70f;
+            int finalCols = spriteCount;
+
+            // Try cell sizes from 120 down to 20 to find the largest fitting cell size
+            for (float s = 120f; s >= 20f; s -= 2f) {
+                space = s > 80f ? 8f : (s > 50f ? 6f : 4f);
+                int maxColsForWidth = Mathf.FloorToInt((maxW + space) / (s + space));
+                int limitCols = Mathf.Min(spriteCount, maxColsForWidth);
+                if (limitCols < 1) continue;
+
+                int r = Mathf.CeilToInt((float)spriteCount / limitCols);
+                float h = r * s + (r - 1) * space;
+                if (h <= maxH) {
+                    finalCell = s;
+                    finalCols = limitCols;
+                    break;
+                }
+            }
+            
+            float finalSpace = finalCell > 80f ? 8f : (finalCell > 50f ? 6f : 4f);
+            _grid.cellSize = new Vector2(finalCell, finalCell);
+            _grid.spacing = new Vector2(finalSpace, finalSpace);
+            _grid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
+            _grid.constraintCount = finalCols;
+        }
+
         foreach (var sp in sprites) {
             var go = Instantiate(_itemPrefab, _grid.transform);
             BaseTemplate.EnableInstance(go);
