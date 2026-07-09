@@ -39,7 +39,46 @@ public class QuizMultipleChoiceTemplate : BaseTemplate {
         }
 
         foreach (Transform t in _spritesRow) Destroy(t.gameObject);
-        if (q.questionSprites != null) {
+        if (q.questionSprites != null && q.questionSprites.Count > 0) {
+            int count = q.questionSprites.Count;
+            Canvas.ForceUpdateCanvases();
+            var rowRT = _spritesRow.GetComponent<RectTransform>();
+            float maxW = rowRT != null ? rowRT.rect.width - 40f : 1700f;
+            float maxH = rowRT != null ? rowRT.rect.height - 10f : 190f;
+            float space = 10f;
+
+            float finalCell = 150f;
+            int finalCols = count;
+
+            for (float s = 150f; s >= 30f; s -= 5f) {
+                space = s > 100f ? 15f : (s > 60f ? 10f : 6f);
+                int maxColsForWidth = Mathf.FloorToInt((maxW + space) / (s + space));
+                int limitCols = Mathf.Min(count, maxColsForWidth);
+                if (limitCols < 1) continue;
+
+                int r = Mathf.CeilToInt((float)count / limitCols);
+                float h = r * s + (r - 1) * space;
+                if (h <= maxH) {
+                    finalCell = s;
+                    finalCols = limitCols;
+                    break;
+                }
+            }
+
+            float finalSpace = finalCell > 100f ? 15f : (finalCell > 60f ? 10f : 6f);
+
+            var horiz = _spritesRow.GetComponent<HorizontalLayoutGroup>();
+            if (horiz != null) DestroyImmediate(horiz);
+
+            var grid = _spritesRow.GetComponent<GridLayoutGroup>();
+            if (grid == null) grid = _spritesRow.gameObject.AddComponent<GridLayoutGroup>();
+
+            grid.cellSize = new Vector2(finalCell, finalCell);
+            grid.spacing = new Vector2(finalSpace, finalSpace);
+            grid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
+            grid.constraintCount = finalCols;
+            grid.childAlignment = TextAnchor.MiddleCenter;
+
             foreach (var sp in q.questionSprites) {
                 var go = Instantiate(_spriteItemPrefab, _spritesRow);
                 BaseTemplate.EnableInstance(go);
