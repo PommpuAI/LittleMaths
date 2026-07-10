@@ -81901,7 +81901,12 @@
                   "questionId": "q1",
                   "questionText": "What comes next? cat, dog, cat, dog, ?",
                   "questionAudio": "audio/u20/a001_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/cat_medium.png",
+                    "sprites/objects/dog_medium.png",
+                    "sprites/objects/cat_medium.png",
+                    "sprites/objects/dog_medium.png"
+                  ],
                   "options": [
                     "cat",
                     "dog",
@@ -81934,7 +81939,12 @@
                   "questionId": "q1",
                   "questionText": "What comes next? circle, square, circle, square, ?",
                   "questionAudio": "audio/u20/a002_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/shapes/circle.png",
+                    "sprites/shapes/square.png",
+                    "sprites/shapes/circle.png",
+                    "sprites/shapes/square.png"
+                  ],
                   "options": [
                     "circle",
                     "square",
@@ -81967,7 +81977,12 @@
                   "questionId": "q1",
                   "questionText": "What comes next? red, blue, red, blue, ?",
                   "questionAudio": "audio/u20/a003_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/shapes/circle_red.png",
+                    "sprites/shapes/circle_blue.png",
+                    "sprites/shapes/circle_red.png",
+                    "sprites/shapes/circle_blue.png"
+                  ],
                   "options": [
                     "red",
                     "blue",
@@ -82000,7 +82015,12 @@
                   "questionId": "q1",
                   "questionText": "What comes next? star, heart, star, heart, ?",
                   "questionAudio": "audio/u20/a004_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/shapes/star.png",
+                    "sprites/shapes/heart.png",
+                    "sprites/shapes/star.png",
+                    "sprites/shapes/heart.png"
+                  ],
                   "options": [
                     "star",
                     "heart",
@@ -82033,7 +82053,12 @@
                   "questionId": "q1",
                   "questionText": "What comes next? lion, tiger, lion, tiger, ?",
                   "questionAudio": "audio/u20/a005_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/lion.png",
+                    "sprites/objects/tiger.png",
+                    "sprites/objects/lion.png",
+                    "sprites/objects/tiger.png"
+                  ],
                   "options": [
                     "lion",
                     "tiger",
@@ -82066,7 +82091,12 @@
                   "questionId": "q1",
                   "questionText": "What comes next? sun, moon, sun, moon, ?",
                   "questionAudio": "audio/u20/a006_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/sun.png",
+                    "sprites/objects/moon.png",
+                    "sprites/objects/sun.png",
+                    "sprites/objects/moon.png"
+                  ],
                   "options": [
                     "sun",
                     "moon",
@@ -82099,7 +82129,12 @@
                   "questionId": "q1",
                   "questionText": "What comes next? apple, banana, apple, banana, ?",
                   "questionAudio": "audio/u20/a007_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/apple.png",
+                    "sprites/objects/banana.png",
+                    "sprites/objects/apple.png",
+                    "sprites/objects/banana.png"
+                  ],
                   "options": [
                     "apple",
                     "banana",
@@ -82132,7 +82167,12 @@
                   "questionId": "q1",
                   "questionText": "What comes next? big, small, big, small, ?",
                   "questionAudio": "audio/u20/a008_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/big.png",
+                    "sprites/objects/small.png",
+                    "sprites/objects/big.png",
+                    "sprites/objects/small.png"
+                  ],
                   "options": [
                     "big",
                     "small",
@@ -82165,7 +82205,12 @@
                   "questionId": "q1",
                   "questionText": "What comes next? up, down, up, down, ?",
                   "questionAudio": "audio/u20/a009_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/arrow_up.png",
+                    "sprites/objects/arrow_down.png",
+                    "sprites/objects/arrow_up.png",
+                    "sprites/objects/arrow_down.png"
+                  ],
                   "options": [
                     "up",
                     "down",
@@ -82198,7 +82243,12 @@
                   "questionId": "q1",
                   "questionText": "What comes next? hot, cold, hot, cold, ?",
                   "questionAudio": "audio/u20/a010_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/hot.png",
+                    "sprites/objects/cold.png",
+                    "sprites/objects/hot.png",
+                    "sprites/objects/cold.png"
+                  ],
                   "options": [
                     "hot",
                     "cold",
@@ -82231,7 +82281,13 @@
                   "questionId": "q1",
                   "questionText": "What comes next? red, green, blue, red, green, ?",
                   "questionAudio": "audio/u20/a011_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/shapes/circle_red.png",
+                    "sprites/shapes/circle_green.png",
+                    "sprites/shapes/circle_blue.png",
+                    "sprites/shapes/circle_red.png",
+                    "sprites/shapes/circle_green.png"
+                  ],
                   "options": [
                     "blue",
                     "red",
@@ -82264,7 +82320,13 @@
                   "questionId": "q1",
                   "questionText": "What comes next? circle, triangle, square, circle, triangle, ?",
                   "questionAudio": "audio/u20/a012_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/shapes/circle.png",
+                    "sprites/shapes/triangle.png",
+                    "sprites/shapes/square.png",
+                    "sprites/shapes/circle.png",
+                    "sprites/shapes/triangle.png"
+                  ],
                   "options": [
                     "square",
                     "circle",
@@ -82330,7 +82392,13 @@
                   "questionId": "q1",
                   "questionText": "What comes next? big, medium, small, big, medium, ?",
                   "questionAudio": "audio/u20/a014_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/big.png",
+                    "sprites/objects/medium.png",
+                    "sprites/objects/small.png",
+                    "sprites/objects/big.png",
+                    "sprites/objects/medium.png"
+                  ],
                   "options": [
                     "small",
                     "big",
@@ -82363,7 +82431,13 @@
                   "questionId": "q1",
                   "questionText": "What comes next? cat, dog, bird, cat, dog, ?",
                   "questionAudio": "audio/u20/a015_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/cat_medium.png",
+                    "sprites/objects/dog_medium.png",
+                    "sprites/objects/bird.png",
+                    "sprites/objects/cat_medium.png",
+                    "sprites/objects/dog_medium.png"
+                  ],
                   "options": [
                     "bird",
                     "cat",
