@@ -54,6 +54,7 @@ public class FillInTheBlankTemplate : BaseTemplate {
 
     private void CheckAnswer(string chosen) {
         if (_answered) return;
+        VoiceGuide.Instance?.Stop();
         if (int.TryParse(chosen, out int val) && val == _data.correctAnswer) {
             _answered = true;
             if (_blankFillText != null) {

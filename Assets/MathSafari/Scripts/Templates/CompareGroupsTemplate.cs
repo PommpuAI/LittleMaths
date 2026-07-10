@@ -25,6 +25,7 @@ public class CompareGroupsTemplate : BaseTemplate {
     private void HandleTap(string tapped, string correct) {
         if (!_interactable) return;
         _interactable = false;
+        VoiceGuide.Instance?.Stop();
 
         if (tapped == correct) {
             _panelA.RevealCount();

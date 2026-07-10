@@ -114,6 +114,7 @@ public class DragToCountTemplate : BaseTemplate {
     protected override string GetVoicePrompt() => _data?.question;
 
     private void CheckAnswer() {
+        VoiceGuide.Instance?.Stop();
         GameManager.Instance?.Audio.PlayButton();
         bool correct = _itemsInZone == _data.targetCount;
         if (correct) {

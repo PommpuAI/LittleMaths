@@ -113,8 +113,10 @@ public class SortAndClassifyTemplate : BaseTemplate {
             
             GameManager.Instance.Audio.PlaySFX("audio/sfx/pop.mp3");
             _correctlyPlaced++;
-            if (_correctlyPlaced >= _data.items.Count)
+            if (_correctlyPlaced >= _data.items.Count) {
+                VoiceGuide.Instance?.Stop();
                 LeanTween.delayedCall(gameObject, 0.5f, () => Complete(true));
+            }
         } else {
             RecordWrong();
             

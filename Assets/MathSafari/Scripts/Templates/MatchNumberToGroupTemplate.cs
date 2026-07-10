@@ -60,8 +60,10 @@ public class MatchNumberToGroupTemplate : BaseTemplate {
             LTHelper.PunchScale(zone.gameObject, Vector3.one * 0.12f, 0.3f);
             GameManager.Instance.Audio.PlaySFX("audio/sfx/chime.mp3");
             _matchedCount++;
-            if (_matchedCount >= _data.pairs.Count)
+            if (_matchedCount >= _data.pairs.Count) {
+                VoiceGuide.Instance?.Stop();
                 LeanTween.delayedCall(gameObject, 0.5f, () => Complete(true));
+            }
         } else {
             RecordWrong();
             var drag = numGO.GetComponent<DraggableNumber>();

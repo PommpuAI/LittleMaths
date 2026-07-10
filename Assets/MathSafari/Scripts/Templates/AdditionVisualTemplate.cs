@@ -110,6 +110,7 @@ public class AdditionVisualTemplate : BaseTemplate {
         bool correct = int.TryParse(chosen, out int val) && val == _data.correctAnswer;
         if (correct) {
             _answered = true;
+            VoiceGuide.Instance?.Stop();
             foreach (var btn in _answerButtons) btn.interactable = false;
             
             // Correct answer: punch scale clicked button up and down

@@ -56,6 +56,7 @@ public class IdentifyShapeTemplate : BaseTemplate {
     }
 
     private void CheckAnswer() {
+        VoiceGuide.Instance?.Stop();
         bool allTargetsSelected = _data.shapesToShow
             .Select((item, i) => (item, i))
             .Where(x => x.item.isTarget)

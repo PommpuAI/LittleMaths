@@ -60,8 +60,25 @@ public class HandGestureUI : MonoBehaviour {
 
     // ── Public API ───────────────────────────────────────────────────────────
 
+    private void ReparentToCanvas(Canvas canvas) {
+        if (this == null || gameObject == null) return;
+        if (canvas != null) {
+            var root = canvas.rootCanvas;
+            if (root != null && transform.parent != root.transform) {
+                transform.SetParent(root.transform, false);
+                if (_canvas == null) _canvas = GetComponent<Canvas>();
+                _canvas.overrideSorting = true;
+                _canvas.sortingOrder = 999;
+            }
+        }
+    }
+
     /// <summary>Animated tap on a UI element. onDone fires after repeatCount taps.</summary>
     public void ShowTap(RectTransform target, Action onDone = null, int repeatCount = 3) {
+        if (this == null || gameObject == null) return;
+        if (target != null) {
+            ReparentToCanvas(target.GetComponentInParent<Canvas>());
+        }
         StopGesture();
         _onHideDone = onDone;
         gameObject.SetActive(true);
@@ -71,6 +88,10 @@ public class HandGestureUI : MonoBehaviour {
 
     /// <summary>Animated drag from one UI element to another. onDone fires after repeatCount cycles.</summary>
     public void ShowDrag(RectTransform from, RectTransform to, Action onDone = null, int repeatCount = 2) {
+        if (this == null || gameObject == null) return;
+        if (from != null) {
+            ReparentToCanvas(from.GetComponentInParent<Canvas>());
+        }
         StopGesture();
         _onHideDone = onDone;
         gameObject.SetActive(true);
@@ -80,9 +101,14 @@ public class HandGestureUI : MonoBehaviour {
 
     /// <summary>Hide the hand immediately.</summary>
     public void Hide() {
+        if (this == null || gameObject == null) return;
         StopGesture();
         if (_handImage != null) _handImage.gameObject.SetActive(false);
         gameObject.SetActive(false);
+        if (transform.parent != null) {
+            transform.SetParent(null);
+            DontDestroyOnLoad(gameObject);
+        }
     }
 
     // ── Animations ───────────────────────────────────────────────────────────
@@ -157,6 +183,7 @@ public class HandGestureUI : MonoBehaviour {
     // ── Helpers ──────────────────────────────────────────────────────────────
 
     private void StopGesture() {
+        if (this == null || gameObject == null) return;
         if (_animCoroutine != null) {
             StopCoroutine(_animCoroutine);
             _animCoroutine = null;

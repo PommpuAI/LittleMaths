@@ -66,11 +66,11 @@ public class VoiceGuide : MonoBehaviour {
     // ── In-memory clip cache ──────────────────────────────────────────────────
     private readonly Dictionary<string, AudioClip> _cache = new();
 
-    // ── Speech queue ──────────────────────────────────────────────────────────
     private readonly Queue<string> _queue = new();
     private bool   _draining;
     private bool   _speechRequested;
     private Action _onQueueEmpty; // fired once when the queue drains
+    private int    _currentSpeechId = 0;
 
     // ── Lifecycle ─────────────────────────────────────────────────────────────
 
@@ -226,6 +226,7 @@ public class VoiceGuide : MonoBehaviour {
     // ── Playback ──────────────────────────────────────────────────────────────
 
     private void StopAll() {
+        _currentSpeechId++;
         _queue.Clear();
         _draining     = false;
         _onQueueEmpty = null;
@@ -239,10 +240,12 @@ public class VoiceGuide : MonoBehaviour {
 
     private async void DrainQueue() {
         _draining = true;
+        int myId = _currentSpeechId;
         while (_queue.Count > 0) {
-            if (this == null) return;
+            if (this == null || myId != _currentSpeechId) return;
             await PlayOne(_queue.Dequeue());
         }
+        if (this == null || myId != _currentSpeechId) return;
         _draining        = false;
         _speechRequested = false;
         OnSpeechEnd?.Invoke();

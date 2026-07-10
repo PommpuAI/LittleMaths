@@ -65,7 +65,14 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
     public virtual void OnExit() {
         InactivityMonitor.Instance?.Unregister();
         HandGestureUI.Instance?.Hide();
+        VoiceGuide.Instance?.Stop();
         Destroy(gameObject);
+    }
+
+    protected virtual void OnDestroy() {
+        InactivityMonitor.Instance?.Unregister();
+        HandGestureUI.Instance?.Hide();
+        VoiceGuide.Instance?.Stop();
     }
 
     // ── Override points ──────────────────────────────────────────────────────
@@ -96,6 +103,7 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
         InactivityMonitor.Instance?.Reset();
         GameManager.Instance?.Audio.PlayWrong();
 
+        VoiceGuide.Instance?.Stop();
         if (_wrongAnswers >= HintThreshold) {
             VoiceGuide.Instance?.SpeakHint();
             HandGestureUI.Instance?.Hide();
@@ -115,6 +123,7 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
 
         int stars = CalculateStars(allCorrect);
         GameManager.Instance?.Audio.PlayCorrect();
+        VoiceGuide.Instance?.Stop();
         VoiceGuide.Instance?.SpeakCorrect();
         OnComplete?.Invoke(stars);
     }

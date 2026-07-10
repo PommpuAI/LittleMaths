@@ -89,6 +89,7 @@ public class CountAndTapTemplate : BaseTemplate {
     protected override string GetVoicePrompt() => _data?.question;
 
     private void CheckAnswer() {
+        VoiceGuide.Instance?.Stop();
         bool allTargetSelected  = _data.objects.Where(o =>  o.isTappable).All(o => _selected.Contains(o.id));
         bool noDistractorPicked = _data.objects.Where(o => !o.isTappable).All(o => !_selected.Contains(o.id));
         bool correct = allTargetSelected && noDistractorPicked;
