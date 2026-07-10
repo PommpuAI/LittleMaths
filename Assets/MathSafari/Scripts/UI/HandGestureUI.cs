@@ -11,7 +11,8 @@ using LeanTweenNew;
 ///   ShowTap(target)        — hand hovers over a UI element and taps it repeatedly
 ///   ShowDrag(from, to)     — hand grabs at 'from', drags to 'to', releases, repeats
 ///
-/// Positioned on a canvas with sort order 999 so it's always on top.
+/// Always stays as a standalone ScreenSpaceOverlay canvas with sort order 999
+/// so it renders on top of everything. Never reparented.
 /// Sprite loaded from Resources/Sprites/UI/Hand1.
 /// </summary>
 [RequireComponent(typeof(Canvas))]
@@ -20,20 +21,31 @@ public class HandGestureUI : MonoBehaviour {
 
     [SerializeField] private Image _handImage;
 
-    private Canvas       _canvas;
+    private Canvas        _canvas;
+    private RectTransform _myRT;
     private RectTransform _handRT;
-    private Coroutine    _animCoroutine;
-    private Action       _onHideDone;
+    private Coroutine     _animCoroutine;
+    private Action        _onHideDone;
 
     // ── Lifecycle ────────────────────────────────────────────────────────────
 
     void Awake() {
         if (Instance != null) { Destroy(gameObject); return; }
         Instance = this;
+        DontDestroyOnLoad(gameObject);
 
         _canvas = GetComponent<Canvas>();
-        _canvas.renderMode  = RenderMode.ScreenSpaceOverlay;
+        _canvas.renderMode   = RenderMode.ScreenSpaceOverlay;
         _canvas.sortingOrder = 999;
+
+        // Add a CanvasScaler so the hand image is consistent across screen sizes
+        var scaler = GetComponent<CanvasScaler>();
+        if (scaler == null) scaler = gameObject.AddComponent<CanvasScaler>();
+        scaler.uiScaleMode         = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+        scaler.referenceResolution = new Vector2(1920, 1080);
+        scaler.matchWidthOrHeight  = 0.5f;
+
+        _myRT = GetComponent<RectTransform>();
 
         EnsureHandImage();
         Hide();
@@ -60,25 +72,9 @@ public class HandGestureUI : MonoBehaviour {
 
     // ── Public API ───────────────────────────────────────────────────────────
 
-    private void ReparentToCanvas(Canvas canvas) {
-        if (this == null || gameObject == null) return;
-        if (canvas != null) {
-            var root = canvas.rootCanvas;
-            if (root != null && transform.parent != root.transform) {
-                transform.SetParent(root.transform, false);
-                if (_canvas == null) _canvas = GetComponent<Canvas>();
-                _canvas.overrideSorting = true;
-                _canvas.sortingOrder = 999;
-            }
-        }
-    }
-
     /// <summary>Animated tap on a UI element. onDone fires after repeatCount taps.</summary>
     public void ShowTap(RectTransform target, Action onDone = null, int repeatCount = 3) {
         if (this == null || gameObject == null) return;
-        if (target != null) {
-            ReparentToCanvas(target.GetComponentInParent<Canvas>());
-        }
         StopGesture();
         _onHideDone = onDone;
         gameObject.SetActive(true);
@@ -89,9 +85,6 @@ public class HandGestureUI : MonoBehaviour {
     /// <summary>Animated drag from one UI element to another. onDone fires after repeatCount cycles.</summary>
     public void ShowDrag(RectTransform from, RectTransform to, Action onDone = null, int repeatCount = 2) {
         if (this == null || gameObject == null) return;
-        if (from != null) {
-            ReparentToCanvas(from.GetComponentInParent<Canvas>());
-        }
         StopGesture();
         _onHideDone = onDone;
         gameObject.SetActive(true);
@@ -105,10 +98,6 @@ public class HandGestureUI : MonoBehaviour {
         StopGesture();
         if (_handImage != null) _handImage.gameObject.SetActive(false);
         gameObject.SetActive(false);
-        if (transform.parent != null) {
-            transform.SetParent(null);
-            DontDestroyOnLoad(gameObject);
-        }
     }
 
     // ── Animations ───────────────────────────────────────────────────────────
@@ -119,7 +108,7 @@ public class HandGestureUI : MonoBehaviour {
 
         for (int i = 0; i < repeatCount; i++) {
             // Fade in at target position
-            Vector2 pos = WorldToOverlayPos(target);
+            Vector2 pos = TargetToLocalPos(target);
             _handRT.anchoredPosition = pos + new Vector2(0, 30f);
             cg.alpha = 0;
             yield return Fade(cg, 0, 1, 0.2f);
@@ -150,8 +139,8 @@ public class HandGestureUI : MonoBehaviour {
         var cg = _handImage.GetComponent<CanvasGroup>() ?? _handImage.gameObject.AddComponent<CanvasGroup>();
 
         for (int i = 0; i < repeatCount; i++) {
-            Vector2 fromPos = WorldToOverlayPos(from);
-            Vector2 toPos   = WorldToOverlayPos(to);
+            Vector2 fromPos = TargetToLocalPos(from);
+            Vector2 toPos   = TargetToLocalPos(to);
 
             // Appear at source
             _handRT.anchoredPosition = fromPos;
@@ -197,15 +186,29 @@ public class HandGestureUI : MonoBehaviour {
         }
     }
 
-    /// <summary>Converts a RectTransform's center to this overlay canvas's anchored position.</summary>
-    private Vector2 WorldToOverlayPos(RectTransform rt) {
+    /// <summary>
+    /// Converts a target RectTransform's center into this overlay canvas's local coordinates.
+    /// Works correctly regardless of whether the target lives in an Overlay or Camera-space canvas.
+    /// </summary>
+    private Vector2 TargetToLocalPos(RectTransform rt) {
+        // Find the camera used by the target's canvas (null for ScreenSpaceOverlay)
+        Camera targetCam = null;
+        var targetCanvas = rt.GetComponentInParent<Canvas>();
+        if (targetCanvas != null) {
+            var root = targetCanvas.rootCanvas;
+            if (root.renderMode != RenderMode.ScreenSpaceOverlay)
+                targetCam = root.worldCamera ?? Camera.main;
+        }
+
+        // Get world-space center of target, then convert to screen point using the correct camera
         Vector3[] corners = new Vector3[4];
         rt.GetWorldCorners(corners);
         Vector3 worldCenter = (corners[0] + corners[2]) / 2f;
-        // Convert to screen point then to our canvas local
-        Vector2 screenPoint = RectTransformUtility.WorldToScreenPoint(null, worldCenter);
+        Vector2 screenPoint = RectTransformUtility.WorldToScreenPoint(targetCam, worldCenter);
+
+        // Convert screen point into our overlay canvas's local space (camera is null for overlay)
         RectTransformUtility.ScreenPointToLocalPointInRectangle(
-            (RectTransform)transform, screenPoint, null, out Vector2 local);
+            _myRT, screenPoint, null, out Vector2 local);
         return local;
     }
 
