@@ -12,6 +12,7 @@ public class AdditionVisualTemplate : BaseTemplate {
     [SerializeField] private TMP_Text    _equationText;
     [SerializeField] private Button[]    _answerButtons;
     [SerializeField] private TMP_Text[]  _answerTexts;
+    [SerializeField] private TMP_Text    _operatorText;
 
     private AdditionVisualData _data;
     private bool _answered;
@@ -29,6 +30,18 @@ public class AdditionVisualTemplate : BaseTemplate {
         SpawnGroup(_groupBContainer, _data.groupB);
 
         _equationText.text = _data.showEquation ? _data.equation : _data.question;
+
+        if (_operatorText != null) {
+            string op = "+";
+            string sourceText = !string.IsNullOrEmpty(_data.equation) ? _data.equation : _data.question;
+            if (sourceText.Contains("-") || sourceText.Contains("−")) op = "−";
+            else if (sourceText.Contains("+")) op = "+";
+            else if (sourceText.Contains("x") || sourceText.Contains("×") || sourceText.Contains("*")) op = "×";
+            else if (sourceText.Contains("/") || sourceText.Contains("÷")) op = "÷";
+
+            _operatorText.text = op;
+            _operatorText.gameObject.SetActive(true);
+        }
 
         for (int i = 0; i < _answerButtons.Length; i++) {
             if (i < _data.options.Count) {
@@ -106,6 +119,12 @@ public class AdditionVisualTemplate : BaseTemplate {
 
     private void AnimateMerge() {
         if (_mergeTarget == null) return;
+
+        // Hide operator text during merge animation
+        if (_operatorText != null) {
+            _operatorText.gameObject.SetActive(false);
+        }
+
         Vector3 target = _mergeTarget.position;
         foreach (Transform t in _groupBContainer) {
             var captured = t.gameObject;
