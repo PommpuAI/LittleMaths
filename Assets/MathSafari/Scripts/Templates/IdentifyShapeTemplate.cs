@@ -48,6 +48,9 @@ public class IdentifyShapeTemplate : BaseTemplate {
     }
 
     private void ToggleSelect(int idx) {
+        // Reset feedback indicators whenever child modifies their selection
+        foreach (var c in _cards) c.HideFeedback();
+
         if (_selectedIndices.Contains(idx)) { _selectedIndices.Remove(idx); _cards[idx].Deselect(); }
         else                                { _selectedIndices.Add(idx);    _cards[idx].Select();   }
     }
@@ -62,14 +65,38 @@ public class IdentifyShapeTemplate : BaseTemplate {
             .Where(x => !x.item.isTarget)
             .All(x => !_selectedIndices.Contains(x.i));
 
+        // Display correct/wrong feedback on the cards
+        for (int i = 0; i < _cards.Count; i++) {
+            bool isTarget = _data.shapesToShow[i].isTarget;
+            bool isSelected = _selectedIndices.Contains(i);
+            if (isSelected) {
+                _cards[i].ShowFeedback(isTarget);
+            } else {
+                _cards[i].HideFeedback();
+            }
+        }
+
         bool correct = allTargetsSelected && noWrongSelected;
         if (correct) {
             if (_feedbackText != null) _feedbackText.text = "Great job!";
             _checkButton.interactable = false;
-            LeanTween.delayedCall(gameObject, 1f, () => Complete(true));
+            LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
         } else {
             RecordWrong();
             if (_feedbackText != null) _feedbackText.text = "Try again!";
+
+            // After 2 seconds: reset only the wrong selections automatically
+            LeanTween.delayedCall(gameObject, 2f, () => {
+                for (int i = 0; i < _cards.Count; i++) {
+                    bool isTarget = _data.shapesToShow[i].isTarget;
+                    bool isSelected = _selectedIndices.Contains(i);
+                    if (isSelected && !isTarget) {
+                        _selectedIndices.Remove(i);
+                        _cards[i].Deselect();
+                        _cards[i].HideFeedback();
+                    }
+                }
+            });
         }
     }
 
