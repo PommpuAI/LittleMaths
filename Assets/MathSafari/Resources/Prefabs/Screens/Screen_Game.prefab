@@ -1293,6 +1293,7 @@ GameObject:
   - component: {fileID: 1069197623526526847}
   - component: {fileID: 8606773557226181176}
   - component: {fileID: 2788209900025238527}
+  - component: {fileID: 8475738328823761162}
   m_Layer: 0
   m_Name: Home
   m_TagString: Untagged
@@ -1402,6 +1403,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &8475738328823761162
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3205816518708449009}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cf2f8c1a28e4bf8aa44146798f743b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnClickWithoutAnimation:
+    m_PersistentCalls:
+      m_Calls: []
+  IsMuted: 0
 --- !u!1 &3415148696204430466
 GameObject:
   m_ObjectHideFlags: 0
@@ -2187,6 +2204,7 @@ MonoBehaviour:
   - {fileID: 1611822931883267185}
   _nextButton: {fileID: 2251794093109506666}
   _congratsText: {fileID: 3087948855410697918}
+  _homeButton: {fileID: 8736829404813242574}
 --- !u!222 &4930625528033242543
 CanvasRenderer:
   m_ObjectHideFlags: 0

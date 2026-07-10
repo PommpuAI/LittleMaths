@@ -7,7 +7,7 @@ public class GameManager : MonoBehaviour {
     public CurriculumManager   Curriculum  { get; private set; }
     public ActivityLoader      Loader      { get; private set; }
     public ProgressManager     Progress    { get; private set; }
-    public AudioManager        Audio       { get; private set; }
+    public MathSafari.AudioManager Audio       { get; private set; }
     public ScreenManager       Screens     { get; private set; }
     public TopicManager        Topics      { get; private set; }
     public LearningPathManager Path        { get; private set; }
@@ -25,7 +25,7 @@ public class GameManager : MonoBehaviour {
         Curriculum = GetOrAdd<CurriculumManager>();
         Loader     = GetOrAdd<ActivityLoader>();
         Progress   = GetOrAdd<ProgressManager>();
-        Audio      = GetOrAdd<AudioManager>();
+        Audio      = GetOrAdd<MathSafari.AudioManager>();
         Screens    = GetOrAdd<ScreenManager>();
         Topics     = GetOrAdd<TopicManager>();
         Path       = GetOrAdd<LearningPathManager>();

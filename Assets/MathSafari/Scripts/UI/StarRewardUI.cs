@@ -8,12 +8,28 @@ public class StarRewardUI : MonoBehaviour {
     [SerializeField] private Image[]    _stars;
     [SerializeField] private Button     _nextButton;
     [SerializeField] private TMP_Text   _congratsText;
+    [SerializeField] private Button     _homeButton;
 
     private void Awake() {
         // Only hide _panel if it is a CHILD — not this object itself.
         // Hiding gameObject from Awake causes a self-deactivation loop when Show() calls SetActive(true).
         if (_panel != null && _panel != gameObject)
             _panel.SetActive(false);
+    }
+
+    private void Start() {
+        if (_homeButton != null) {
+            _homeButton.onClick.RemoveAllListeners();
+            _homeButton.onClick.AddListener(OnHomePressed);
+        }
+    }
+
+    private void OnHomePressed() {
+        GameManager.Instance?.Audio?.PlayButton();
+        string home = PlaySession.CurrentMode != PlaySession.Mode.None
+            ? PlaySession.ReturnScene : "MainMenu";
+        PlaySession.Clear();
+        GameManager.Instance?.Screens?.Show(home);
     }
 
     public void Show(int earned, System.Action onNext) =>

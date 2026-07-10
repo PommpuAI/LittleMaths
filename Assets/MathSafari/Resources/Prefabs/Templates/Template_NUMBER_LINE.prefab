@@ -149,6 +149,7 @@ GameObject:
   - component: {fileID: 2725876172658626431}
   - component: {fileID: 2602553857818472107}
   - component: {fileID: 6614477231263515854}
+  - component: {fileID: 1941846860102982302}
   m_Layer: 0
   m_Name: '>Btn'
   m_TagString: Untagged
@@ -278,6 +279,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1941846860102982302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2217258582463237965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cf2f8c1a28e4bf8aa44146798f743b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnClickWithoutAnimation:
+    m_PersistentCalls:
+      m_Calls: []
+  IsMuted: 0
 --- !u!1 &3709645854193940734
 GameObject:
   m_ObjectHideFlags: 0
@@ -864,6 +881,7 @@ GameObject:
   - component: {fileID: 4392770909404882824}
   - component: {fileID: 1690030548661694861}
   - component: {fileID: 9115205328957676947}
+  - component: {fileID: 9139874821603965131}
   m_Layer: 0
   m_Name: <Btn
   m_TagString: Untagged
@@ -993,6 +1011,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &9139874821603965131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6364441473732675711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cf2f8c1a28e4bf8aa44146798f743b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnClickWithoutAnimation:
+    m_PersistentCalls:
+      m_Calls: []
+  IsMuted: 0
 --- !u!1 &6538194046416356931
 GameObject:
   m_ObjectHideFlags: 0
@@ -1591,6 +1625,7 @@ GameObject:
   - component: {fileID: 8086243987358947300}
   - component: {fileID: 4938964847577546466}
   - component: {fileID: 4821231143291805600}
+  - component: {fileID: 8748316533616566073}
   m_Layer: 0
   m_Name: Check!Btn
   m_TagString: Untagged
@@ -1720,6 +1755,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &8748316533616566073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7632280875684490007}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cf2f8c1a28e4bf8aa44146798f743b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnClickWithoutAnimation:
+    m_PersistentCalls:
+      m_Calls: []
+  IsMuted: 0
 --- !u!1 &7838378999906253657
 GameObject:
   m_ObjectHideFlags: 0

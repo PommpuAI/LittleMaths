@@ -326,6 +326,7 @@ GameObject:
   - component: {fileID: 3407182948932063470}
   - component: {fileID: 6088128425522786431}
   - component: {fileID: 2047684731345301354}
+  - component: {fileID: 6205477285720661618}
   m_Layer: 0
   m_Name: CheckButton
   m_TagString: Untagged
@@ -436,6 +437,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &6205477285720661618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2246068178736339546}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cf2f8c1a28e4bf8aa44146798f743b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnClickWithoutAnimation:
+    m_PersistentCalls:
+      m_Calls: []
+  IsMuted: 0
 --- !u!1 &2485470326751569513
 GameObject:
   m_ObjectHideFlags: 0
