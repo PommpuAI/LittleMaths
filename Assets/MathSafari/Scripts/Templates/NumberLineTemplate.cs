@@ -15,11 +15,14 @@ public class NumberLineTemplate : BaseTemplate {
     [SerializeField] private Button     _checkBtn;
     [SerializeField] private TMP_Text   _hopCountText;
     [SerializeField] private Sprite     _highlightSprite;
+    [SerializeField] private Sprite     _nextPathSprite;
+    [SerializeField] private Sprite     _currentPathSprite;
 
     private NumberLineData       _data;
     private int                  _currentPos;
     private int                  _hopsLeft;
     private List<RectTransform>  _tokens = new();
+    private List<GameObject>     _spawnedPaths = new();
 
     protected override string GetVoicePrompt() => _data?.question;
 
@@ -51,6 +54,7 @@ public class NumberLineTemplate : BaseTemplate {
 
         UpdateHopperPosition(animate: false);
         UpdateHopCounter();
+        UpdatePaths();
 
         SpriteLoader.Load(_data.hopperSprite, s => {
             if (_hopperImage != null) _hopperImage.sprite = s;
@@ -94,6 +98,7 @@ public class NumberLineTemplate : BaseTemplate {
         _hopsLeft--;
         UpdateHopCounter();
         UpdateHopperPosition(animate: true);
+        UpdatePaths();
     }
 
     private void UpdateHopCounter() {
@@ -108,7 +113,7 @@ public class NumberLineTemplate : BaseTemplate {
         int idx = _currentPos - _data.lineStart;
         if (idx < 0 || idx >= _tokens.Count) return;
         // Use TransformPoint to scale the offset correctly with the canvas scaling
-        Vector3 targetPos = _tokens[idx].TransformPoint(new Vector3(0f, 30f, 0f));
+        Vector3 targetPos = _tokens[idx].TransformPoint(new Vector3(0f, 50f, 0f));
         if (animate)
             LeanTween.move(_hopperImage.gameObject, targetPos, 0.3f).setEase(LeanTweenType.easeOutBack);
         else
@@ -127,7 +132,76 @@ public class NumberLineTemplate : BaseTemplate {
                 _hopsLeft   = _data.hops;
                 UpdateHopCounter();
                 UpdateHopperPosition(animate: true);
+                UpdatePaths();
             });
         }
+    }
+
+    private void UpdatePaths() {
+        foreach (var p in _spawnedPaths) {
+            if (p != null) Destroy(p);
+        }
+        _spawnedPaths.Clear();
+
+        if (_tokens == null || _tokens.Count < 2 || _lineContainer == null) return;
+
+        int start = _data.startPosition;
+        int current = _currentPos;
+        int dir = (_data.correctAnswer >= start) ? 1 : -1;
+
+        // 1. Draw traversed paths with CurrentPath sprite
+        int minIdx = Mathf.Min(start, current);
+        int maxIdx = Mathf.Max(start, current);
+        for (int i = minIdx; i < maxIdx; i++) {
+            int tokenIdxA = i - _data.lineStart;
+            int tokenIdxB = (i + 1) - _data.lineStart;
+            if (tokenIdxA >= 0 && tokenIdxB < _tokens.Count) {
+                SpawnPathSprite(tokenIdxA, tokenIdxB, _currentPathSprite);
+            }
+        }
+
+        // 2. Draw next path with NextPath sprite (only if there are hops left)
+        if (_hopsLeft > 0) {
+            int nextPos = current + dir;
+            int nextMin = Mathf.Min(current, nextPos);
+            int nextMax = Mathf.Max(current, nextPos);
+            int tokenIdxA = nextMin - _data.lineStart;
+            int tokenIdxB = nextMax - _data.lineStart;
+            if (tokenIdxA >= 0 && tokenIdxB < _tokens.Count) {
+                SpawnPathSprite(tokenIdxA, tokenIdxB, _nextPathSprite);
+            }
+        }
+    }
+
+    private void SpawnPathSprite(int idxA, int idxB, Sprite sprite) {
+        if (sprite == null) return;
+
+        var pathGO = new GameObject("PathImage", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+        pathGO.transform.SetParent(_lineContainer.parent, false);
+
+        // Ensure path is rendered behind the hopper but in front of the line
+        pathGO.transform.SetSiblingIndex(_hopperImage.transform.GetSiblingIndex());
+
+        var pathRT = pathGO.GetComponent<RectTransform>();
+        pathRT.anchorMin = new Vector2(0.5f, 0.5f);
+        pathRT.anchorMax = new Vector2(0.5f, 0.5f);
+        pathRT.pivot     = new Vector2(0.5f, 0.5f);
+
+        var img = pathGO.GetComponent<Image>();
+        img.sprite = sprite;
+        img.preserveAspect = true;
+
+        // Calculate positions in parent coordinate space (BG)
+        Vector3 localPosA = _lineContainer.parent.InverseTransformPoint(_tokens[idxA].position);
+        Vector3 localPosB = _lineContainer.parent.InverseTransformPoint(_tokens[idxB].position);
+
+        // Midpoint with vertical offset (e.g. 35f local units above the line)
+        Vector3 localCenter = (localPosA + localPosB) * 0.5f + new Vector3(0f, 35f, 0f);
+        pathRT.anchoredPosition = localCenter;
+
+        float dist = Vector3.Distance(localPosA, localPosB);
+        pathRT.sizeDelta = new Vector2(dist, 55f);
+
+        _spawnedPaths.Add(pathGO);
     }
 }
