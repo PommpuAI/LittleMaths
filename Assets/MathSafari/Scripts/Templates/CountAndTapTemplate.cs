@@ -15,10 +15,12 @@ public class CountAndTapTemplate : BaseTemplate {
 
     private CountAndTapData _data;
     private HashSet<string> _selected = new();
+    private List<TapCard>   _cards = new();
 
     protected override void OnPopulate(JToken data) {
         _data = data.ToObject<CountAndTapData>();
         _selected.Clear();
+        _cards.Clear();
         _questionText.text = _data.question;
         if (_feedbackText != null) _feedbackText.text = string.Empty;
 
@@ -64,6 +66,7 @@ public class CountAndTapTemplate : BaseTemplate {
             var card = Instantiate(_tapCardPrefab, _grid.transform);
             BaseTemplate.EnableInstance(card);
             var tc   = card.GetComponent<TapCard>();
+            _cards.Add(tc);
             SpriteLoader.Load(obj.sprite, s => tc.SetSprite(s));
             var capturedObj = obj;
             tc.OnTap += () => ToggleSelect(capturedObj.id, tc);
@@ -74,6 +77,11 @@ public class CountAndTapTemplate : BaseTemplate {
     }
 
     private void ToggleSelect(string id, TapCard card) {
+        // Reset feedback indicators whenever child modifies their selection
+        foreach (var c in _cards) {
+            if (c != null) c.HideFeedback();
+        }
+
         if (_selected.Contains(id)) { _selected.Remove(id); card.Deselect(); }
         else                        { _selected.Add(id);    card.Select();   }
     }
@@ -85,6 +93,18 @@ public class CountAndTapTemplate : BaseTemplate {
         bool noDistractorPicked = _data.objects.Where(o => !o.isTappable).All(o => !_selected.Contains(o.id));
         bool correct = allTargetSelected && noDistractorPicked;
 
+        // Display correct/wrong feedback on the cards
+        for (int i = 0; i < _cards.Count; i++) {
+            if (_cards[i] == null) continue;
+            bool isTarget = _data.objects[i].isTappable;
+            bool isSelected = _selected.Contains(_data.objects[i].id);
+            if (isSelected) {
+                _cards[i].ShowFeedback(isTarget);
+            } else {
+                _cards[i].HideFeedback();
+            }
+        }
+
         if (correct) {
             if (_feedbackText != null) _feedbackText.text = _data.feedbackCorrect;
             _checkButton.interactable = false;
@@ -92,6 +112,20 @@ public class CountAndTapTemplate : BaseTemplate {
         } else {
             if (_feedbackText != null) _feedbackText.text = _data.feedbackWrong;
             RecordWrong();
+
+            // Reset only the wrong selections automatically after 2 seconds
+            LeanTween.delayedCall(gameObject, 2f, () => {
+                for (int i = 0; i < _cards.Count; i++) {
+                    if (_cards[i] == null) continue;
+                    bool isTarget = _data.objects[i].isTappable;
+                    bool isSelected = _selected.Contains(_data.objects[i].id);
+                    if (isSelected && !isTarget) {
+                        _selected.Remove(_data.objects[i].id);
+                        _cards[i].Deselect();
+                        _cards[i].HideFeedback();
+                    }
+                }
+            });
         }
     }
 

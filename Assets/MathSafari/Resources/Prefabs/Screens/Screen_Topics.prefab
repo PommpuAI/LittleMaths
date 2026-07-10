@@ -1029,6 +1029,7 @@ GameObject:
   - component: {fileID: 5990135274283603756}
   - component: {fileID: 6793006210837407322}
   - component: {fileID: 4318915200672318669}
+  - component: {fileID: 3989451216336415478}
   m_Layer: 0
   m_Name: < Back
   m_TagString: Untagged
@@ -1154,6 +1155,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &3989451216336415478
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4603185663088589552}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &4790315595258203777
 GameObject:
   m_ObjectHideFlags: 0
@@ -1486,6 +1500,7 @@ GameObject:
   - component: {fileID: 1754256172559250493}
   - component: {fileID: 5687613740790860923}
   - component: {fileID: 7244968153384310017}
+  - component: {fileID: 7970474631602453389}
   m_Layer: 0
   m_Name: TopicCardPrefab
   m_TagString: Untagged
@@ -1632,6 +1647,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &7970474631602453389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5366691464359708573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &5428438455647059883
 GameObject:
   m_ObjectHideFlags: 0
@@ -1860,6 +1888,7 @@ GameObject:
   - component: {fileID: 1914581871664291604}
   - component: {fileID: 598235963398566914}
   - component: {fileID: 5369866242238600611}
+  - component: {fileID: 4671250934282063375}
   m_Layer: 0
   m_Name: GradeTabPrefab
   m_TagString: Untagged
@@ -2044,6 +2073,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &4671250934282063375
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7698134118497108620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &9136736608721031645
 GameObject:
   m_ObjectHideFlags: 0

@@ -1146,6 +1146,7 @@ GameObject:
   - component: {fileID: 2107767689491195487}
   - component: {fileID: 5850936157535376886}
   - component: {fileID: 4418633200538043057}
+  - component: {fileID: 6236610115786988400}
   m_Layer: 0
   m_Name: NextButton
   m_TagString: Untagged
@@ -1272,6 +1273,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &6236610115786988400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6778392684531767612}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &7842214159847571034
 GameObject:
   m_ObjectHideFlags: 0

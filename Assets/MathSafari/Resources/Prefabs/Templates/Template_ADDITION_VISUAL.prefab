@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5536951465970650042}
   - component: {fileID: 3840613167746130816}
   - component: {fileID: 2638192253825579793}
+  - component: {fileID: 4942943812930358597}
   m_Layer: 0
   m_Name: Ans3
   m_TagString: Untagged
@@ -138,6 +139,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &4942943812930358597
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 517394139568976408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &584451048464788796
 GameObject:
   m_ObjectHideFlags: 0
@@ -423,6 +437,7 @@ GameObject:
   - component: {fileID: 3298208991656763827}
   - component: {fileID: 7775921103638238426}
   - component: {fileID: 3853875821057177820}
+  - component: {fileID: 6803968930373996079}
   m_Layer: 0
   m_Name: Ans2
   m_TagString: Untagged
@@ -548,6 +563,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &6803968930373996079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 753178307833603766}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &1056723022462938466
 GameObject:
   m_ObjectHideFlags: 0
@@ -697,6 +725,7 @@ GameObject:
   - component: {fileID: 5129343104837575}
   - component: {fileID: 507521032246498943}
   - component: {fileID: 8517745480957705575}
+  - component: {fileID: 2455131286443748296}
   m_Layer: 0
   m_Name: Ans1
   m_TagString: Untagged
@@ -822,6 +851,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &2455131286443748296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1209776949381413961}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &3076050352761360904
 GameObject:
   m_ObjectHideFlags: 0
@@ -1820,6 +1862,7 @@ GameObject:
   - component: {fileID: 1806507526395774850}
   - component: {fileID: 912491637228405115}
   - component: {fileID: 1197190106829369769}
+  - component: {fileID: 1638371097225655200}
   m_Layer: 0
   m_Name: Ans0
   m_TagString: Untagged
@@ -1945,6 +1988,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &1638371097225655200
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8435395657809259804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &8651159263457157078
 GameObject:
   m_ObjectHideFlags: 0

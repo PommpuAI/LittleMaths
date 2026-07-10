@@ -833,6 +833,7 @@ GameObject:
   - component: {fileID: 1638661601608204906}
   - component: {fileID: 3411840040365860609}
   - component: {fileID: 2946867232926470798}
+  - component: {fileID: 2298337848679624761}
   m_Layer: 0
   m_Name: Continue!
   m_TagString: Untagged
@@ -961,6 +962,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &2298337848679624761
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1323669584917309663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &1560165776079132957
 GameObject:
   m_ObjectHideFlags: 0
@@ -1185,6 +1199,7 @@ GameObject:
   - component: {fileID: 2993117436447654321}
   - component: {fileID: 1463572660739673412}
   - component: {fileID: 7655763885199712834}
+  - component: {fileID: 2925924820190378436}
   m_Layer: 0
   m_Name: HomeButton
   m_TagString: Untagged
@@ -1309,6 +1324,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &2925924820190378436
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2171945604278824423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &2222928251357633843
 GameObject:
   m_ObjectHideFlags: 0
@@ -2319,6 +2347,7 @@ GameObject:
   - component: {fileID: 3337481293916204436}
   - component: {fileID: 2502724822428804453}
   - component: {fileID: 3625645797604956499}
+  - component: {fileID: 1046124586754119951}
   m_Layer: 0
   m_Name: SoundButton
   m_TagString: Untagged
@@ -2443,6 +2472,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &1046124586754119951
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5058311302702488106}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &5220686673031983330
 GameObject:
   m_ObjectHideFlags: 0
@@ -3601,6 +3643,7 @@ GameObject:
   - component: {fileID: 3454538590933929491}
   - component: {fileID: 5141722177885563688}
   - component: {fileID: 3439234649328116244}
+  - component: {fileID: 1038909592761401958}
   m_Layer: 0
   m_Name: Pick a Topic
   m_TagString: Untagged
@@ -3729,6 +3772,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &1038909592761401958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8271249194652389671}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &8372895700319034619
 GameObject:
   m_ObjectHideFlags: 0

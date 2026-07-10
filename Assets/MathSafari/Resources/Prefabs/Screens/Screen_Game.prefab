@@ -886,6 +886,7 @@ GameObject:
   - component: {fileID: 5965920635652899180}
   - component: {fileID: 3867077864301887663}
   - component: {fileID: 8736829404813242574}
+  - component: {fileID: 1099005535667200127}
   m_Layer: 0
   m_Name: Home
   m_TagString: Untagged
@@ -995,6 +996,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1099005535667200127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2418907727211186994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cf2f8c1a28e4bf8aa44146798f743b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnClickWithoutAnimation:
+    m_PersistentCalls:
+      m_Calls: []
+  IsMuted: 0
 --- !u!1 &2481075498162801231
 GameObject:
   m_ObjectHideFlags: 0
@@ -1294,6 +1311,7 @@ GameObject:
   - component: {fileID: 8606773557226181176}
   - component: {fileID: 2788209900025238527}
   - component: {fileID: 8475738328823761162}
+  - component: {fileID: 4674794536202666930}
   m_Layer: 0
   m_Name: Home
   m_TagString: Untagged
@@ -1419,6 +1437,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &4674794536202666930
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3205816518708449009}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &3415148696204430466
 GameObject:
   m_ObjectHideFlags: 0
@@ -1579,6 +1610,7 @@ GameObject:
   - component: {fileID: 1763821223189429428}
   - component: {fileID: 8706003257412318467}
   - component: {fileID: 2251794093109506666}
+  - component: {fileID: 7093829528434706607}
   m_Layer: 0
   m_Name: Next!
   m_TagString: Untagged
@@ -1688,6 +1720,22 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &7093829528434706607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4732606862532045149}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cf2f8c1a28e4bf8aa44146798f743b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OnClickWithoutAnimation:
+    m_PersistentCalls:
+      m_Calls: []
+  IsMuted: 0
 --- !u!1 &5093747661599067547
 GameObject:
   m_ObjectHideFlags: 0

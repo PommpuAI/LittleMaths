@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 7485690432005996157}
   - component: {fileID: 5648004009003036352}
   - component: {fileID: 4550912150627956845}
+  - component: {fileID: 8054903616378263922}
   m_Layer: 0
   m_Name: TapButton
   m_TagString: Untagged
@@ -137,6 +138,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &8054903616378263922
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 793996093699438014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &1934594737426298349
 GameObject:
   m_ObjectHideFlags: 0
@@ -300,6 +314,7 @@ GameObject:
   - component: {fileID: 1232439293836213864}
   - component: {fileID: 6215472993932747965}
   - component: {fileID: 7593543647562721630}
+  - component: {fileID: 164840372930765525}
   m_Layer: 0
   m_Name: TapButton
   m_TagString: Untagged
@@ -424,6 +439,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &164840372930765525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3348439947567721679}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &3860852691656975304
 GameObject:
   m_ObjectHideFlags: 0

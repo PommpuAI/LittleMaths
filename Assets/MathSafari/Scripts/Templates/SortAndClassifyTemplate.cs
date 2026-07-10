@@ -107,13 +107,24 @@ public class SortAndClassifyTemplate : BaseTemplate {
         if (itemType == acceptType) {
             var drag = itemGO.GetComponent<DraggableSortItem>();
             if (drag != null) drag.PlaceInto(zone.ItemsContainer != null ? zone.ItemsContainer : zone.transform);
+            
+            // Correct drop: scale up and down (punch scale)
+            LTHelper.PunchScale(zone.gameObject, Vector3.one * 0.15f, 0.3f);
+            
             GameManager.Instance.Audio.PlaySFX("audio/sfx/pop.mp3");
             _correctlyPlaced++;
             if (_correctlyPlaced >= _data.items.Count)
                 LeanTween.delayedCall(gameObject, 0.5f, () => Complete(true));
         } else {
             RecordWrong();
-            LTHelper.ShakeX(zone.gameObject, 0.3f, 5f);
+            
+            // Wrong drop: gentle rotation wiggle shake to avoid layout-group translation conflict
+            LeanTween.cancel(zone.gameObject);
+            zone.transform.localRotation = Quaternion.identity;
+            LeanTween.rotateAroundLocal(zone.gameObject, Vector3.forward, 4f, 0.08f)
+                .setLoopPingPong(2)
+                .setOnComplete(() => zone.transform.localRotation = Quaternion.identity);
+
             GameManager.Instance.Audio.PlaySFX("audio/sfx/wrong.mp3");
         }
     }

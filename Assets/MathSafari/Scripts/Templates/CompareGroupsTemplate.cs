@@ -33,8 +33,12 @@ public class CompareGroupsTemplate : BaseTemplate {
             LeanTween.delayedCall(gameObject, 1f, () => Complete(true));
         } else {
             RecordWrong();
-            (tapped == "A" ? _panelA : _panelB).AnimateWrong();
-            LeanTween.delayedCall(gameObject, 0.6f, () => _interactable = true);
+            var panel = tapped == "A" ? _panelA : _panelB;
+            panel.AnimateWrong();
+            LeanTween.delayedCall(gameObject, 0.8f, () => {
+                if (panel != null) panel.ResetTint();
+                _interactable = true;
+            });
         }
     }
 }

@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using LeanTweenNew;
 
 public class GroupPanel : MonoBehaviour {
     [SerializeField] private GridLayoutGroup _grid;
@@ -9,7 +10,14 @@ public class GroupPanel : MonoBehaviour {
     [SerializeField] private TMP_Text   _countLabel;
     [SerializeField] private Button     _tapButton;
 
-    private int _count;
+    private int   _count;
+    private Image _bgImage;
+    private Color _originalColor = Color.white;
+
+    private void Awake() {
+        _bgImage = GetComponent<Image>();
+        if (_bgImage != null) _originalColor = _bgImage.color;
+    }
 
     public void Setup(List<string> sprites, int count, System.Action onTap, bool showCount = true) {
         _count = count;
@@ -66,9 +74,40 @@ public class GroupPanel : MonoBehaviour {
     /// <summary>Show the group's count — called after the child answers.</summary>
     public void RevealCount() => _countLabel.text = _count.ToString();
 
-    public void AnimateCorrect() =>
+    public void AnimateCorrect() {
         LTHelper.PunchScale(gameObject, Vector3.one * 0.2f, 0.4f);
+        if (_bgImage != null) {
+            Color greenTint = new Color(0.8f, 1f, 0.8f, _originalColor.a);
+            ColorImageOnly(_bgImage, greenTint, 0.2f);
+        }
+    }
 
-    public void AnimateWrong() =>
-        LTHelper.ShakeX(gameObject, 0.4f, 10f);
+    public void AnimateWrong() {
+        // Gentle rotation wiggle instead of localPosition shake
+        LeanTween.cancel(gameObject);
+        transform.localRotation = Quaternion.identity;
+        LeanTween.rotateAroundLocal(gameObject, Vector3.forward, 4f, 0.08f)
+            .setLoopPingPong(2)
+            .setOnComplete(() => transform.localRotation = Quaternion.identity);
+
+        if (_bgImage != null) {
+            Color redTint = new Color(1f, 0.8f, 0.8f, _originalColor.a);
+            ColorImageOnly(_bgImage, redTint, 0.2f);
+        }
+    }
+
+    public void ResetTint() {
+        if (_bgImage != null) {
+            ColorImageOnly(_bgImage, _originalColor, 0.3f);
+        }
+    }
+
+    private void ColorImageOnly(Image img, Color to, float dur) {
+        if (img == null) return;
+        Color from = img.color;
+        LeanTween.value(img.gameObject, from, to, dur)
+            .setOnUpdate((Color c) => {
+                if (img != null) img.color = c;
+            });
+    }
 }

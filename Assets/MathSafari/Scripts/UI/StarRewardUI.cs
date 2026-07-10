@@ -10,7 +10,17 @@ public class StarRewardUI : MonoBehaviour {
     [SerializeField] private TMP_Text   _congratsText;
     [SerializeField] private Button     _homeButton;
 
+    private ParticleSystem[] _confettiParticles;
+
     private void Awake() {
+        // Find all particle systems in children (including inactive ones)
+        _confettiParticles = GetComponentsInChildren<ParticleSystem>(true);
+        foreach (var ps in _confettiParticles) {
+            var main = ps.main;
+            main.playOnAwake = false;
+            ps.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+        }
+
         // Only hide _panel if it is a CHILD — not this object itself.
         // Hiding gameObject from Awake causes a self-deactivation loop when Show() calls SetActive(true).
         if (_panel != null && _panel != gameObject)
@@ -46,7 +56,25 @@ public class StarRewardUI : MonoBehaviour {
             LeanTween.scale(_panel, Vector3.one, 0.35f).setEase(LeanTweenType.easeOutBack);
         }
 
-        if (earned > 0) GameManager.Instance?.Audio.PlayWin();
+        if (earned > 0) {
+            GameManager.Instance?.Audio.PlayWin();
+
+            // Stop any playing confetti from a previous reward screen
+            if (_confettiParticles != null) {
+                foreach (var ps in _confettiParticles) {
+                    if (ps != null) ps.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+                }
+            }
+
+            // Play confetti after a 1.0 second delay (once all star punch animations finish)
+            LeanTween.delayedCall(_panel != null ? _panel : gameObject, 1.0f, () => {
+                if (_confettiParticles != null) {
+                    foreach (var ps in _confettiParticles) {
+                        if (ps != null) ps.Play();
+                    }
+                }
+            });
+        }
 
         if (_congratsText != null) {
             _congratsText.text = earned >= available && available > 0 ? "Perfect!" :

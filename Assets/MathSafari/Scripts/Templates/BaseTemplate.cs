@@ -43,13 +43,22 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
             TutorialManager.Instance.MarkSeen(tplType);
             // Speak question first; after it finishes, speak tutorial phrase then show gesture.
             VoiceGuide.Instance?.SpeakQuestion(GetVoicePrompt(), () => {
+                if (this == null || gameObject == null) return;
                 VoiceGuide.Instance?.SpeakTutorial();
-                LeanTween.delayedCall(gameObject, 2f, () => ShowTutorial(OnTutorialDone));
+                LeanTween.delayedCall(gameObject, 2f, () => {
+                    if (this != null && gameObject != null) {
+                        ShowTutorial(OnTutorialDone);
+                    }
+                });
             });
         } else {
             // Inactivity watch starts only after the question VO finishes so the
             // timer doesn't count down while the child is still listening.
-            VoiceGuide.Instance?.SpeakQuestion(GetVoicePrompt(), StartInactivityWatch);
+            VoiceGuide.Instance?.SpeakQuestion(GetVoicePrompt(), () => {
+                if (this != null && gameObject != null) {
+                    StartInactivityWatch();
+                }
+            });
         }
     }
 

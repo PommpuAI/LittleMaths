@@ -570,6 +570,7 @@ GameObject:
   - component: {fileID: 8490755090330324858}
   - component: {fileID: 2909330268716061582}
   - component: {fileID: 6472600430629093441}
+  - component: {fileID: 2042527735126324545}
   m_Layer: 0
   m_Name: NumberCardPrefab
   m_TagString: Untagged
@@ -695,6 +696,19 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   IsMuted: 0
+--- !u!114 &2042527735126324545
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2453510868424851734}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8fbc2141b43549cc8535c2325b5c53c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _soundType: 0
 --- !u!1 &3435565704871919139
 GameObject:
   m_ObjectHideFlags: 0
