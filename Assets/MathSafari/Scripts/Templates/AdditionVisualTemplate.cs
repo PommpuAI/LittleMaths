@@ -48,8 +48,9 @@ public class AdditionVisualTemplate : BaseTemplate {
                 _answerTexts[i].text = _data.options[i];
                 _answerButtons[i].gameObject.SetActive(true);
                 string opt = _data.options[i];
-                _answerButtons[i].onClick.RemoveAllListeners();
-                _answerButtons[i].onClick.AddListener(() => HandleAnswer(opt));
+                Button btn = _answerButtons[i];
+                btn.onClick.RemoveAllListeners();
+                btn.onClick.AddListener(() => HandleAnswer(opt, btn));
             } else {
                 _answerButtons[i].gameObject.SetActive(false);
             }
@@ -104,16 +105,31 @@ public class AdditionVisualTemplate : BaseTemplate {
         }
     }
 
-    private void HandleAnswer(string chosen) {
+    private void HandleAnswer(string chosen, Button clickedButton) {
         if (_answered) return;
         bool correct = int.TryParse(chosen, out int val) && val == _data.correctAnswer;
         if (correct) {
             _answered = true;
             foreach (var btn in _answerButtons) btn.interactable = false;
-            AnimateMerge();
+            
+            // Correct answer: punch scale clicked button up and down
+            if (clickedButton != null) {
+                LTHelper.PunchScale(clickedButton.gameObject, Vector3.one * 0.15f, 0.3f);
+            }
+
+            // AnimateMerge();
             LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
         } else {
             RecordWrong();
+
+            // Wrong answer: gentle rotation wiggle shake on the clicked button
+            if (clickedButton != null) {
+                LeanTween.cancel(clickedButton.gameObject);
+                clickedButton.transform.localRotation = Quaternion.identity;
+                LeanTween.rotateAroundLocal(clickedButton.gameObject, Vector3.forward, 4f, 0.08f)
+                    .setLoopPingPong(2)
+                    .setOnComplete(() => clickedButton.transform.localRotation = Quaternion.identity);
+            }
         }
     }
 

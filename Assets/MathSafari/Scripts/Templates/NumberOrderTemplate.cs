@@ -76,7 +76,13 @@ public class NumberOrderTemplate : BaseTemplate {
                 LeanTween.delayedCall(gameObject, 0.5f, () => Complete(true));
         } else {
             RecordWrong();
-            LTHelper.ShakeX(card, 0.4f, 8f);
+            // Gentle rotation wiggle shake to avoid layout-group translation conflict
+            LeanTween.cancel(card);
+            card.transform.localRotation = Quaternion.identity;
+            LeanTween.rotateAroundLocal(card, Vector3.forward, 4f, 0.08f)
+                .setLoopPingPong(2)
+                .setOnComplete(() => card.transform.localRotation = Quaternion.identity);
+
             if (_feedbackText != null) _feedbackText.text = "Find the right order!";
         }
     }
