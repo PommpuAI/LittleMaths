@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using MathSafari;
 
 /// <summary>
 /// The single guided journey through the whole curriculum: every unit in order,

@@ -1,5 +1,6 @@
 using UnityEngine;
 using Newtonsoft.Json;
+using MathSafari;
 
 public class CurriculumManager : MonoBehaviour {
     public CurriculumRoot Data            { get; private set; }

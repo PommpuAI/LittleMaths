@@ -2,6 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using LeanTweenNew;
+using MathSafari;
 
 public class StarRewardUI : MonoBehaviour {
     [SerializeField] private GameObject _panel;

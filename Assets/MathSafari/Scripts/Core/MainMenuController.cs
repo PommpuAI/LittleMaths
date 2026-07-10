@@ -2,6 +2,7 @@ using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using MathSafari;
 
 public class MainMenuController : MonoBehaviour {
     [SerializeField] private Button   _playButton;      // "Continue" — guided learning path

@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using MathSafari;
 
 /// <summary>
 /// Detects when the player hasn't touched the screen for TimeoutSeconds.

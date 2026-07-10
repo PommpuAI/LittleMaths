@@ -2,6 +2,7 @@ using System;
 using Newtonsoft.Json.Linq;
 using UnityEngine;
 using LeanTweenNew;
+using MathSafari;
 
 /// <summary>
 /// Base class for all activity templates. Handles:

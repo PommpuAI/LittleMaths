@@ -1,5 +1,6 @@
 using Newtonsoft.Json.Linq;
 using UnityEngine;
+using MathSafari;
 
 public class ActivityLoader : MonoBehaviour {
     [SerializeField] private Transform _templateParent;

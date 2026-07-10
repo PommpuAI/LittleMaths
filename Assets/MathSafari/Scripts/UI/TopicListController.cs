@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using MathSafari;
 
 /// <summary>
 /// Topics scene: one tab per grade, a scrollable grid of topic cards below.

@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using MathSafari;
 
 public class ActivityListPanel : MonoBehaviour {
     [SerializeField] private GameObject  _panel;

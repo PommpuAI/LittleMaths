@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using Newtonsoft.Json;
 using UnityEngine;
+using MathSafari;
 
 /// <summary>
 /// Owns the child's saved progress. Persists a ProfileProgress JSON file locally

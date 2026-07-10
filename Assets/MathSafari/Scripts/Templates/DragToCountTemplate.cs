@@ -5,6 +5,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using LeanTweenNew;
+using MathSafari;
 
 public class DragToCountTemplate : BaseTemplate {
     [SerializeField] private TMP_Text   _questionText;

@@ -3,6 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using LeanTweenNew;
+using MathSafari;
 
 public class QuizMultipleChoiceTemplate : BaseTemplate {
     [SerializeField] private TMP_Text     _questionText;

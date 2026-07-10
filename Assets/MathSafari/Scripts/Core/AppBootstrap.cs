@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using MathSafari;
 
 /// <summary>
 /// Lives in the (only) scene. Holds the loading overlay up until the curriculum,

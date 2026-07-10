@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using MathSafari;
 
 public class UnitCard : MonoBehaviour {
     [SerializeField] private TMP_Text _titleText;
