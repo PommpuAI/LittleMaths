@@ -95,7 +95,13 @@ public class NumberLineTemplate : BaseTemplate {
         int next = Mathf.Clamp(_currentPos + dir, _data.lineStart, _data.lineEnd);
         if (next == _currentPos) return;
         _currentPos = next;
-        _hopsLeft--;
+        
+        if (_currentPos == _data.startPosition) {
+            _hopsLeft = _data.hops;
+        } else {
+            _hopsLeft--;
+        }
+
         UpdateHopCounter();
         UpdateHopperPosition(animate: true);
         UpdatePaths();
@@ -147,33 +153,27 @@ public class NumberLineTemplate : BaseTemplate {
 
         int start = _data.startPosition;
         int current = _currentPos;
-        int dir = (_data.correctAnswer >= start) ? 1 : -1;
 
-        // 1. Draw traversed paths with CurrentPath sprite
+        // Draw traversed paths
         int minIdx = Mathf.Min(start, current);
         int maxIdx = Mathf.Max(start, current);
+        
+        // The last hop index is where the hopper currently landed
+        int lastHopIdx = (current > start) ? (current - 1) : current;
+        bool flipX = (current < start);
+
         for (int i = minIdx; i < maxIdx; i++) {
             int tokenIdxA = i - _data.lineStart;
             int tokenIdxB = (i + 1) - _data.lineStart;
             if (tokenIdxA >= 0 && tokenIdxB < _tokens.Count) {
-                SpawnPathSprite(tokenIdxA, tokenIdxB, _currentPathSprite);
-            }
-        }
-
-        // 2. Draw next path with NextPath sprite (only if there are hops left)
-        if (_hopsLeft > 0) {
-            int nextPos = current + dir;
-            int nextMin = Mathf.Min(current, nextPos);
-            int nextMax = Mathf.Max(current, nextPos);
-            int tokenIdxA = nextMin - _data.lineStart;
-            int tokenIdxB = nextMax - _data.lineStart;
-            if (tokenIdxA >= 0 && tokenIdxB < _tokens.Count) {
-                SpawnPathSprite(tokenIdxA, tokenIdxB, _nextPathSprite);
+                bool isLastHop = (i == lastHopIdx);
+                Sprite spriteToUse = isLastHop ? _nextPathSprite : _currentPathSprite;
+                SpawnPathSprite(tokenIdxA, tokenIdxB, spriteToUse, flipX);
             }
         }
     }
 
-    private void SpawnPathSprite(int idxA, int idxB, Sprite sprite) {
+    private void SpawnPathSprite(int idxA, int idxB, Sprite sprite, bool flipX) {
         if (sprite == null) return;
 
         var pathGO = new GameObject("PathImage", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
@@ -186,6 +186,7 @@ public class NumberLineTemplate : BaseTemplate {
         pathRT.anchorMin = new Vector2(0.5f, 0.5f);
         pathRT.anchorMax = new Vector2(0.5f, 0.5f);
         pathRT.pivot     = new Vector2(0.5f, 0.5f);
+        pathRT.localScale = new Vector3(flipX ? -1f : 1f, 1f, 1f);
 
         var img = pathGO.GetComponent<Image>();
         img.sprite = sprite;

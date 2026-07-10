@@ -12249,7 +12249,13 @@
                   "questionId": "q1",
                   "questionText": "0 + 0 = ?",
                   "questionAudio": "audio/u07/a033_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "-1",
                     "0",
@@ -12262,7 +12268,13 @@
                   "questionId": "q2",
                   "questionText": "3 + 0 = ?",
                   "questionAudio": "audio/u07/a033_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "3",
@@ -12275,7 +12287,13 @@
                   "questionId": "q3",
                   "questionText": "1 + 4 = ?",
                   "questionAudio": "audio/u07/a033_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -12288,7 +12306,13 @@
                   "questionId": "q4",
                   "questionText": "3 + 1 = ?",
                   "questionAudio": "audio/u07/a033_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -12321,7 +12345,13 @@
                   "questionId": "q1",
                   "questionText": "2 + 2 = ?",
                   "questionAudio": "audio/u07/a034_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -12334,7 +12364,13 @@
                   "questionId": "q2",
                   "questionText": "3 + 2 = ?",
                   "questionAudio": "audio/u07/a034_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -12347,7 +12383,13 @@
                   "questionId": "q3",
                   "questionText": "2 + 1 = ?",
                   "questionAudio": "audio/u07/a034_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "3",
@@ -12360,7 +12402,13 @@
                   "questionId": "q4",
                   "questionText": "4 + 0 = ?",
                   "questionAudio": "audio/u07/a034_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -12393,7 +12441,13 @@
                   "questionId": "q1",
                   "questionText": "4 + 1 = ?",
                   "questionAudio": "audio/u07/a035_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -12406,7 +12460,13 @@
                   "questionId": "q2",
                   "questionText": "1 + 3 = ?",
                   "questionAudio": "audio/u07/a035_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -12419,7 +12479,13 @@
                   "questionId": "q3",
                   "questionText": "5 + 0 = ?",
                   "questionAudio": "audio/u07/a035_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -12432,7 +12498,13 @@
                   "questionId": "q4",
                   "questionText": "1 + 2 = ?",
                   "questionAudio": "audio/u07/a035_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "3",
@@ -15504,7 +15576,13 @@
                   "questionId": "q1",
                   "questionText": "3 + 2 = ?",
                   "questionAudio": "audio/u08/a093_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -15517,7 +15595,13 @@
                   "questionId": "q2",
                   "questionText": "3 + 4 = ?",
                   "questionAudio": "audio/u08/a093_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "5",
                     "7",
@@ -15530,7 +15614,13 @@
                   "questionId": "q3",
                   "questionText": "1 + 7 = ?",
                   "questionAudio": "audio/u08/a093_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -15543,7 +15633,13 @@
                   "questionId": "q4",
                   "questionText": "1 + 4 = ?",
                   "questionAudio": "audio/u08/a093_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -15576,7 +15672,13 @@
                   "questionId": "q1",
                   "questionText": "6 + 1 = ?",
                   "questionAudio": "audio/u08/a094_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "5",
                     "7",
@@ -15589,7 +15691,13 @@
                   "questionId": "q2",
                   "questionText": "1 + 5 = ?",
                   "questionAudio": "audio/u08/a094_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -15602,7 +15710,13 @@
                   "questionId": "q3",
                   "questionText": "1 + 8 = ?",
                   "questionAudio": "audio/u08/a094_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "8",
                     "9",
@@ -15615,7 +15729,13 @@
                   "questionId": "q4",
                   "questionText": "4 + 6 = ?",
                   "questionAudio": "audio/u08/a094_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "8",
                     "9",
@@ -15648,7 +15768,13 @@
                   "questionId": "q1",
                   "questionText": "2 + 3 = ?",
                   "questionAudio": "audio/u08/a095_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -15661,7 +15787,13 @@
                   "questionId": "q2",
                   "questionText": "0 + 7 = ?",
                   "questionAudio": "audio/u08/a095_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "5",
                     "7",
@@ -15674,7 +15806,13 @@
                   "questionId": "q3",
                   "questionText": "1 + 3 = ?",
                   "questionAudio": "audio/u08/a095_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -15687,7 +15825,13 @@
                   "questionId": "q4",
                   "questionText": "2 + 5 = ?",
                   "questionAudio": "audio/u08/a095_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "5",
                     "7",
@@ -21654,7 +21798,13 @@
                   "questionId": "q1",
                   "questionText": "1 + 4 = ?",
                   "questionAudio": "audio/u09/a178_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -21667,7 +21817,13 @@
                   "questionId": "q2",
                   "questionText": "0 + 6 = ?",
                   "questionAudio": "audio/u09/a178_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -21680,7 +21836,14 @@
                   "questionId": "q3",
                   "questionText": "10 + 0 = ?",
                   "questionAudio": "audio/u09/a178_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "8",
                     "9",
@@ -21693,7 +21856,14 @@
                   "questionId": "q4",
                   "questionText": "0 + 10 = ?",
                   "questionAudio": "audio/u09/a178_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "8",
                     "9",
@@ -21726,7 +21896,14 @@
                   "questionId": "q1",
                   "questionText": "3 + 12 = ?",
                   "questionAudio": "audio/u09/a179_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "13",
                     "14",
@@ -21739,7 +21916,13 @@
                   "questionId": "q2",
                   "questionText": "3 + 5 = ?",
                   "questionAudio": "audio/u09/a179_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -21752,7 +21935,13 @@
                   "questionId": "q3",
                   "questionText": "4 + 9 = ?",
                   "questionAudio": "audio/u09/a179_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "11",
                     "13",
@@ -21765,7 +21954,14 @@
                   "questionId": "q4",
                   "questionText": "12 + 2 = ?",
                   "questionAudio": "audio/u09/a179_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "12",
                     "13",
@@ -21798,7 +21994,13 @@
                   "questionId": "q1",
                   "questionText": "0 + 1 = ?",
                   "questionAudio": "audio/u09/a180_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -21811,7 +22013,14 @@
                   "questionId": "q2",
                   "questionText": "5 + 10 = ?",
                   "questionAudio": "audio/u09/a180_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "13",
                     "14",
@@ -21824,7 +22033,14 @@
                   "questionId": "q3",
                   "questionText": "15 + 0 = ?",
                   "questionAudio": "audio/u09/a180_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "13",
                     "14",
@@ -21837,7 +22053,14 @@
                   "questionId": "q4",
                   "questionText": "11 + 1 = ?",
                   "questionAudio": "audio/u09/a180_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "11",
                     "12",
@@ -31599,7 +31822,13 @@
                   "questionId": "q1",
                   "questionText": "4 + 4 = ?",
                   "questionAudio": "audio/u10/a288_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -31612,7 +31841,14 @@
                   "questionId": "q2",
                   "questionText": "15 + 3 = ?",
                   "questionAudio": "audio/u10/a288_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "16",
                     "18",
@@ -31625,7 +31861,14 @@
                   "questionId": "q3",
                   "questionText": "1 + 17 = ?",
                   "questionAudio": "audio/u10/a288_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "16",
                     "18",
@@ -31638,7 +31881,13 @@
                   "questionId": "q4",
                   "questionText": "5 + 0 = ?",
                   "questionAudio": "audio/u10/a288_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -31671,7 +31920,14 @@
                   "questionId": "q1",
                   "questionText": "11 + 0 = ?",
                   "questionAudio": "audio/u10/a289_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -31684,7 +31940,13 @@
                   "questionId": "q2",
                   "questionText": "2 + 0 = ?",
                   "questionAudio": "audio/u10/a289_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -31697,7 +31959,14 @@
                   "questionId": "q3",
                   "questionText": "12 + 1 = ?",
                   "questionAudio": "audio/u10/a289_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "11",
                     "13",
@@ -31710,7 +31979,14 @@
                   "questionId": "q4",
                   "questionText": "10 + 5 = ?",
                   "questionAudio": "audio/u10/a289_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "13",
                     "14",
@@ -31743,7 +32019,13 @@
                   "questionId": "q1",
                   "questionText": "6 + 5 = ?",
                   "questionAudio": "audio/u10/a290_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -31756,7 +32038,13 @@
                   "questionId": "q2",
                   "questionText": "4 + 6 = ?",
                   "questionAudio": "audio/u10/a290_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "8",
                     "9",
@@ -31769,7 +32057,14 @@
                   "questionId": "q3",
                   "questionText": "12 + 8 = ?",
                   "questionAudio": "audio/u10/a290_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "19",
                     "20",
@@ -31782,7 +32077,13 @@
                   "questionId": "q4",
                   "questionText": "7 + 6 = ?",
                   "questionAudio": "audio/u10/a290_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "11",
                     "13",
@@ -32823,7 +33124,13 @@
                   "questionId": "q1",
                   "questionText": "3 - 1 = ?",
                   "questionAudio": "audio/u11/a032_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -32836,7 +33143,13 @@
                   "questionId": "q2",
                   "questionText": "5 - 2 = ?",
                   "questionAudio": "audio/u11/a032_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "3",
@@ -32849,7 +33162,13 @@
                   "questionId": "q3",
                   "questionText": "3 - 0 = ?",
                   "questionAudio": "audio/u11/a032_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "3",
@@ -32862,7 +33181,13 @@
                   "questionId": "q4",
                   "questionText": "2 - 0 = ?",
                   "questionAudio": "audio/u11/a032_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -32895,7 +33220,13 @@
                   "questionId": "q1",
                   "questionText": "5 - 5 = ?",
                   "questionAudio": "audio/u11/a033_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -32907,7 +33238,13 @@
                   "questionId": "q2",
                   "questionText": "5 - 3 = ?",
                   "questionAudio": "audio/u11/a033_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -32920,7 +33257,13 @@
                   "questionId": "q3",
                   "questionText": "4 - 0 = ?",
                   "questionAudio": "audio/u11/a033_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -32933,7 +33276,13 @@
                   "questionId": "q4",
                   "questionText": "2 - 2 = ?",
                   "questionAudio": "audio/u11/a033_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -32965,7 +33314,13 @@
                   "questionId": "q1",
                   "questionText": "2 - 1 = ?",
                   "questionAudio": "audio/u11/a034_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -32978,7 +33333,13 @@
                   "questionId": "q2",
                   "questionText": "4 - 2 = ?",
                   "questionAudio": "audio/u11/a034_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -32991,7 +33352,13 @@
                   "questionId": "q3",
                   "questionText": "5 - 4 = ?",
                   "questionAudio": "audio/u11/a034_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -33004,7 +33371,13 @@
                   "questionId": "q4",
                   "questionText": "1 - 1 = ?",
                   "questionAudio": "audio/u11/a034_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -36039,7 +36412,13 @@
                   "questionId": "q1",
                   "questionText": "3 - 0 = ?",
                   "questionAudio": "audio/u12/a092_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "3",
@@ -36052,7 +36431,13 @@
                   "questionId": "q2",
                   "questionText": "9 - 5 = ?",
                   "questionAudio": "audio/u12/a092_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -36065,7 +36450,13 @@
                   "questionId": "q3",
                   "questionText": "9 - 0 = ?",
                   "questionAudio": "audio/u12/a092_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "8",
                     "9",
@@ -36078,7 +36469,14 @@
                   "questionId": "q4",
                   "questionText": "10 - 5 = ?",
                   "questionAudio": "audio/u12/a092_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -36111,7 +36509,14 @@
                   "questionId": "q1",
                   "questionText": "10 - 6 = ?",
                   "questionAudio": "audio/u12/a093_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -36124,7 +36529,13 @@
                   "questionId": "q2",
                   "questionText": "9 - 1 = ?",
                   "questionAudio": "audio/u12/a093_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -36137,7 +36548,13 @@
                   "questionId": "q3",
                   "questionText": "8 - 6 = ?",
                   "questionAudio": "audio/u12/a093_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -36150,7 +36567,13 @@
                   "questionId": "q4",
                   "questionText": "1 - 0 = ?",
                   "questionAudio": "audio/u12/a093_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -36183,7 +36606,13 @@
                   "questionId": "q1",
                   "questionText": "6 - 0 = ?",
                   "questionAudio": "audio/u12/a094_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -36196,7 +36625,13 @@
                   "questionId": "q2",
                   "questionText": "6 - 6 = ?",
                   "questionAudio": "audio/u12/a094_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -36208,7 +36643,13 @@
                   "questionId": "q3",
                   "questionText": "8 - 1 = ?",
                   "questionAudio": "audio/u12/a094_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "5",
                     "7",
@@ -36221,7 +36662,13 @@
                   "questionId": "q4",
                   "questionText": "2 - 1 = ?",
                   "questionAudio": "audio/u12/a094_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -42152,7 +42599,13 @@
                   "questionId": "q1",
                   "questionText": "7 - 1 = ?",
                   "questionAudio": "audio/u13/a177_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -42165,7 +42618,15 @@
                   "questionId": "q2",
                   "questionText": "12 - 12 = ?",
                   "questionAudio": "audio/u13/a177_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -42177,7 +42638,13 @@
                   "questionId": "q3",
                   "questionText": "5 - 4 = ?",
                   "questionAudio": "audio/u13/a177_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -42190,7 +42657,13 @@
                   "questionId": "q4",
                   "questionText": "9 - 7 = ?",
                   "questionAudio": "audio/u13/a177_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -42223,7 +42696,13 @@
                   "questionId": "q1",
                   "questionText": "9 - 4 = ?",
                   "questionAudio": "audio/u13/a178_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -42236,7 +42715,13 @@
                   "questionId": "q2",
                   "questionText": "7 - 7 = ?",
                   "questionAudio": "audio/u13/a178_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -42248,7 +42733,14 @@
                   "questionId": "q3",
                   "questionText": "11 - 1 = ?",
                   "questionAudio": "audio/u13/a178_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "8",
                     "9",
@@ -42261,7 +42753,13 @@
                   "questionId": "q4",
                   "questionText": "7 - 4 = ?",
                   "questionAudio": "audio/u13/a178_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "3",
@@ -42294,7 +42792,14 @@
                   "questionId": "q1",
                   "questionText": "10 - 3 = ?",
                   "questionAudio": "audio/u13/a179_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "5",
                     "7",
@@ -42307,7 +42812,14 @@
                   "questionId": "q2",
                   "questionText": "15 - 4 = ?",
                   "questionAudio": "audio/u13/a179_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "10",
                     "11",
@@ -42320,7 +42832,15 @@
                   "questionId": "q3",
                   "questionText": "12 - 10 = ?",
                   "questionAudio": "audio/u13/a179_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -42333,7 +42853,14 @@
                   "questionId": "q4",
                   "questionText": "10 - 9 = ?",
                   "questionAudio": "audio/u13/a179_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -52059,7 +52586,15 @@
                   "questionId": "q1",
                   "questionText": "18 - 14 = ?",
                   "questionAudio": "audio/u14/a287_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -52072,7 +52607,15 @@
                   "questionId": "q2",
                   "questionText": "19 - 12 = ?",
                   "questionAudio": "audio/u14/a287_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "5",
                     "7",
@@ -52085,7 +52628,13 @@
                   "questionId": "q3",
                   "questionText": "6 - 1 = ?",
                   "questionAudio": "audio/u14/a287_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -52098,7 +52647,14 @@
                   "questionId": "q4",
                   "questionText": "13 - 4 = ?",
                   "questionAudio": "audio/u14/a287_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "8",
                     "9",
@@ -52131,7 +52687,14 @@
                   "questionId": "q1",
                   "questionText": "10 - 0 = ?",
                   "questionAudio": "audio/u14/a288_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "8",
                     "9",
@@ -52144,7 +52707,14 @@
                   "questionId": "q2",
                   "questionText": "13 - 9 = ?",
                   "questionAudio": "audio/u14/a288_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -52157,7 +52727,13 @@
                   "questionId": "q3",
                   "questionText": "9 - 2 = ?",
                   "questionAudio": "audio/u14/a288_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "5",
                     "7",
@@ -52170,7 +52746,14 @@
                   "questionId": "q4",
                   "questionText": "11 - 6 = ?",
                   "questionAudio": "audio/u14/a288_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "3",
                     "4",
@@ -52203,7 +52786,14 @@
                   "questionId": "q1",
                   "questionText": "11 - 7 = ?",
                   "questionAudio": "audio/u14/a289_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -52216,7 +52806,14 @@
                   "questionId": "q2",
                   "questionText": "10 - 3 = ?",
                   "questionAudio": "audio/u14/a289_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "5",
                     "7",
@@ -52229,7 +52826,14 @@
                   "questionId": "q3",
                   "questionText": "14 - 7 = ?",
                   "questionAudio": "audio/u14/a289_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "5",
                     "7",
@@ -52242,7 +52846,14 @@
                   "questionId": "q4",
                   "questionText": "10 - 8 = ?",
                   "questionAudio": "audio/u14/a289_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -85908,7 +86519,13 @@
                   "questionId": "q1",
                   "questionText": "9 - 4 = ?",
                   "questionAudio": "audio/u21/a001_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -85921,7 +86538,14 @@
                   "questionId": "q2",
                   "questionText": "10 - 3 = ?",
                   "questionAudio": "audio/u21/a001_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -85934,7 +86558,13 @@
                   "questionId": "q3",
                   "questionText": "0 + 2 = ?",
                   "questionAudio": "audio/u21/a001_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -85947,7 +86577,13 @@
                   "questionId": "q4",
                   "questionText": "8 + 6 = ?",
                   "questionAudio": "audio/u21/a001_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "12",
                     "13",
@@ -85980,7 +86616,13 @@
                   "questionId": "q1",
                   "questionText": "3 - 2 = ?",
                   "questionAudio": "audio/u21/a002_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -85993,7 +86635,13 @@
                   "questionId": "q2",
                   "questionText": "6 + 8 = ?",
                   "questionAudio": "audio/u21/a002_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "12",
                     "13",
@@ -86006,7 +86654,13 @@
                   "questionId": "q3",
                   "questionText": "5 - 2 = ?",
                   "questionAudio": "audio/u21/a002_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -86019,7 +86673,13 @@
                   "questionId": "q4",
                   "questionText": "1 - 0 = ?",
                   "questionAudio": "audio/u21/a002_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -86052,7 +86712,13 @@
                   "questionId": "q1",
                   "questionText": "9 - 8 = ?",
                   "questionAudio": "audio/u21/a003_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -86065,7 +86731,13 @@
                   "questionId": "q2",
                   "questionText": "6 - 3 = ?",
                   "questionAudio": "audio/u21/a003_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -86078,7 +86750,13 @@
                   "questionId": "q3",
                   "questionText": "2 + 4 = ?",
                   "questionAudio": "audio/u21/a003_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -86091,7 +86769,14 @@
                   "questionId": "q4",
                   "questionText": "10 - 4 = ?",
                   "questionAudio": "audio/u21/a003_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -86124,7 +86809,13 @@
                   "questionId": "q1",
                   "questionText": "1 + 3 = ?",
                   "questionAudio": "audio/u21/a004_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -86137,7 +86828,13 @@
                   "questionId": "q2",
                   "questionText": "2 + 5 = ?",
                   "questionAudio": "audio/u21/a004_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -86150,7 +86847,13 @@
                   "questionId": "q3",
                   "questionText": "7 + 4 = ?",
                   "questionAudio": "audio/u21/a004_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "11",
@@ -86163,7 +86866,13 @@
                   "questionId": "q4",
                   "questionText": "8 + 9 = ?",
                   "questionAudio": "audio/u21/a004_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "16",
                     "17",
@@ -86196,7 +86905,13 @@
                   "questionId": "q1",
                   "questionText": "5 - 2 = ?",
                   "questionAudio": "audio/u21/a005_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -86209,7 +86924,13 @@
                   "questionId": "q2",
                   "questionText": "4 + 2 = ?",
                   "questionAudio": "audio/u21/a005_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -86222,7 +86943,13 @@
                   "questionId": "q3",
                   "questionText": "9 - 8 = ?",
                   "questionAudio": "audio/u21/a005_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -86235,7 +86962,13 @@
                   "questionId": "q4",
                   "questionText": "4 - 0 = ?",
                   "questionAudio": "audio/u21/a005_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -86268,7 +87001,13 @@
                   "questionId": "q1",
                   "questionText": "8 - 7 = ?",
                   "questionAudio": "audio/u21/a006_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -86281,7 +87020,14 @@
                   "questionId": "q2",
                   "questionText": "10 - 5 = ?",
                   "questionAudio": "audio/u21/a006_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -86294,7 +87040,14 @@
                   "questionId": "q3",
                   "questionText": "2 + 10 = ?",
                   "questionAudio": "audio/u21/a006_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "10",
                     "11",
@@ -86307,7 +87060,14 @@
                   "questionId": "q4",
                   "questionText": "7 + 10 = ?",
                   "questionAudio": "audio/u21/a006_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "16",
                     "17",
@@ -86340,7 +87100,13 @@
                   "questionId": "q1",
                   "questionText": "7 + 7 = ?",
                   "questionAudio": "audio/u21/a007_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "12",
                     "13",
@@ -86353,7 +87119,13 @@
                   "questionId": "q2",
                   "questionText": "0 + 9 = ?",
                   "questionAudio": "audio/u21/a007_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -86366,7 +87138,13 @@
                   "questionId": "q3",
                   "questionText": "7 + 2 = ?",
                   "questionAudio": "audio/u21/a007_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -86379,7 +87157,13 @@
                   "questionId": "q4",
                   "questionText": "8 + 8 = ?",
                   "questionAudio": "audio/u21/a007_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "15",
                     "16",
@@ -86412,7 +87196,14 @@
                   "questionId": "q1",
                   "questionText": "10 - 6 = ?",
                   "questionAudio": "audio/u21/a008_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -86425,7 +87216,13 @@
                   "questionId": "q2",
                   "questionText": "6 - 1 = ?",
                   "questionAudio": "audio/u21/a008_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -86438,7 +87235,14 @@
                   "questionId": "q3",
                   "questionText": "10 - 1 = ?",
                   "questionAudio": "audio/u21/a008_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -86451,7 +87255,13 @@
                   "questionId": "q4",
                   "questionText": "4 - 1 = ?",
                   "questionAudio": "audio/u21/a008_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -86484,7 +87294,13 @@
                   "questionId": "q1",
                   "questionText": "4 + 4 = ?",
                   "questionAudio": "audio/u21/a009_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -86497,7 +87313,13 @@
                   "questionId": "q2",
                   "questionText": "7 - 4 = ?",
                   "questionAudio": "audio/u21/a009_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -86510,7 +87332,13 @@
                   "questionId": "q3",
                   "questionText": "8 - 4 = ?",
                   "questionAudio": "audio/u21/a009_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -86523,7 +87351,13 @@
                   "questionId": "q4",
                   "questionText": "8 - 6 = ?",
                   "questionAudio": "audio/u21/a009_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -86556,7 +87390,13 @@
                   "questionId": "q1",
                   "questionText": "8 - 0 = ?",
                   "questionAudio": "audio/u21/a010_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -86569,7 +87409,13 @@
                   "questionId": "q2",
                   "questionText": "5 + 2 = ?",
                   "questionAudio": "audio/u21/a010_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -86582,7 +87428,14 @@
                   "questionId": "q3",
                   "questionText": "10 + 1 = ?",
                   "questionAudio": "audio/u21/a010_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "11",
@@ -86595,7 +87448,13 @@
                   "questionId": "q4",
                   "questionText": "1 + 3 = ?",
                   "questionAudio": "audio/u21/a010_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -86628,7 +87487,13 @@
                   "questionId": "q1",
                   "questionText": "5 - 1 = ?",
                   "questionAudio": "audio/u21/a011_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -86641,7 +87506,13 @@
                   "questionId": "q2",
                   "questionText": "7 - 5 = ?",
                   "questionAudio": "audio/u21/a011_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -86654,7 +87525,13 @@
                   "questionId": "q3",
                   "questionText": "5 - 3 = ?",
                   "questionAudio": "audio/u21/a011_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -86667,7 +87544,13 @@
                   "questionId": "q4",
                   "questionText": "9 + 7 = ?",
                   "questionAudio": "audio/u21/a011_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "15",
                     "16",
@@ -86700,7 +87583,13 @@
                   "questionId": "q1",
                   "questionText": "1 + 8 = ?",
                   "questionAudio": "audio/u21/a012_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -86713,7 +87602,13 @@
                   "questionId": "q2",
                   "questionText": "8 - 4 = ?",
                   "questionAudio": "audio/u21/a012_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -86726,7 +87621,13 @@
                   "questionId": "q3",
                   "questionText": "5 + 8 = ?",
                   "questionAudio": "audio/u21/a012_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "11",
                     "12",
@@ -86739,7 +87640,13 @@
                   "questionId": "q4",
                   "questionText": "8 - 3 = ?",
                   "questionAudio": "audio/u21/a012_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -86772,7 +87679,13 @@
                   "questionId": "q1",
                   "questionText": "9 - 2 = ?",
                   "questionAudio": "audio/u21/a013_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -86785,7 +87698,13 @@
                   "questionId": "q2",
                   "questionText": "7 + 7 = ?",
                   "questionAudio": "audio/u21/a013_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "12",
                     "13",
@@ -86798,7 +87717,13 @@
                   "questionId": "q3",
                   "questionText": "5 - 3 = ?",
                   "questionAudio": "audio/u21/a013_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -86811,7 +87736,13 @@
                   "questionId": "q4",
                   "questionText": "8 + 9 = ?",
                   "questionAudio": "audio/u21/a013_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "16",
                     "17",
@@ -86844,7 +87775,13 @@
                   "questionId": "q1",
                   "questionText": "6 + 4 = ?",
                   "questionAudio": "audio/u21/a014_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -86857,7 +87794,13 @@
                   "questionId": "q2",
                   "questionText": "6 + 2 = ?",
                   "questionAudio": "audio/u21/a014_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -86870,7 +87813,13 @@
                   "questionId": "q3",
                   "questionText": "3 + 7 = ?",
                   "questionAudio": "audio/u21/a014_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -86883,7 +87832,13 @@
                   "questionId": "q4",
                   "questionText": "8 - 7 = ?",
                   "questionAudio": "audio/u21/a014_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -86916,7 +87871,13 @@
                   "questionId": "q1",
                   "questionText": "8 - 3 = ?",
                   "questionAudio": "audio/u21/a015_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -86929,7 +87890,13 @@
                   "questionId": "q2",
                   "questionText": "7 - 3 = ?",
                   "questionAudio": "audio/u21/a015_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -86942,7 +87909,14 @@
                   "questionId": "q3",
                   "questionText": "10 - 1 = ?",
                   "questionAudio": "audio/u21/a015_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -86955,7 +87929,14 @@
                   "questionId": "q4",
                   "questionText": "10 + 1 = ?",
                   "questionAudio": "audio/u21/a015_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "11",
@@ -86988,7 +87969,13 @@
                   "questionId": "q1",
                   "questionText": "3 - 2 = ?",
                   "questionAudio": "audio/u21/a016_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87001,7 +87988,13 @@
                   "questionId": "q2",
                   "questionText": "3 - 1 = ?",
                   "questionAudio": "audio/u21/a016_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87014,7 +88007,13 @@
                   "questionId": "q3",
                   "questionText": "4 + 8 = ?",
                   "questionAudio": "audio/u21/a016_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "10",
                     "11",
@@ -87027,7 +88026,13 @@
                   "questionId": "q4",
                   "questionText": "5 - 1 = ?",
                   "questionAudio": "audio/u21/a016_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -87060,7 +88065,13 @@
                   "questionId": "q1",
                   "questionText": "9 + 8 = ?",
                   "questionAudio": "audio/u21/a017_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "16",
                     "17",
@@ -87073,7 +88084,13 @@
                   "questionId": "q2",
                   "questionText": "8 + 0 = ?",
                   "questionAudio": "audio/u21/a017_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -87086,7 +88103,14 @@
                   "questionId": "q3",
                   "questionText": "10 + 6 = ?",
                   "questionAudio": "audio/u21/a017_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "15",
                     "16",
@@ -87099,7 +88123,13 @@
                   "questionId": "q4",
                   "questionText": "0 + 5 = ?",
                   "questionAudio": "audio/u21/a017_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -87132,7 +88162,13 @@
                   "questionId": "q1",
                   "questionText": "5 - 0 = ?",
                   "questionAudio": "audio/u21/a018_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -87145,7 +88181,13 @@
                   "questionId": "q2",
                   "questionText": "8 + 2 = ?",
                   "questionAudio": "audio/u21/a018_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -87158,7 +88200,13 @@
                   "questionId": "q3",
                   "questionText": "5 + 4 = ?",
                   "questionAudio": "audio/u21/a018_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -87171,7 +88219,13 @@
                   "questionId": "q4",
                   "questionText": "7 - 3 = ?",
                   "questionAudio": "audio/u21/a018_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -87204,7 +88258,13 @@
                   "questionId": "q1",
                   "questionText": "5 - 4 = ?",
                   "questionAudio": "audio/u21/a019_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87217,7 +88277,13 @@
                   "questionId": "q2",
                   "questionText": "3 + 6 = ?",
                   "questionAudio": "audio/u21/a019_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -87230,7 +88296,13 @@
                   "questionId": "q3",
                   "questionText": "8 + 9 = ?",
                   "questionAudio": "audio/u21/a019_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "16",
                     "17",
@@ -87243,7 +88315,13 @@
                   "questionId": "q4",
                   "questionText": "9 - 2 = ?",
                   "questionAudio": "audio/u21/a019_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -87276,7 +88354,13 @@
                   "questionId": "q1",
                   "questionText": "1 + 0 = ?",
                   "questionAudio": "audio/u21/a020_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87289,7 +88373,14 @@
                   "questionId": "q2",
                   "questionText": "10 - 8 = ?",
                   "questionAudio": "audio/u21/a020_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87302,7 +88393,13 @@
                   "questionId": "q3",
                   "questionText": "3 + 7 = ?",
                   "questionAudio": "audio/u21/a020_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -87315,7 +88412,13 @@
                   "questionId": "q4",
                   "questionText": "9 + 9 = ?",
                   "questionAudio": "audio/u21/a020_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "17",
                     "18",
@@ -87348,7 +88451,13 @@
                   "questionId": "q1",
                   "questionText": "9 - 7 = ?",
                   "questionAudio": "audio/u21/a021_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87361,7 +88470,13 @@
                   "questionId": "q2",
                   "questionText": "8 + 5 = ?",
                   "questionAudio": "audio/u21/a021_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "11",
                     "12",
@@ -87374,7 +88489,13 @@
                   "questionId": "q3",
                   "questionText": "8 + 2 = ?",
                   "questionAudio": "audio/u21/a021_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -87387,7 +88508,14 @@
                   "questionId": "q4",
                   "questionText": "10 + 2 = ?",
                   "questionAudio": "audio/u21/a021_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "10",
                     "11",
@@ -87420,7 +88548,13 @@
                   "questionId": "q1",
                   "questionText": "9 + 1 = ?",
                   "questionAudio": "audio/u21/a022_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -87433,7 +88567,13 @@
                   "questionId": "q2",
                   "questionText": "7 - 7 = ?",
                   "questionAudio": "audio/u21/a022_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87445,7 +88585,14 @@
                   "questionId": "q3",
                   "questionText": "10 - 2 = ?",
                   "questionAudio": "audio/u21/a022_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -87458,7 +88605,13 @@
                   "questionId": "q4",
                   "questionText": "9 + 7 = ?",
                   "questionAudio": "audio/u21/a022_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "15",
                     "16",
@@ -87491,7 +88644,13 @@
                   "questionId": "q1",
                   "questionText": "7 - 6 = ?",
                   "questionAudio": "audio/u21/a023_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87504,7 +88663,13 @@
                   "questionId": "q2",
                   "questionText": "9 - 4 = ?",
                   "questionAudio": "audio/u21/a023_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -87517,7 +88682,13 @@
                   "questionId": "q3",
                   "questionText": "5 - 5 = ?",
                   "questionAudio": "audio/u21/a023_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87529,7 +88700,13 @@
                   "questionId": "q4",
                   "questionText": "4 + 0 = ?",
                   "questionAudio": "audio/u21/a023_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -87562,7 +88739,13 @@
                   "questionId": "q1",
                   "questionText": "4 - 3 = ?",
                   "questionAudio": "audio/u21/a024_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87575,7 +88758,13 @@
                   "questionId": "q2",
                   "questionText": "5 + 6 = ?",
                   "questionAudio": "audio/u21/a024_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "11",
@@ -87588,7 +88777,13 @@
                   "questionId": "q3",
                   "questionText": "0 - 0 = ?",
                   "questionAudio": "audio/u21/a024_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -87600,7 +88795,13 @@
                   "questionId": "q4",
                   "questionText": "6 - 1 = ?",
                   "questionAudio": "audio/u21/a024_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -87633,7 +88834,14 @@
                   "questionId": "q1",
                   "questionText": "10 - 3 = ?",
                   "questionAudio": "audio/u21/a025_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -87646,7 +88854,14 @@
                   "questionId": "q2",
                   "questionText": "10 - 7 = ?",
                   "questionAudio": "audio/u21/a025_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -87659,7 +88874,13 @@
                   "questionId": "q3",
                   "questionText": "7 - 1 = ?",
                   "questionAudio": "audio/u21/a025_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -87672,7 +88893,13 @@
                   "questionId": "q4",
                   "questionText": "0 + 9 = ?",
                   "questionAudio": "audio/u21/a025_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -89837,7 +91064,13 @@
                   "questionId": "q1",
                   "questionText": "9 + 1 = ?",
                   "questionAudio": "audio/u22/a001_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -89850,7 +91083,13 @@
                   "questionId": "q2",
                   "questionText": "9 - 8 = ?",
                   "questionAudio": "audio/u22/a001_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -89863,7 +91102,14 @@
                   "questionId": "q3",
                   "questionText": "2 + 10 = ?",
                   "questionAudio": "audio/u22/a001_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "10",
                     "11",
@@ -89876,7 +91122,14 @@
                   "questionId": "q4",
                   "questionText": "3 + 10 = ?",
                   "questionAudio": "audio/u22/a001_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "11",
                     "12",
@@ -89909,7 +91162,13 @@
                   "questionId": "q1",
                   "questionText": "5 - 3 = ?",
                   "questionAudio": "audio/u22/a002_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -89922,7 +91181,13 @@
                   "questionId": "q2",
                   "questionText": "2 + 3 = ?",
                   "questionAudio": "audio/u22/a002_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -89935,7 +91200,14 @@
                   "questionId": "q3",
                   "questionText": "10 - 0 = ?",
                   "questionAudio": "audio/u22/a002_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -89948,7 +91220,13 @@
                   "questionId": "q4",
                   "questionText": "9 + 2 = ?",
                   "questionAudio": "audio/u22/a002_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "11",
@@ -89981,7 +91259,15 @@
                   "questionId": "q1",
                   "questionText": "10 - 10 = ?",
                   "questionAudio": "audio/u22/a003_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -89993,7 +91279,13 @@
                   "questionId": "q2",
                   "questionText": "7 - 0 = ?",
                   "questionAudio": "audio/u22/a003_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90006,7 +91298,13 @@
                   "questionId": "q3",
                   "questionText": "5 - 3 = ?",
                   "questionAudio": "audio/u22/a003_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90019,7 +91317,13 @@
                   "questionId": "q4",
                   "questionText": "8 - 3 = ?",
                   "questionAudio": "audio/u22/a003_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -90052,7 +91356,13 @@
                   "questionId": "q1",
                   "questionText": "3 + 2 = ?",
                   "questionAudio": "audio/u22/a004_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -90065,7 +91375,13 @@
                   "questionId": "q2",
                   "questionText": "9 + 6 = ?",
                   "questionAudio": "audio/u22/a004_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "13",
                     "15",
@@ -90078,7 +91394,13 @@
                   "questionId": "q3",
                   "questionText": "6 - 4 = ?",
                   "questionAudio": "audio/u22/a004_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90091,7 +91413,14 @@
                   "questionId": "q4",
                   "questionText": "10 - 5 = ?",
                   "questionAudio": "audio/u22/a004_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -90124,7 +91453,13 @@
                   "questionId": "q1",
                   "questionText": "9 - 7 = ?",
                   "questionAudio": "audio/u22/a005_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90137,7 +91472,13 @@
                   "questionId": "q2",
                   "questionText": "9 - 6 = ?",
                   "questionAudio": "audio/u22/a005_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -90150,7 +91491,13 @@
                   "questionId": "q3",
                   "questionText": "2 - 0 = ?",
                   "questionAudio": "audio/u22/a005_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90163,7 +91510,13 @@
                   "questionId": "q4",
                   "questionText": "7 + 1 = ?",
                   "questionAudio": "audio/u22/a005_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90196,7 +91549,13 @@
                   "questionId": "q1",
                   "questionText": "0 + 0 = ?",
                   "questionAudio": "audio/u22/a006_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90208,7 +91567,13 @@
                   "questionId": "q2",
                   "questionText": "9 - 9 = ?",
                   "questionAudio": "audio/u22/a006_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90220,7 +91585,13 @@
                   "questionId": "q3",
                   "questionText": "3 + 4 = ?",
                   "questionAudio": "audio/u22/a006_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90233,7 +91604,13 @@
                   "questionId": "q4",
                   "questionText": "0 + 0 = ?",
                   "questionAudio": "audio/u22/a006_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90265,7 +91642,13 @@
                   "questionId": "q1",
                   "questionText": "6 + 4 = ?",
                   "questionAudio": "audio/u22/a007_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -90278,7 +91661,13 @@
                   "questionId": "q2",
                   "questionText": "6 + 8 = ?",
                   "questionAudio": "audio/u22/a007_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "12",
                     "13",
@@ -90291,7 +91680,13 @@
                   "questionId": "q3",
                   "questionText": "7 - 7 = ?",
                   "questionAudio": "audio/u22/a007_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90303,7 +91698,13 @@
                   "questionId": "q4",
                   "questionText": "6 + 0 = ?",
                   "questionAudio": "audio/u22/a007_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -90336,7 +91737,13 @@
                   "questionId": "q1",
                   "questionText": "9 - 0 = ?",
                   "questionAudio": "audio/u22/a008_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -90349,7 +91756,13 @@
                   "questionId": "q2",
                   "questionText": "6 + 2 = ?",
                   "questionAudio": "audio/u22/a008_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90362,7 +91775,13 @@
                   "questionId": "q3",
                   "questionText": "8 - 2 = ?",
                   "questionAudio": "audio/u22/a008_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -90375,7 +91794,13 @@
                   "questionId": "q4",
                   "questionText": "5 - 2 = ?",
                   "questionAudio": "audio/u22/a008_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -90408,7 +91833,13 @@
                   "questionId": "q1",
                   "questionText": "8 - 2 = ?",
                   "questionAudio": "audio/u22/a009_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -90421,7 +91852,13 @@
                   "questionId": "q2",
                   "questionText": "7 + 6 = ?",
                   "questionAudio": "audio/u22/a009_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "11",
                     "12",
@@ -90434,7 +91871,13 @@
                   "questionId": "q3",
                   "questionText": "7 - 0 = ?",
                   "questionAudio": "audio/u22/a009_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90447,7 +91890,13 @@
                   "questionId": "q4",
                   "questionText": "8 + 1 = ?",
                   "questionAudio": "audio/u22/a009_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -90480,7 +91929,13 @@
                   "questionId": "q1",
                   "questionText": "6 + 4 = ?",
                   "questionAudio": "audio/u22/a010_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -90493,7 +91948,13 @@
                   "questionId": "q2",
                   "questionText": "9 - 6 = ?",
                   "questionAudio": "audio/u22/a010_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -90506,7 +91967,13 @@
                   "questionId": "q3",
                   "questionText": "8 - 5 = ?",
                   "questionAudio": "audio/u22/a010_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -90519,7 +91986,13 @@
                   "questionId": "q4",
                   "questionText": "8 - 0 = ?",
                   "questionAudio": "audio/u22/a010_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90552,7 +92025,13 @@
                   "questionId": "q1",
                   "questionText": "2 + 7 = ?",
                   "questionAudio": "audio/u22/a011_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -90565,7 +92044,13 @@
                   "questionId": "q2",
                   "questionText": "0 + 8 = ?",
                   "questionAudio": "audio/u22/a011_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90578,7 +92063,13 @@
                   "questionId": "q3",
                   "questionText": "4 - 1 = ?",
                   "questionAudio": "audio/u22/a011_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -90591,7 +92082,13 @@
                   "questionId": "q4",
                   "questionText": "4 + 4 = ?",
                   "questionAudio": "audio/u22/a011_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90624,7 +92121,14 @@
                   "questionId": "q1",
                   "questionText": "10 - 4 = ?",
                   "questionAudio": "audio/u22/a012_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -90637,7 +92141,13 @@
                   "questionId": "q2",
                   "questionText": "5 + 9 = ?",
                   "questionAudio": "audio/u22/a012_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "12",
                     "13",
@@ -90650,7 +92160,13 @@
                   "questionId": "q3",
                   "questionText": "2 + 5 = ?",
                   "questionAudio": "audio/u22/a012_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90663,7 +92179,13 @@
                   "questionId": "q4",
                   "questionText": "5 - 3 = ?",
                   "questionAudio": "audio/u22/a012_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90696,7 +92218,13 @@
                   "questionId": "q1",
                   "questionText": "7 - 3 = ?",
                   "questionAudio": "audio/u22/a013_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -90709,7 +92237,13 @@
                   "questionId": "q2",
                   "questionText": "8 + 2 = ?",
                   "questionAudio": "audio/u22/a013_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -90722,7 +92256,13 @@
                   "questionId": "q3",
                   "questionText": "3 + 4 = ?",
                   "questionAudio": "audio/u22/a013_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90735,7 +92275,13 @@
                   "questionId": "q4",
                   "questionText": "6 - 6 = ?",
                   "questionAudio": "audio/u22/a013_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90767,7 +92313,14 @@
                   "questionId": "q1",
                   "questionText": "10 - 3 = ?",
                   "questionAudio": "audio/u22/a014_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90780,7 +92333,13 @@
                   "questionId": "q2",
                   "questionText": "7 + 9 = ?",
                   "questionAudio": "audio/u22/a014_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "15",
                     "16",
@@ -90793,7 +92352,13 @@
                   "questionId": "q3",
                   "questionText": "8 - 1 = ?",
                   "questionAudio": "audio/u22/a014_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90806,7 +92371,13 @@
                   "questionId": "q4",
                   "questionText": "3 - 1 = ?",
                   "questionAudio": "audio/u22/a014_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90839,7 +92410,13 @@
                   "questionId": "q1",
                   "questionText": "5 - 0 = ?",
                   "questionAudio": "audio/u22/a015_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -90852,7 +92429,13 @@
                   "questionId": "q2",
                   "questionText": "5 + 6 = ?",
                   "questionAudio": "audio/u22/a015_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "11",
@@ -90865,7 +92448,13 @@
                   "questionId": "q3",
                   "questionText": "5 + 6 = ?",
                   "questionAudio": "audio/u22/a015_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "11",
@@ -90878,7 +92467,13 @@
                   "questionId": "q4",
                   "questionText": "4 - 0 = ?",
                   "questionAudio": "audio/u22/a015_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -90911,7 +92506,13 @@
                   "questionId": "q1",
                   "questionText": "4 - 2 = ?",
                   "questionAudio": "audio/u22/a016_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90924,7 +92525,14 @@
                   "questionId": "q2",
                   "questionText": "4 + 10 = ?",
                   "questionAudio": "audio/u22/a016_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "12",
                     "13",
@@ -90937,7 +92545,13 @@
                   "questionId": "q3",
                   "questionText": "4 - 2 = ?",
                   "questionAudio": "audio/u22/a016_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -90950,7 +92564,13 @@
                   "questionId": "q4",
                   "questionText": "6 - 1 = ?",
                   "questionAudio": "audio/u22/a016_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -90983,7 +92603,13 @@
                   "questionId": "q1",
                   "questionText": "3 + 4 = ?",
                   "questionAudio": "audio/u22/a017_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -90996,7 +92622,13 @@
                   "questionId": "q2",
                   "questionText": "9 - 3 = ?",
                   "questionAudio": "audio/u22/a017_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -91009,7 +92641,13 @@
                   "questionId": "q3",
                   "questionText": "8 - 7 = ?",
                   "questionAudio": "audio/u22/a017_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91022,7 +92660,13 @@
                   "questionId": "q4",
                   "questionText": "8 - 4 = ?",
                   "questionAudio": "audio/u22/a017_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -91055,7 +92699,13 @@
                   "questionId": "q1",
                   "questionText": "2 - 0 = ?",
                   "questionAudio": "audio/u22/a018_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91068,7 +92718,13 @@
                   "questionId": "q2",
                   "questionText": "4 + 1 = ?",
                   "questionAudio": "audio/u22/a018_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -91081,7 +92737,13 @@
                   "questionId": "q3",
                   "questionText": "3 + 2 = ?",
                   "questionAudio": "audio/u22/a018_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -91094,7 +92756,13 @@
                   "questionId": "q4",
                   "questionText": "9 - 6 = ?",
                   "questionAudio": "audio/u22/a018_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -91127,7 +92795,14 @@
                   "questionId": "q1",
                   "questionText": "10 - 0 = ?",
                   "questionAudio": "audio/u22/a019_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "9",
                     "10",
@@ -91140,7 +92815,13 @@
                   "questionId": "q2",
                   "questionText": "4 + 2 = ?",
                   "questionAudio": "audio/u22/a019_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -91153,7 +92834,13 @@
                   "questionId": "q3",
                   "questionText": "9 - 2 = ?",
                   "questionAudio": "audio/u22/a019_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -91166,7 +92853,13 @@
                   "questionId": "q4",
                   "questionText": "2 - 0 = ?",
                   "questionAudio": "audio/u22/a019_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91199,7 +92892,14 @@
                   "questionId": "q1",
                   "questionText": "10 - 1 = ?",
                   "questionAudio": "audio/u22/a020_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "7",
                     "8",
@@ -91212,7 +92912,13 @@
                   "questionId": "q2",
                   "questionText": "7 - 0 = ?",
                   "questionAudio": "audio/u22/a020_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -91225,7 +92931,13 @@
                   "questionId": "q3",
                   "questionText": "0 + 0 = ?",
                   "questionAudio": "audio/u22/a020_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91237,7 +92949,13 @@
                   "questionId": "q4",
                   "questionText": "4 - 4 = ?",
                   "questionAudio": "audio/u22/a020_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91269,7 +92987,13 @@
                   "questionId": "q1",
                   "questionText": "9 - 1 = ?",
                   "questionAudio": "audio/u22/a021_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -91282,7 +93006,13 @@
                   "questionId": "q2",
                   "questionText": "8 + 0 = ?",
                   "questionAudio": "audio/u22/a021_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -91295,7 +93025,13 @@
                   "questionId": "q3",
                   "questionText": "8 - 3 = ?",
                   "questionAudio": "audio/u22/a021_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "4",
                     "5",
@@ -91308,7 +93044,13 @@
                   "questionId": "q4",
                   "questionText": "6 - 3 = ?",
                   "questionAudio": "audio/u22/a021_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -91341,7 +93083,13 @@
                   "questionId": "q1",
                   "questionText": "2 - 1 = ?",
                   "questionAudio": "audio/u22/a022_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91354,7 +93102,14 @@
                   "questionId": "q2",
                   "questionText": "9 + 10 = ?",
                   "questionAudio": "audio/u22/a022_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "17",
                     "18",
@@ -91367,7 +93122,13 @@
                   "questionId": "q3",
                   "questionText": "4 - 4 = ?",
                   "questionAudio": "audio/u22/a022_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91379,7 +93140,14 @@
                   "questionId": "q4",
                   "questionText": "10 - 9 = ?",
                   "questionAudio": "audio/u22/a022_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91412,7 +93180,13 @@
                   "questionId": "q1",
                   "questionText": "9 - 2 = ?",
                   "questionAudio": "audio/u22/a023_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -91425,7 +93199,13 @@
                   "questionId": "q2",
                   "questionText": "9 - 7 = ?",
                   "questionAudio": "audio/u22/a023_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_9.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_7.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91438,7 +93218,13 @@
                   "questionId": "q3",
                   "questionText": "6 + 6 = ?",
                   "questionAudio": "audio/u22/a023_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "10",
                     "11",
@@ -91451,7 +93237,14 @@
                   "questionId": "q4",
                   "questionText": "6 + 10 = ?",
                   "questionAudio": "audio/u22/a023_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "15",
                     "16",
@@ -91484,7 +93277,13 @@
                   "questionId": "q1",
                   "questionText": "8 - 6 = ?",
                   "questionAudio": "audio/u22/a024_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_6.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91497,7 +93296,13 @@
                   "questionId": "q2",
                   "questionText": "3 + 4 = ?",
                   "questionAudio": "audio/u22/a024_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_4.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -91510,7 +93315,13 @@
                   "questionId": "q3",
                   "questionText": "3 + 1 = ?",
                   "questionAudio": "audio/u22/a024_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/plus.png",
+                    "sprites/objects/number_1.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "2",
                     "3",
@@ -91523,7 +93334,13 @@
                   "questionId": "q4",
                   "questionText": "2 - 0 = ?",
                   "questionAudio": "audio/u22/a024_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_2.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "0",
                     "1",
@@ -91556,7 +93373,13 @@
                   "questionId": "q1",
                   "questionText": "8 - 5 = ?",
                   "questionAudio": "audio/u22/a025_q1.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_5.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -91569,7 +93392,13 @@
                   "questionId": "q2",
                   "questionText": "3 - 0 = ?",
                   "questionAudio": "audio/u22/a025_q2.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_3.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "1",
                     "2",
@@ -91582,7 +93411,13 @@
                   "questionId": "q3",
                   "questionText": "8 - 0 = ?",
                   "questionAudio": "audio/u22/a025_q3.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
@@ -91595,7 +93430,13 @@
                   "questionId": "q4",
                   "questionText": "8 - 0 = ?",
                   "questionAudio": "audio/u22/a025_q4.mp3",
-                  "questionSprites": [],
+                  "questionSprites": [
+                    "sprites/objects/number_8.png",
+                    "sprites/objects/minus.png",
+                    "sprites/objects/number_0.png",
+                    "sprites/objects/Equal.png",
+                    "sprites/objects/QuestionMark.png"
+                  ],
                   "options": [
                     "6",
                     "7",
