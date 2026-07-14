@@ -8,18 +8,29 @@ public class CompareGroupsTemplate : BaseTemplate {
     [SerializeField] private GroupPanel _panelB;
     [SerializeField] private TMP_Text   _questionText;
 
+    private CompareGroupsData _data;
     private bool _interactable = true;
 
     protected override string GetVoicePrompt() => _questionText?.text;
 
     protected override void OnPopulate(JToken data) {
-        var d = data.ToObject<CompareGroupsData>();
+        _data = data.ToObject<CompareGroupsData>();
         _interactable = true;
-        _questionText.text = d.question;
+        _questionText.text = _data.question;
         // Counts stay hidden until the child answers — otherwise the label
         // gives the comparison away without any counting.
-        _panelA.Setup(d.groupA.sprites, d.groupA.count, () => HandleTap("A", d.correctAnswer), showCount: false);
-        _panelB.Setup(d.groupB.sprites, d.groupB.count, () => HandleTap("B", d.correctAnswer), showCount: false);
+        _panelA.Setup(_data.groupA.sprites, _data.groupA.count, () => HandleTap("A", _data.correctAnswer), showCount: false);
+        _panelB.Setup(_data.groupB.sprites, _data.groupB.count, () => HandleTap("B", _data.correctAnswer), showCount: false);
+    }
+
+    // Speaks the comparison back once answered, e.g. "5 is more than 2!"
+    // (stitched from num_* and sfx_is_more/less_than fragments).
+    private string BuildRecap(string tapped) {
+        int chosen = tapped == "A" ? _data.groupA.count : _data.groupB.count;
+        int other  = tapped == "A" ? _data.groupB.count : _data.groupA.count;
+        if (chosen == other) return null;
+        return chosen > other ? $"{chosen} is more than {other}!"
+                              : $"{chosen} is less than {other}!";
     }
 
     private void HandleTap(string tapped, string correct) {
@@ -31,7 +42,8 @@ public class CompareGroupsTemplate : BaseTemplate {
             _panelA.RevealCount();
             _panelB.RevealCount();
             (tapped == "A" ? _panelA : _panelB).AnimateCorrect();
-            LeanTween.delayedCall(gameObject, 1f, () => Complete(true));
+            // Let the revealed counts land for a beat, then recap the comparison.
+            LeanTween.delayedCall(gameObject, 0.6f, () => CompleteWithRecap(BuildRecap(tapped), 0.4f));
         } else {
             RecordWrong();
             var panel = tapped == "A" ? _panelA : _panelB;

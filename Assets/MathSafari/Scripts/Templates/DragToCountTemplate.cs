@@ -18,11 +18,13 @@ public class DragToCountTemplate : BaseTemplate {
 
     private DragToCountData   _data;
     private int               _itemsInZone;
+    private bool              _completed;
     private List<GameObject>  _poolItems = new();
 
     protected override void OnPopulate(JToken data) {
         _data = data.ToObject<DragToCountData>();
         _itemsInZone = 0;
+        _completed = false;
         _questionText.text = _data.question;
         if (_feedbackText != null) _feedbackText.text = string.Empty;
 
@@ -95,13 +97,24 @@ public class DragToCountTemplate : BaseTemplate {
     }
 
     private void OnItemEnterZone() {
+        if (_completed) return;
         _itemsInZone++;
         UpdateCounter();
         GameManager.Instance?.Audio.PlayCollect();
+        // Auto-complete the moment the box holds exactly the asked-for count.
+        if (_itemsInZone == _data.targetCount) {
+            _completed = true;
+            FreezeItems();
+            VoiceGuide.Instance?.Stop();
+            // Small beat so the collect SFX and drop settle before the recap.
+            LeanTween.delayedCall(gameObject, 0.4f, HandleCorrect);
+            return;
+        }
         _checkButton.gameObject.SetActive(_itemsInZone > 0);
     }
 
     private void OnItemLeaveZone() {
+        if (_completed) return;
         _itemsInZone = Mathf.Max(0, _itemsInZone - 1);
         UpdateCounter();
         _checkButton.gameObject.SetActive(_itemsInZone > 0);
@@ -114,14 +127,32 @@ public class DragToCountTemplate : BaseTemplate {
 
     protected override string GetVoicePrompt() => _data?.question;
 
+    // Stop further drags in or out while the success flow plays.
+    private void FreezeItems() {
+        foreach (var go in _poolItems) {
+            if (go == null) continue;
+            var drag = go.GetComponent<DragToZoneItem>();
+            if (drag != null) drag.enabled = false;
+        }
+    }
+
+    private void HandleCorrect() {
+        if (_feedbackText != null) _feedbackText.text = _data.feedbackCorrect;
+        _checkButton.gameObject.SetActive(false);
+        // Recap the count: "5 monkeys!" — noun taken from the question text.
+        var m = System.Text.RegularExpressions.Regex.Match(_data.question ?? "", @"^Drag \d+ (.+) into the box!$");
+        string recap = m.Success ? $"{_data.targetCount} {m.Groups[1].Value}!" : null;
+        CompleteWithRecap(recap, 1f);
+    }
+
     private void CheckAnswer() {
+        if (_completed) return;
         VoiceGuide.Instance?.Stop();
         GameManager.Instance?.Audio.PlayButton();
-        bool correct = _itemsInZone == _data.targetCount;
-        if (correct) {
-            if (_feedbackText != null) _feedbackText.text = _data.feedbackCorrect;
-            _checkButton.interactable = false;
-            LeanTween.delayedCall(gameObject, 1f, () => Complete(true));
+        if (_itemsInZone == _data.targetCount) {
+            _completed = true;
+            FreezeItems();
+            HandleCorrect();
         } else {
             if (_feedbackText != null) _feedbackText.text = _data.feedbackWrong;
             RecordWrong();

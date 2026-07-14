@@ -11,9 +11,10 @@ using Random = UnityEngine.Random;
 ///
 /// Priority order for each phrase:
 ///   1. In-memory cache (instant)
-///   2. Fragment stitching — math equations, Tap all the X!, Drag N X into the box!
+///   2. Resources/Audio/Voice/<key>  — full pre-baked clip from generate_voices.py
+///      (preferred: natural intonation, no stitching seams)
+///   3. Fragment stitching — math equations, counting, answer recaps
 ///      (clips in Resources/Audio/Voice/Fragments/ concatenated at runtime)
-///   3. Resources/Audio/Voice/<key>  — full pre-baked clip from generate_voices.py
 ///   4. Silent drop with a warning (phrase not pre-baked and no matching fragments)
 ///
 /// Audio is generated offline via:  ./venv_voices/bin/python Tools/generate_voices.py
@@ -138,14 +139,12 @@ public class VoiceGuide : MonoBehaviour {
 
     public void PrewarmQuestion(string text) {
         if (string.IsNullOrWhiteSpace(text) || _cache.ContainsKey(text)) return;
-        // For stitchable patterns, pre-load the fragment clips into cache.
-        if (TryGetFragments(text, out string[] keys)) {
-            foreach (var key in keys) GetFragmentClip(key);
-            return;
-        }
-        // Otherwise warm the full Resources clip.
+        // Full clips are preferred at playback, so warm that first.
         var clip = LoadFromResources(text);
-        if (clip != null) _cache[text] = clip;
+        if (clip != null) { _cache[text] = clip; return; }
+        // Otherwise pre-load the stitch fragments into cache.
+        if (TryGetFragments(text, out string[] keys))
+            foreach (var key in keys) GetFragmentClip(key);
     }
 
     // ── Resources loader ──────────────────────────────────────────────────────
@@ -181,6 +180,28 @@ public class VoiceGuide : MonoBehaviour {
             keys = new[] { "num_" + m.Groups[1].Value };
             return true;
         }
+        // Number list "1, 2, 3, 4, 5!" — answer recap for sequence activities
+        m = Regex.Match(text, @"^(\d+(?:, \d+)+)!$");
+        if (m.Success) {
+            keys = m.Groups[1].Value.Split(new[] { ", " }, StringSplitOptions.None)
+                    .Select(n => "num_" + n).ToArray();
+            return true;
+        }
+        // "5 is more than 2!"  /  "2 is less than 5!" — compare-groups recap
+        m = Regex.Match(text, @"^(\d+) is (more|less) than (\d+)!$");
+        if (m.Success) {
+            string cmp = m.Groups[2].Value == "more" ? "sfx_is_more_than" : "sfx_is_less_than";
+            keys = new[] { "num_" + m.Groups[1].Value, cmp, "num_" + m.Groups[3].Value };
+            return true;
+        }
+        // "2 plus 3 equals 5!"  /  "5 minus 2 equals 3!" — equation answer recap
+        m = Regex.Match(text, @"^(\d+) (plus|minus) (\d+) equals (\d+)!$");
+        if (m.Success) {
+            string op = m.Groups[2].Value == "plus" ? "sfx_plus" : "sfx_minus";
+            keys = new[] { "num_" + m.Groups[1].Value, op, "num_" + m.Groups[3].Value,
+                           "sfx_equals_stmt", "num_" + m.Groups[4].Value };
+            return true;
+        }
         // "5 + 3 = ?"  or  "5 - 3 = ?"
         m = Regex.Match(text, @"^(\d+) ([+\-]) (\d+) = \?$");
         if (m.Success) {
@@ -198,6 +219,13 @@ public class VoiceGuide : MonoBehaviour {
         m = Regex.Match(text, @"^Drag (\d+) (.+) into the box!$");
         if (m.Success) {
             keys = new[] { "pfx_drag", "num_" + m.Groups[1].Value, "noun_" + NounKey(m.Groups[2].Value), "sfx_into_box" };
+            return true;
+        }
+        // "5 monkeys!" — count answer recap (kept last: most generic pattern).
+        // Falls back to a full pre-baked clip when the noun fragment is missing.
+        m = Regex.Match(text, @"^(\d+) (.+)!$");
+        if (m.Success) {
+            keys = new[] { "num_" + m.Groups[1].Value, "noun_" + NounKey(m.Groups[2].Value) };
             return true;
         }
         keys = null;
@@ -275,7 +303,16 @@ public class VoiceGuide : MonoBehaviour {
             return;
         }
 
-        // 2. Fragment stitching (math equations, Tap all the X!, Drag N X into the box!)
+        // 2. Full pre-baked Resources clip — preferred over stitching for natural intonation
+        var resClip = LoadFromResources(text);
+        if (resClip != null) {
+            _cache[text] = resClip;
+            PlayClip(resClip);
+            await Task.Delay(Mathf.Max(200, (int)(resClip.length * 1000f)));
+            return;
+        }
+
+        // 3. Fragment stitching fallback (math equations, counting, answer recaps)
         if (TryGetFragments(text, out string[] keys)) {
             var frags = new AudioClip[keys.Length];
             bool allFound = true;
@@ -291,16 +328,7 @@ public class VoiceGuide : MonoBehaviour {
                 await Task.Delay(Mathf.Max(200, (int)(stitched.length * 1000f)));
                 return;
             }
-            Debug.LogWarning($"[VoiceGuide] Fragment miss for \"{text}\" — trying full clip");
-        }
-
-        // 3. Full pre-baked Resources clip
-        var resClip = LoadFromResources(text);
-        if (resClip != null) {
-            _cache[text] = resClip;
-            PlayClip(resClip);
-            await Task.Delay(Mathf.Max(200, (int)(resClip.length * 1000f)));
-            return;
+            Debug.LogWarning($"[VoiceGuide] Fragment miss for \"{text}\"");
         }
 
         Debug.LogWarning($"[VoiceGuide] No audio for \"{text}\" — run Tools/generate_voices.py to pre-bake.");

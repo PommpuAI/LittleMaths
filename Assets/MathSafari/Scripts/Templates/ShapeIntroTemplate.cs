@@ -15,12 +15,15 @@ public class ShapeIntroTemplate : BaseTemplate {
     [SerializeField] private TMP_Text _nextButtonLabel;
 
     private List<ShapeEntry> _shapes;
-    private int _current;
+    private int  _current;
+    private bool _completed;
+    private int  _autoAdvanceToken;   // invalidates pending auto-advances after a manual tap
 
     protected override void OnPopulate(JToken data) {
         var d = data.ToObject<ShapeIntroData>();
-        _shapes  = d.shapes;
-        _current = 0;
+        _shapes    = d.shapes;
+        _current   = 0;
+        _completed = false;
 
         _nextButton.onClick.RemoveAllListeners();
         _nextButton.onClick.AddListener(OnNext);
@@ -50,10 +53,15 @@ public class ShapeIntroTemplate : BaseTemplate {
         }
     }
 
-    protected override string GetVoicePrompt() =>
-        _shapes != null && _current < _shapes.Count
-            ? $"This is a {_shapes[_current].name}. {_shapes[_current].description}"
-            : null;
+    // Speaks everything shown on screen: name, sides/corners line, and description.
+    // Must stay in sync with collect_shape_intros() in Tools/generate_voices.py.
+    protected override string GetVoicePrompt() {
+        if (_shapes == null || _current >= _shapes.Count) return null;
+        var shape = _shapes[_current];
+        string article   = "aeiouAEIOU".IndexOf(shape.name[0]) >= 0 ? "an" : "a";
+        string sidesLine = shape.sides > 0 ? $"It has {shape.sides} sides" : "It has no corners";
+        return $"This is {article} {shape.name}! {sidesLine}. {shape.description}";
+    }
 
     // Hint + Tutorial: tap the Next button
     protected override void ShowHint() {
@@ -68,7 +76,20 @@ public class ShapeIntroTemplate : BaseTemplate {
             onDone?.Invoke();
     }
 
+    // Passive template: each page moves on by itself 1 s after its VO ends.
+    // The Next button stays as a manual skip.
+    protected override void OnQuestionVoiceDone() => ScheduleAutoNext();
+
+    private void ScheduleAutoNext() {
+        int token = ++_autoAdvanceToken;
+        LeanTween.delayedCall(gameObject, 1f, () => {
+            if (token == _autoAdvanceToken && !_completed) OnNext();
+        });
+    }
+
     private void OnNext() {
+        if (_completed) return;
+        _autoAdvanceToken++;   // cancel any pending auto-advance
         InactivityMonitor.Instance?.Reset();
         if (_current < _shapes.Count - 1) {
             _current++;
@@ -78,8 +99,11 @@ public class ShapeIntroTemplate : BaseTemplate {
                     .setEase(LeanTweenType.easeOutBack);
             }
             ShowShape(_current);
-            VoiceGuide.Instance?.SpeakQuestion(GetVoicePrompt());
+            VoiceGuide.Instance?.SpeakQuestion(GetVoicePrompt(), () => {
+                if (this != null && gameObject != null) ScheduleAutoNext();
+            });
         } else {
+            _completed = true;
             Complete(true);
         }
     }

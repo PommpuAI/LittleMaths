@@ -72,8 +72,11 @@ public class NumberOrderTemplate : BaseTemplate {
             }
             card.SetActive(false);
             _nextSlot++;
-            if (_nextSlot >= _sortedOrder.Count)
-                LeanTween.delayedCall(gameObject, 0.5f, () => Complete(true));
+            if (_nextSlot >= _sortedOrder.Count) {
+                // Recap the finished sequence out loud: "1, 2, 3, 4, 5!"
+                string recap = string.Join(", ", _sortedOrder) + "!";
+                LeanTween.delayedCall(gameObject, 0.5f, () => CompleteWithRecap(recap, 0.3f));
+            }
         } else {
             RecordWrong();
             // Gentle rotation wiggle shake to avoid layout-group translation conflict

@@ -140,6 +140,10 @@ FRAGMENTS = {
     "sfx_plus":        "plus",
     "sfx_minus":       "minus",
     "sfx_equals":      "equals?",
+    # Answer-recap connectors ("5 is more than 2!", "2 plus 3 equals 5!")
+    "sfx_is_more_than": "is more than",
+    "sfx_is_less_than": "is less than",
+    "sfx_equals_stmt":  "equals",
     # Tap prefix
     "pfx_tap_all_the": "Tap all the",
     # Drag prefix / suffix
@@ -199,6 +203,79 @@ def collect_questions():
                         questions.add(qt)
 
     return sorted(questions)
+
+# ── Answer-recap collector ────────────────────────────────────────────────────
+# Templates speak the child's answer back on success (see BaseTemplate.CompleteWithRecap).
+# These strings are computed at runtime, so we mirror each template's logic here
+# and pre-bake full clips — stitched fragments are only the fallback.
+
+# Curriculum nouns keep their typos (key must match runtime text) but TTS speaks
+# the correct word, same trick as _NOUN_FRAGS.
+_NOUN_TTS = {k[len("noun_"):]: v.rstrip("!") for k, v in _NOUN_FRAGS.items()}
+
+def collect_recaps():
+    with open(CURRICULUM_PATH, encoding="utf-8") as f:
+        data = json.load(f)
+
+    recaps = {}  # literal runtime text -> TTS text to speak
+
+    def add(literal, tts=None):
+        recaps[literal] = tts or literal
+
+    for unit in data["curriculum"]["units"]:
+        for act in unit.get("activities", []):
+            t  = act.get("templateType")
+            td = act.get("templateData", {})
+            if isinstance(td, str):
+                try:    td = json.loads(td)
+                except: td = {}
+
+            if t == "COMPARE_GROUPS":
+                a = td.get("groupA", {}).get("count")
+                b = td.get("groupB", {}).get("count")
+                corr = td.get("correctAnswer")
+                if a is None or b is None or a == b:
+                    continue
+                chosen, other = (a, b) if corr == "A" else (b, a)
+                word = "more" if chosen > other else "less"
+                add(f"{chosen} is {word} than {other}!")
+
+            elif t == "NUMBER_ORDER":
+                nums = td.get("numbers") or []
+                if len(nums) > 1:
+                    ordered = sorted(nums, reverse=td.get("type") != "ascending")
+                    add(", ".join(map(str, ordered)) + "!")
+
+            elif t == "FILL_IN_THE_BLANK":
+                seq = td.get("sequence") or []
+                if len(seq) > 1:
+                    parts = [str(v if v is not None else td.get("correctAnswer")) for v in seq]
+                    add(", ".join(parts) + "!")
+
+            elif t == "ADDITION_VISUAL":
+                src = td.get("equation") or td.get("question") or ""
+                m = re.match(r"^(\d+)\s*([+\-−])\s*(\d+)", src)
+                if m:
+                    word = "plus" if m.group(2) == "+" else "minus"
+                    add(f"{m.group(1)} {word} {m.group(3)} equals {td.get('correctAnswer')}!")
+
+            elif t == "DRAG_TO_COUNT":
+                m = re.match(r"^Drag (\d+) (.+) into the box!$", td.get("question") or "")
+                if m:
+                    noun = m.group(2)
+                    n    = td.get("targetCount")
+                    add(f"{n} {noun}!", f"{n} {_NOUN_TTS.get(noun, noun)}!")
+
+            elif t == "SHAPE_INTRO":
+                # Mirrors ShapeIntroTemplate.GetVoicePrompt — spoken per shape page.
+                for shape in td.get("shapes", []):
+                    name = shape.get("name") or ""
+                    article = "an" if name[:1].lower() in "aeiou" else "a"
+                    sides = shape.get("sides", 0)
+                    sides_line = f"It has {sides} sides" if sides > 0 else "It has no corners"
+                    add(f"This is {article} {name}! {sides_line}. {shape.get('description')}")
+
+    return recaps
 
 # ── Edge-TTS generator ────────────────────────────────────────────────────────
 
@@ -263,6 +340,15 @@ async def main_async():
     await generate_batch(
         [(text, OUTPUT_DIR / f"{text_to_key(text)}.mp3") for text in non_stitch],
         "QUESTION FULL CLIPS"
+    )
+
+    # 4. Answer recaps — full clips keyed by the literal runtime text, spoken
+    #    with corrected pronunciation where curriculum nouns have typos.
+    recaps = collect_recaps()
+    print(f"\nCollected {len(recaps)} unique answer recaps")
+    await generate_batch(
+        sorted((tts, OUTPUT_DIR / f"{text_to_key(lit)}.mp3") for lit, tts in recaps.items()),
+        "ANSWER RECAP CLIPS"
     )
 
     frag_files = sum(1 for _ in FRAG_DIR.glob("*.mp3"))

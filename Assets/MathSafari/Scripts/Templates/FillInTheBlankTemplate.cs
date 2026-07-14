@@ -62,7 +62,14 @@ public class FillInTheBlankTemplate : BaseTemplate {
                 LTHelper.PunchScale(_blankFillText.gameObject, Vector3.one * 0.3f, 0.3f);
             }
             if (_feedbackText != null) _feedbackText.text = "Correct!";
-            LeanTween.delayedCall(gameObject, 0.8f, () => Complete(true));
+            // Recap the completed sequence out loud: "6, 7, 8, 9, 10!"
+            string recap = null;
+            if (_data.sequence != null && _data.sequence.Count > 1) {
+                var parts = new System.Collections.Generic.List<string>();
+                foreach (var v in _data.sequence) parts.Add((v ?? _data.correctAnswer).ToString());
+                recap = string.Join(", ", parts) + "!";
+            }
+            LeanTween.delayedCall(gameObject, 0.5f, () => CompleteWithRecap(recap, 0.3f));
         } else {
             RecordWrong();
             if (_feedbackText != null) _feedbackText.text = "Try again!";

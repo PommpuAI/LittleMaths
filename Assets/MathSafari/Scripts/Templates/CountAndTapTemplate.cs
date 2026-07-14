@@ -16,11 +16,13 @@ public class CountAndTapTemplate : BaseTemplate {
     private CountAndTapData _data;
     private HashSet<string> _selected = new();
     private List<TapCard>   _cards = new();
+    private bool            _completed;
 
     protected override void OnPopulate(JToken data) {
         _data = data.ToObject<CountAndTapData>();
         _selected.Clear();
         _cards.Clear();
+        _completed = false;
         _questionText.text = _data.question;
         if (_feedbackText != null) _feedbackText.text = string.Empty;
 
@@ -77,6 +79,8 @@ public class CountAndTapTemplate : BaseTemplate {
     }
 
     private void ToggleSelect(string id, TapCard card) {
+        if (_completed) return;
+
         // Reset feedback indicators whenever child modifies their selection
         foreach (var c in _cards) {
             if (c != null) c.HideFeedback();
@@ -86,12 +90,40 @@ public class CountAndTapTemplate : BaseTemplate {
         else {
             _selected.Add(id);
             card.Select();
-            // Intro-style activities count out loud with each tap: "1", "2", "3"…
-            if (_data.countOnTap) VoiceGuide.Instance?.SpeakNumber(_selected.Count);
+            if (_data.countOnTap) {
+                // Auto-complete once every object is tapped — the recap VO
+                // ("3 giraffes!") speaks the final count, so skip the number here.
+                if (AllTargetsSelected()) { AutoCompleteIntro(); return; }
+                // Otherwise count out loud with each tap: "1", "2", "3"…
+                VoiceGuide.Instance?.SpeakNumber(_selected.Count);
+            }
         }
     }
 
+    private bool AllTargetsSelected() =>
+        _data.objects.Where(o =>  o.isTappable).All(o =>  _selected.Contains(o.id)) &&
+        _data.objects.Where(o => !o.isTappable).All(o => !_selected.Contains(o.id));
+
+    // Intro activities have no distractors, so tapping the last object IS the
+    // correct answer — celebrate immediately without waiting for the Check button.
+    private void AutoCompleteIntro() {
+        for (int i = 0; i < _cards.Count; i++) {
+            if (_cards[i] != null && _selected.Contains(_data.objects[i].id))
+                _cards[i].ShowFeedback(true);
+        }
+        HandleCorrect();
+    }
+
     protected override string GetVoicePrompt() => _data?.question;
+
+    // Shared success flow for both the Check button and intro auto-complete:
+    // recap VO ("3 giraffes!") first, then the reward screen 0.3 s after it ends.
+    private void HandleCorrect() {
+        _completed = true;
+        if (_feedbackText != null) _feedbackText.text = _data.feedbackCorrect;
+        _checkButton.interactable = false;
+        CompleteWithRecap(_data.successVO);
+    }
 
     private void CheckAnswer() {
         VoiceGuide.Instance?.Stop();
@@ -112,17 +144,7 @@ public class CountAndTapTemplate : BaseTemplate {
         }
 
         if (correct) {
-            if (_feedbackText != null) _feedbackText.text = _data.feedbackCorrect;
-            _checkButton.interactable = false;
-            // Recap VO ("3 giraffes!") first, then the reward screen 0.3 s after it ends.
-            if (!string.IsNullOrEmpty(_data.successVO) && VoiceGuide.Instance != null) {
-                VoiceGuide.Instance.SpeakQuestion(_data.successVO, () => {
-                    if (this != null && gameObject != null)
-                        LeanTween.delayedCall(gameObject, 0.3f, () => Complete(true));
-                });
-            } else {
-                LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
-            }
+            HandleCorrect();
         } else {
             if (_feedbackText != null) _feedbackText.text = _data.feedbackWrong;
             RecordWrong();

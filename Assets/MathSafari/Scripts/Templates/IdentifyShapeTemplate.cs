@@ -16,6 +16,7 @@ public class IdentifyShapeTemplate : BaseTemplate {
     private IdentifyShapeData _data;
     private HashSet<int>      _selectedIndices = new();
     private List<TapCard>     _cards = new();
+    private bool              _completed;
 
     protected override string GetVoicePrompt() => _data?.question;
 
@@ -23,6 +24,7 @@ public class IdentifyShapeTemplate : BaseTemplate {
         _data = data.ToObject<IdentifyShapeData>();
         _selectedIndices.Clear();
         _cards.Clear();
+        _completed = false;
         _questionText.text = _data.question;
         if (_feedbackText != null) _feedbackText.text = string.Empty;
 
@@ -48,15 +50,23 @@ public class IdentifyShapeTemplate : BaseTemplate {
     }
 
     private void ToggleSelect(int idx) {
+        if (_completed) return;
+
         // Reset feedback indicators whenever child modifies their selection
         foreach (var c in _cards) c.HideFeedback();
 
         if (_selectedIndices.Contains(idx)) { _selectedIndices.Remove(idx); _cards[idx].Deselect(); }
         else                                { _selectedIndices.Add(idx);    _cards[idx].Select();   }
+
+        // Auto-complete the moment the selection is exactly right — all target
+        // shapes tapped and no wrong ones — without waiting for the Check button.
+        if (IsSelectionCorrect()) {
+            VoiceGuide.Instance?.Stop();
+            HandleCorrect();
+        }
     }
 
-    private void CheckAnswer() {
-        VoiceGuide.Instance?.Stop();
+    private bool IsSelectionCorrect() {
         bool allTargetsSelected = _data.shapesToShow
             .Select((item, i) => (item, i))
             .Where(x => x.item.isTarget)
@@ -65,8 +75,10 @@ public class IdentifyShapeTemplate : BaseTemplate {
             .Select((item, i) => (item, i))
             .Where(x => !x.item.isTarget)
             .All(x => !_selectedIndices.Contains(x.i));
+        return allTargetsSelected && noWrongSelected;
+    }
 
-        // Display correct/wrong feedback on the cards
+    private void ShowCardFeedback() {
         for (int i = 0; i < _cards.Count; i++) {
             bool isTarget = _data.shapesToShow[i].isTarget;
             bool isSelected = _selectedIndices.Contains(i);
@@ -76,12 +88,23 @@ public class IdentifyShapeTemplate : BaseTemplate {
                 _cards[i].HideFeedback();
             }
         }
+    }
 
-        bool correct = allTargetsSelected && noWrongSelected;
-        if (correct) {
-            if (_feedbackText != null) _feedbackText.text = "Great job!";
-            _checkButton.interactable = false;
-            LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
+    private void HandleCorrect() {
+        _completed = true;
+        ShowCardFeedback();
+        if (_feedbackText != null) _feedbackText.text = "Great job!";
+        _checkButton.interactable = false;
+        LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
+    }
+
+    private void CheckAnswer() {
+        if (_completed) return;
+        VoiceGuide.Instance?.Stop();
+        ShowCardFeedback();
+
+        if (IsSelectionCorrect()) {
+            HandleCorrect();
         } else {
             RecordWrong();
             if (_feedbackText != null) _feedbackText.text = "Try again!";

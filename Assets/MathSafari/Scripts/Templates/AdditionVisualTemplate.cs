@@ -119,7 +119,13 @@ public class AdditionVisualTemplate : BaseTemplate {
             }
 
             // AnimateMerge();
-            LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
+            // Recap the full equation with the answer: "2 plus 3 equals 5!"
+            string src = !string.IsNullOrEmpty(_data.equation) ? _data.equation : _data.question;
+            var m = System.Text.RegularExpressions.Regex.Match(src ?? "", @"^(\d+)\s*([+\-−])\s*(\d+)");
+            string recap = m.Success
+                ? $"{m.Groups[1].Value} {(m.Groups[2].Value == "+" ? "plus" : "minus")} {m.Groups[3].Value} equals {_data.correctAnswer}!"
+                : null;
+            CompleteWithRecap(recap);
         } else {
             RecordWrong();
 

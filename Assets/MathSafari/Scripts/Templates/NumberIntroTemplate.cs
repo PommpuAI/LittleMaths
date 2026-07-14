@@ -14,13 +14,23 @@ public class NumberIntroTemplate : BaseTemplate {
     [SerializeField] private Button      _continueButton;
 
     private string _numberWord;
+    private bool   _completed;
 
     protected override string GetVoicePrompt() =>
         _numberWord != null ? $"The number {_numberWord}!" : null;
 
+    // Intro is passive — once the number VO finishes, move on by itself after 2 s.
+    // The Continue button stays as a skip for impatient fingers.
+    protected override void OnQuestionVoiceDone() {
+        LeanTween.delayedCall(gameObject, 2f, () => {
+            if (!_completed) { _completed = true; Complete(true); }
+        });
+    }
+
     protected override void OnPopulate(JToken data) {
         var d = data.ToObject<NumberIntroData>();
         _numberWord = d.numberWord;
+        _completed  = false;
 
         _numberText.text  = d.number.ToString();
         _wordText.text    = d.numberWord;
@@ -74,7 +84,9 @@ public class NumberIntroTemplate : BaseTemplate {
                 LeanTween.scale(_numberText.gameObject, Vector3.one, 0.1f));
 
         _continueButton.onClick.RemoveAllListeners();
-        _continueButton.onClick.AddListener(() => Complete(true));
+        _continueButton.onClick.AddListener(() => {
+            if (!_completed) { _completed = true; Complete(true); }
+        });
     }
 
     protected override int CalculateStars(bool _) => _meta != null ? _meta.starsAvailable : 3;

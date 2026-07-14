@@ -59,6 +59,7 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
             VoiceGuide.Instance?.SpeakQuestion(GetVoicePrompt(), () => {
                 if (this != null && gameObject != null) {
                     StartInactivityWatch();
+                    OnQuestionVoiceDone();
                 }
             });
         }
@@ -93,6 +94,12 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
     protected virtual void ShowHint() { }
 
     /// <summary>
+    /// Called once the opening question VO has finished (after the tutorial on
+    /// first-ever play). Lets passive templates auto-advance without a button.
+    /// </summary>
+    protected virtual void OnQuestionVoiceDone() { }
+
+    /// <summary>
     /// Show a hand-gesture tutorial for first-time players.
     /// Call onDone when the gesture finishes so inactivity monitoring can begin.
     /// Default implementation skips straight to onDone.
@@ -124,6 +131,22 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
     /// Call this when the child answers correctly.
     /// Fires OnComplete with calculated stars.
     /// </summary>
+    /// <summary>
+    /// Speaks a recap of the child's answer (e.g. "3 giraffes!", "2 plus 3 equals 5!")
+    /// and fires Complete(true) 0.3 s after the VO finishes. Falls back to a plain
+    /// delayed Complete when there is nothing to speak.
+    /// </summary>
+    protected void CompleteWithRecap(string recapVO, float fallbackDelay = 1.2f) {
+        if (!string.IsNullOrEmpty(recapVO) && VoiceGuide.Instance != null) {
+            VoiceGuide.Instance.SpeakQuestion(recapVO, () => {
+                if (this != null && gameObject != null)
+                    LeanTween.delayedCall(gameObject, 0.3f, () => Complete(true));
+            });
+        } else {
+            LeanTween.delayedCall(gameObject, fallbackDelay, () => Complete(true));
+        }
+    }
+
     protected void Complete(bool allCorrect) {
         InactivityMonitor.Instance?.Unregister();
         HandGestureUI.Instance?.Hide();
@@ -211,6 +234,7 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
 
     private void OnTutorialDone() {
         StartInactivityWatch();
+        OnQuestionVoiceDone();
     }
 
     protected void StartInactivityWatch() {
