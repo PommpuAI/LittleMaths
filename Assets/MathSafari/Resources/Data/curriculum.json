@@ -45,167 +45,11 @@
             }
           },
           {
-            "activityId": "u01_a002",
-            "activityOrder": 2,
-            "title": "Meet Number 2",
-            "templateType": "NUMBER_INTRO",
-            "starsRequired": 2,
-            "starsAvailable": 3,
-            "audio": {
-              "narration": "audio/u01/a002_narration.mp3",
-              "bgMusic": "audio/bg/jungle_soft.mp3",
-              "sfxSuccess": "audio/sfx/cheer_small.mp3",
-              "sfxFail": "audio/sfx/try_again.mp3"
-            },
-            "templateData": {
-              "number": 2,
-              "numberWord": "Two",
-              "character": "Elephant",
-              "characterSprite": "sprites/objects/elephant.png",
-              "traceGuide": "trace/number_2.json",
-              "objects": [
-                {
-                  "sprite": "sprites/objects/elephant.png",
-                  "label": "elephant 1"
-                },
-                {
-                  "sprite": "sprites/objects/elephant.png",
-                  "label": "elephant 2"
-                }
-              ],
-              "funFact": "2 is a wonderful number!",
-              "backgroundColor": "#FFF8E1"
-            }
-          },
-          {
-            "activityId": "u01_a003",
-            "activityOrder": 3,
-            "title": "Meet Number 3",
-            "templateType": "NUMBER_INTRO",
-            "starsRequired": 4,
-            "starsAvailable": 3,
-            "audio": {
-              "narration": "audio/u01/a003_narration.mp3",
-              "bgMusic": "audio/bg/jungle_soft.mp3",
-              "sfxSuccess": "audio/sfx/cheer_small.mp3",
-              "sfxFail": "audio/sfx/try_again.mp3"
-            },
-            "templateData": {
-              "number": 3,
-              "numberWord": "Three",
-              "character": "Giraffe",
-              "characterSprite": "sprites/objects/giraffe.png",
-              "traceGuide": "trace/number_3.json",
-              "objects": [
-                {
-                  "sprite": "sprites/objects/giraffe.png",
-                  "label": "giraffe 1"
-                },
-                {
-                  "sprite": "sprites/objects/giraffe.png",
-                  "label": "giraffe 2"
-                },
-                {
-                  "sprite": "sprites/objects/giraffe.png",
-                  "label": "giraffe 3"
-                }
-              ],
-              "funFact": "3 is a wonderful number!",
-              "backgroundColor": "#FFF8E1"
-            }
-          },
-          {
-            "activityId": "u01_a004",
-            "activityOrder": 4,
-            "title": "Meet Number 4",
-            "templateType": "NUMBER_INTRO",
-            "starsRequired": 6,
-            "starsAvailable": 3,
-            "audio": {
-              "narration": "audio/u01/a004_narration.mp3",
-              "bgMusic": "audio/bg/jungle_soft.mp3",
-              "sfxSuccess": "audio/sfx/cheer_small.mp3",
-              "sfxFail": "audio/sfx/try_again.mp3"
-            },
-            "templateData": {
-              "number": 4,
-              "numberWord": "Four",
-              "character": "Zebra",
-              "characterSprite": "sprites/objects/zebra.png",
-              "traceGuide": "trace/number_4.json",
-              "objects": [
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 1"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 2"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 3"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 4"
-                }
-              ],
-              "funFact": "4 is a wonderful number!",
-              "backgroundColor": "#FFF8E1"
-            }
-          },
-          {
-            "activityId": "u01_a005",
-            "activityOrder": 5,
-            "title": "Meet Number 5",
-            "templateType": "NUMBER_INTRO",
-            "starsRequired": 8,
-            "starsAvailable": 3,
-            "audio": {
-              "narration": "audio/u01/a005_narration.mp3",
-              "bgMusic": "audio/bg/jungle_soft.mp3",
-              "sfxSuccess": "audio/sfx/cheer_small.mp3",
-              "sfxFail": "audio/sfx/try_again.mp3"
-            },
-            "templateData": {
-              "number": 5,
-              "numberWord": "Five",
-              "character": "Tiger",
-              "characterSprite": "sprites/objects/tiger.png",
-              "traceGuide": "trace/number_5.json",
-              "objects": [
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 1"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 2"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 3"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 4"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 5"
-                }
-              ],
-              "funFact": "5 is a wonderful number!",
-              "backgroundColor": "#FFF8E1"
-            }
-          },
-          {
             "activityId": "u01_a011",
-            "activityOrder": 6,
+            "activityOrder": 2,
             "title": "Count 1 Objects",
             "templateType": "COUNT_AND_TAP",
-            "starsRequired": 1,
+            "starsRequired": 0,
             "starsAvailable": 3,
             "audio": {
               "narration": "audio/u01/a011_narration.mp3",
@@ -238,11 +82,44 @@
             }
           },
           {
+            "activityId": "u01_a002",
+            "activityOrder": 3,
+            "title": "Meet Number 2",
+            "templateType": "NUMBER_INTRO",
+            "starsRequired": 2,
+            "starsAvailable": 3,
+            "audio": {
+              "narration": "audio/u01/a002_narration.mp3",
+              "bgMusic": "audio/bg/jungle_soft.mp3",
+              "sfxSuccess": "audio/sfx/cheer_small.mp3",
+              "sfxFail": "audio/sfx/try_again.mp3"
+            },
+            "templateData": {
+              "number": 2,
+              "numberWord": "Two",
+              "character": "Elephant",
+              "characterSprite": "sprites/objects/elephant.png",
+              "traceGuide": "trace/number_2.json",
+              "objects": [
+                {
+                  "sprite": "sprites/objects/elephant.png",
+                  "label": "elephant 1"
+                },
+                {
+                  "sprite": "sprites/objects/elephant.png",
+                  "label": "elephant 2"
+                }
+              ],
+              "funFact": "2 is a wonderful number!",
+              "backgroundColor": "#FFF8E1"
+            }
+          },
+          {
             "activityId": "u01_a012",
-            "activityOrder": 7,
+            "activityOrder": 4,
             "title": "Count 2 Objects",
             "templateType": "COUNT_AND_TAP",
-            "starsRequired": 1,
+            "starsRequired": 2,
             "starsAvailable": 3,
             "audio": {
               "narration": "audio/u01/a012_narration.mp3",
@@ -280,11 +157,48 @@
             }
           },
           {
+            "activityId": "u01_a003",
+            "activityOrder": 5,
+            "title": "Meet Number 3",
+            "templateType": "NUMBER_INTRO",
+            "starsRequired": 4,
+            "starsAvailable": 3,
+            "audio": {
+              "narration": "audio/u01/a003_narration.mp3",
+              "bgMusic": "audio/bg/jungle_soft.mp3",
+              "sfxSuccess": "audio/sfx/cheer_small.mp3",
+              "sfxFail": "audio/sfx/try_again.mp3"
+            },
+            "templateData": {
+              "number": 3,
+              "numberWord": "Three",
+              "character": "Giraffe",
+              "characterSprite": "sprites/objects/giraffe.png",
+              "traceGuide": "trace/number_3.json",
+              "objects": [
+                {
+                  "sprite": "sprites/objects/giraffe.png",
+                  "label": "giraffe 1"
+                },
+                {
+                  "sprite": "sprites/objects/giraffe.png",
+                  "label": "giraffe 2"
+                },
+                {
+                  "sprite": "sprites/objects/giraffe.png",
+                  "label": "giraffe 3"
+                }
+              ],
+              "funFact": "3 is a wonderful number!",
+              "backgroundColor": "#FFF8E1"
+            }
+          },
+          {
             "activityId": "u01_a013",
-            "activityOrder": 8,
+            "activityOrder": 6,
             "title": "Count 3 Objects",
             "templateType": "COUNT_AND_TAP",
-            "starsRequired": 1,
+            "starsRequired": 4,
             "starsAvailable": 3,
             "audio": {
               "narration": "audio/u01/a013_narration.mp3",
@@ -327,11 +241,52 @@
             }
           },
           {
+            "activityId": "u01_a004",
+            "activityOrder": 7,
+            "title": "Meet Number 4",
+            "templateType": "NUMBER_INTRO",
+            "starsRequired": 6,
+            "starsAvailable": 3,
+            "audio": {
+              "narration": "audio/u01/a004_narration.mp3",
+              "bgMusic": "audio/bg/jungle_soft.mp3",
+              "sfxSuccess": "audio/sfx/cheer_small.mp3",
+              "sfxFail": "audio/sfx/try_again.mp3"
+            },
+            "templateData": {
+              "number": 4,
+              "numberWord": "Four",
+              "character": "Zebra",
+              "characterSprite": "sprites/objects/zebra.png",
+              "traceGuide": "trace/number_4.json",
+              "objects": [
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 1"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 2"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 3"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 4"
+                }
+              ],
+              "funFact": "4 is a wonderful number!",
+              "backgroundColor": "#FFF8E1"
+            }
+          },
+          {
             "activityId": "u01_a014",
-            "activityOrder": 9,
+            "activityOrder": 8,
             "title": "Count 4 Objects",
             "templateType": "COUNT_AND_TAP",
-            "starsRequired": 1,
+            "starsRequired": 6,
             "starsAvailable": 3,
             "audio": {
               "narration": "audio/u01/a014_narration.mp3",
@@ -385,11 +340,56 @@
             }
           },
           {
+            "activityId": "u01_a005",
+            "activityOrder": 9,
+            "title": "Meet Number 5",
+            "templateType": "NUMBER_INTRO",
+            "starsRequired": 8,
+            "starsAvailable": 3,
+            "audio": {
+              "narration": "audio/u01/a005_narration.mp3",
+              "bgMusic": "audio/bg/jungle_soft.mp3",
+              "sfxSuccess": "audio/sfx/cheer_small.mp3",
+              "sfxFail": "audio/sfx/try_again.mp3"
+            },
+            "templateData": {
+              "number": 5,
+              "numberWord": "Five",
+              "character": "Tiger",
+              "characterSprite": "sprites/objects/tiger.png",
+              "traceGuide": "trace/number_5.json",
+              "objects": [
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 1"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 2"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 3"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 4"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 5"
+                }
+              ],
+              "funFact": "5 is a wonderful number!",
+              "backgroundColor": "#FFF8E1"
+            }
+          },
+          {
             "activityId": "u01_a015",
             "activityOrder": 10,
             "title": "Count 5 Objects",
             "templateType": "COUNT_AND_TAP",
-            "starsRequired": 1,
+            "starsRequired": 8,
             "starsAvailable": 3,
             "audio": {
               "narration": "audio/u01/a015_narration.mp3",
@@ -1497,247 +1497,11 @@
             }
           },
           {
-            "activityId": "u02_a002",
-            "activityOrder": 2,
-            "title": "Meet Number 7",
-            "templateType": "NUMBER_INTRO",
-            "starsRequired": 2,
-            "starsAvailable": 3,
-            "audio": {
-              "narration": "audio/u02/a002_narration.mp3",
-              "bgMusic": "audio/bg/ocean_soft.mp3",
-              "sfxSuccess": "audio/sfx/cheer_small.mp3",
-              "sfxFail": "audio/sfx/try_again.mp3"
-            },
-            "templateData": {
-              "number": 7,
-              "numberWord": "Seven",
-              "character": "Octopus",
-              "characterSprite": "sprites/objects/octopus.png",
-              "traceGuide": "trace/number_7.json",
-              "objects": [
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "label": "octopus 1"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "label": "octopus 2"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "label": "octopus 3"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "label": "octopus 4"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "label": "octopus 5"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "label": "octopus 6"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "label": "octopus 7"
-                }
-              ],
-              "funFact": "7 is a wonderful number!",
-              "backgroundColor": "#FFF8E1"
-            }
-          },
-          {
-            "activityId": "u02_a003",
-            "activityOrder": 3,
-            "title": "Meet Number 8",
-            "templateType": "NUMBER_INTRO",
-            "starsRequired": 4,
-            "starsAvailable": 3,
-            "audio": {
-              "narration": "audio/u02/a003_narration.mp3",
-              "bgMusic": "audio/bg/ocean_soft.mp3",
-              "sfxSuccess": "audio/sfx/cheer_small.mp3",
-              "sfxFail": "audio/sfx/try_again.mp3"
-            },
-            "templateData": {
-              "number": 8,
-              "numberWord": "Eight",
-              "character": "Zebra",
-              "characterSprite": "sprites/objects/zebra.png",
-              "traceGuide": "trace/number_8.json",
-              "objects": [
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 1"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 2"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 3"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 4"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 5"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 6"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 7"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "label": "zebra 8"
-                }
-              ],
-              "funFact": "8 is a wonderful number!",
-              "backgroundColor": "#FFF8E1"
-            }
-          },
-          {
-            "activityId": "u02_a004",
-            "activityOrder": 4,
-            "title": "Meet Number 9",
-            "templateType": "NUMBER_INTRO",
-            "starsRequired": 6,
-            "starsAvailable": 3,
-            "audio": {
-              "narration": "audio/u02/a004_narration.mp3",
-              "bgMusic": "audio/bg/ocean_soft.mp3",
-              "sfxSuccess": "audio/sfx/cheer_small.mp3",
-              "sfxFail": "audio/sfx/try_again.mp3"
-            },
-            "templateData": {
-              "number": 9,
-              "numberWord": "Nine",
-              "character": "Tiger",
-              "characterSprite": "sprites/objects/tiger.png",
-              "traceGuide": "trace/number_9.json",
-              "objects": [
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 1"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 2"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 3"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 4"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 5"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 6"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 7"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 8"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "label": "tiger 9"
-                }
-              ],
-              "funFact": "9 is a wonderful number!",
-              "backgroundColor": "#FFF8E1"
-            }
-          },
-          {
-            "activityId": "u02_a005",
-            "activityOrder": 5,
-            "title": "Meet Number 10",
-            "templateType": "NUMBER_INTRO",
-            "starsRequired": 8,
-            "starsAvailable": 3,
-            "audio": {
-              "narration": "audio/u02/a005_narration.mp3",
-              "bgMusic": "audio/bg/ocean_soft.mp3",
-              "sfxSuccess": "audio/sfx/cheer_small.mp3",
-              "sfxFail": "audio/sfx/try_again.mp3"
-            },
-            "templateData": {
-              "number": 10,
-              "numberWord": "Ten",
-              "character": "Parrot",
-              "characterSprite": "sprites/objects/parrot.png",
-              "traceGuide": "trace/number_10.json",
-              "objects": [
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "label": "parrot 1"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "label": "parrot 2"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "label": "parrot 3"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "label": "parrot 4"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "label": "parrot 5"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "label": "parrot 6"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "label": "parrot 7"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "label": "parrot 8"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "label": "parrot 9"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "label": "parrot 10"
-                }
-              ],
-              "funFact": "10 is a wonderful number!",
-              "backgroundColor": "#FFF8E1"
-            }
-          },
-          {
             "activityId": "u02_a011",
-            "activityOrder": 6,
+            "activityOrder": 2,
             "title": "Count 6 Objects",
             "templateType": "COUNT_AND_TAP",
-            "starsRequired": 1,
+            "starsRequired": 0,
             "starsAvailable": 3,
             "audio": {
               "narration": "audio/u02/a011_narration.mp3",
@@ -1807,11 +1571,64 @@
             }
           },
           {
+            "activityId": "u02_a002",
+            "activityOrder": 3,
+            "title": "Meet Number 7",
+            "templateType": "NUMBER_INTRO",
+            "starsRequired": 2,
+            "starsAvailable": 3,
+            "audio": {
+              "narration": "audio/u02/a002_narration.mp3",
+              "bgMusic": "audio/bg/ocean_soft.mp3",
+              "sfxSuccess": "audio/sfx/cheer_small.mp3",
+              "sfxFail": "audio/sfx/try_again.mp3"
+            },
+            "templateData": {
+              "number": 7,
+              "numberWord": "Seven",
+              "character": "Octopus",
+              "characterSprite": "sprites/objects/octopus.png",
+              "traceGuide": "trace/number_7.json",
+              "objects": [
+                {
+                  "sprite": "sprites/objects/octopus.png",
+                  "label": "octopus 1"
+                },
+                {
+                  "sprite": "sprites/objects/octopus.png",
+                  "label": "octopus 2"
+                },
+                {
+                  "sprite": "sprites/objects/octopus.png",
+                  "label": "octopus 3"
+                },
+                {
+                  "sprite": "sprites/objects/octopus.png",
+                  "label": "octopus 4"
+                },
+                {
+                  "sprite": "sprites/objects/octopus.png",
+                  "label": "octopus 5"
+                },
+                {
+                  "sprite": "sprites/objects/octopus.png",
+                  "label": "octopus 6"
+                },
+                {
+                  "sprite": "sprites/objects/octopus.png",
+                  "label": "octopus 7"
+                }
+              ],
+              "funFact": "7 is a wonderful number!",
+              "backgroundColor": "#FFF8E1"
+            }
+          },
+          {
             "activityId": "u02_a012",
-            "activityOrder": 7,
+            "activityOrder": 4,
             "title": "Count 7 Objects",
             "templateType": "COUNT_AND_TAP",
-            "starsRequired": 1,
+            "starsRequired": 2,
             "starsAvailable": 3,
             "audio": {
               "narration": "audio/u02/a012_narration.mp3",
@@ -1886,11 +1703,68 @@
             }
           },
           {
+            "activityId": "u02_a003",
+            "activityOrder": 5,
+            "title": "Meet Number 8",
+            "templateType": "NUMBER_INTRO",
+            "starsRequired": 4,
+            "starsAvailable": 3,
+            "audio": {
+              "narration": "audio/u02/a003_narration.mp3",
+              "bgMusic": "audio/bg/ocean_soft.mp3",
+              "sfxSuccess": "audio/sfx/cheer_small.mp3",
+              "sfxFail": "audio/sfx/try_again.mp3"
+            },
+            "templateData": {
+              "number": 8,
+              "numberWord": "Eight",
+              "character": "Zebra",
+              "characterSprite": "sprites/objects/zebra.png",
+              "traceGuide": "trace/number_8.json",
+              "objects": [
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 1"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 2"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 3"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 4"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 5"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 6"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 7"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "label": "zebra 8"
+                }
+              ],
+              "funFact": "8 is a wonderful number!",
+              "backgroundColor": "#FFF8E1"
+            }
+          },
+          {
             "activityId": "u02_a013",
-            "activityOrder": 8,
+            "activityOrder": 6,
             "title": "Count 8 Objects",
             "templateType": "COUNT_AND_TAP",
-            "starsRequired": 1,
+            "starsRequired": 4,
             "starsAvailable": 3,
             "audio": {
               "narration": "audio/u02/a013_narration.mp3",
@@ -1976,11 +1850,72 @@
             }
           },
           {
+            "activityId": "u02_a004",
+            "activityOrder": 7,
+            "title": "Meet Number 9",
+            "templateType": "NUMBER_INTRO",
+            "starsRequired": 6,
+            "starsAvailable": 3,
+            "audio": {
+              "narration": "audio/u02/a004_narration.mp3",
+              "bgMusic": "audio/bg/ocean_soft.mp3",
+              "sfxSuccess": "audio/sfx/cheer_small.mp3",
+              "sfxFail": "audio/sfx/try_again.mp3"
+            },
+            "templateData": {
+              "number": 9,
+              "numberWord": "Nine",
+              "character": "Tiger",
+              "characterSprite": "sprites/objects/tiger.png",
+              "traceGuide": "trace/number_9.json",
+              "objects": [
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 1"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 2"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 3"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 4"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 5"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 6"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 7"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 8"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "label": "tiger 9"
+                }
+              ],
+              "funFact": "9 is a wonderful number!",
+              "backgroundColor": "#FFF8E1"
+            }
+          },
+          {
             "activityId": "u02_a014",
-            "activityOrder": 9,
+            "activityOrder": 8,
             "title": "Count 9 Objects",
             "templateType": "COUNT_AND_TAP",
-            "starsRequired": 1,
+            "starsRequired": 6,
             "starsAvailable": 3,
             "audio": {
               "narration": "audio/u02/a014_narration.mp3",
@@ -2071,11 +2006,76 @@
             }
           },
           {
+            "activityId": "u02_a005",
+            "activityOrder": 9,
+            "title": "Meet Number 10",
+            "templateType": "NUMBER_INTRO",
+            "starsRequired": 8,
+            "starsAvailable": 3,
+            "audio": {
+              "narration": "audio/u02/a005_narration.mp3",
+              "bgMusic": "audio/bg/ocean_soft.mp3",
+              "sfxSuccess": "audio/sfx/cheer_small.mp3",
+              "sfxFail": "audio/sfx/try_again.mp3"
+            },
+            "templateData": {
+              "number": 10,
+              "numberWord": "Ten",
+              "character": "Parrot",
+              "characterSprite": "sprites/objects/parrot.png",
+              "traceGuide": "trace/number_10.json",
+              "objects": [
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "label": "parrot 1"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "label": "parrot 2"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "label": "parrot 3"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "label": "parrot 4"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "label": "parrot 5"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "label": "parrot 6"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "label": "parrot 7"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "label": "parrot 8"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "label": "parrot 9"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "label": "parrot 10"
+                }
+              ],
+              "funFact": "10 is a wonderful number!",
+              "backgroundColor": "#FFF8E1"
+            }
+          },
+          {
             "activityId": "u02_a015",
             "activityOrder": 10,
             "title": "Count 10 Objects",
             "templateType": "COUNT_AND_TAP",
-            "starsRequired": 1,
+            "starsRequired": 8,
             "starsAvailable": 3,
             "audio": {
               "narration": "audio/u02/a015_narration.mp3",
