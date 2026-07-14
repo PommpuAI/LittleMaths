@@ -99,6 +99,8 @@ public class CountAndTapData {
     public int correctCount;
     public List<TapObject> objects;
     public List<string> distractors;
+    public bool countOnTap;
+    public string successVO;   // spoken on correct answer before the reward screen (e.g. "3 giraffes!")
     public string feedbackCorrect;
     public string feedbackWrong;
     public string backgroundColor;

@@ -184,6 +184,10 @@ def collect_questions():
             if q:
                 questions.add(q)
 
+            sv = td.get("successVO")
+            if sv:
+                questions.add(sv)
+
             nw = td.get("numberWord")
             if nw:
                 questions.add(f"The number {nw}!")

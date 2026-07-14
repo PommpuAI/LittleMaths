@@ -58,27 +58,22 @@
               "sfxFail": "audio/sfx/try_again.mp3"
             },
             "templateData": {
-              "question": "Tap all the monkeys!",
+              "question": "Tap 1 monkey!",
               "questionAudio": "audio/u01/a011_question.mp3",
               "correctCount": 1,
               "objects": [
-                {
-                  "sprite": "sprites/objects/elephant.png",
-                  "isTappable": false,
-                  "id": "elephant_d0"
-                },
                 {
                   "sprite": "sprites/objects/monkey.png",
                   "isTappable": true,
                   "id": "monkey_0"
                 }
               ],
-              "distractors": [
-                "elephant_d0"
-              ],
+              "distractors": [],
               "feedbackCorrect": "You found all 1!",
               "feedbackWrong": "Look carefully and try again!",
-              "backgroundColor": "#E8F5E9"
+              "backgroundColor": "#E8F5E9",
+              "countOnTap": true,
+              "successVO": "1 monkey!"
             }
           },
           {
@@ -128,7 +123,7 @@
               "sfxFail": "audio/sfx/try_again.mp3"
             },
             "templateData": {
-              "question": "Tap all the elephants!",
+              "question": "Tap 2 elephants!",
               "questionAudio": "audio/u01/a012_question.mp3",
               "correctCount": 2,
               "objects": [
@@ -141,19 +136,14 @@
                   "sprite": "sprites/objects/elephant.png",
                   "isTappable": true,
                   "id": "elephant_1"
-                },
-                {
-                  "sprite": "sprites/objects/giraffe.png",
-                  "isTappable": false,
-                  "id": "giraffe_d0"
                 }
               ],
-              "distractors": [
-                "giraffe_d0"
-              ],
+              "distractors": [],
               "feedbackCorrect": "You found all 2!",
               "feedbackWrong": "Look carefully and try again!",
-              "backgroundColor": "#E8F5E9"
+              "backgroundColor": "#E8F5E9",
+              "countOnTap": true,
+              "successVO": "2 elephants!"
             }
           },
           {
@@ -207,10 +197,15 @@
               "sfxFail": "audio/sfx/try_again.mp3"
             },
             "templateData": {
-              "question": "Tap all the giraffes!",
+              "question": "Tap 3 giraffes!",
               "questionAudio": "audio/u01/a013_question.mp3",
               "correctCount": 3,
               "objects": [
+                {
+                  "sprite": "sprites/objects/giraffe.png",
+                  "isTappable": true,
+                  "id": "giraffe_0"
+                },
                 {
                   "sprite": "sprites/objects/giraffe.png",
                   "isTappable": true,
@@ -220,24 +215,14 @@
                   "sprite": "sprites/objects/giraffe.png",
                   "isTappable": true,
                   "id": "giraffe_2"
-                },
-                {
-                  "sprite": "sprites/objects/giraffe.png",
-                  "isTappable": true,
-                  "id": "giraffe_0"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "isTappable": false,
-                  "id": "zebra_d0"
                 }
               ],
-              "distractors": [
-                "zebra_d0"
-              ],
+              "distractors": [],
               "feedbackCorrect": "You found all 3!",
               "feedbackWrong": "Look carefully and try again!",
-              "backgroundColor": "#E8F5E9"
+              "backgroundColor": "#E8F5E9",
+              "countOnTap": true,
+              "successVO": "3 giraffes!"
             }
           },
           {
@@ -295,10 +280,20 @@
               "sfxFail": "audio/sfx/try_again.mp3"
             },
             "templateData": {
-              "question": "Tap all the zebras!",
+              "question": "Tap 4 zebras!",
               "questionAudio": "audio/u01/a014_question.mp3",
               "correctCount": 4,
               "objects": [
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "isTappable": true,
+                  "id": "zebra_0"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "isTappable": true,
+                  "id": "zebra_1"
+                },
                 {
                   "sprite": "sprites/objects/zebra.png",
                   "isTappable": true,
@@ -308,35 +303,14 @@
                   "sprite": "sprites/objects/zebra.png",
                   "isTappable": true,
                   "id": "zebra_3"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "isTappable": true,
-                  "id": "zebra_1"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "isTappable": false,
-                  "id": "tiger_d0"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "isTappable": false,
-                  "id": "tiger_d1"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "isTappable": true,
-                  "id": "zebra_0"
                 }
               ],
-              "distractors": [
-                "tiger_d0",
-                "tiger_d1"
-              ],
+              "distractors": [],
               "feedbackCorrect": "You found all 4!",
               "feedbackWrong": "Look carefully and try again!",
-              "backgroundColor": "#E8F5E9"
+              "backgroundColor": "#E8F5E9",
+              "countOnTap": true,
+              "successVO": "4 zebras!"
             }
           },
           {
@@ -398,24 +372,24 @@
               "sfxFail": "audio/sfx/try_again.mp3"
             },
             "templateData": {
-              "question": "Tap all the tigers!",
+              "question": "Tap 5 tigers!",
               "questionAudio": "audio/u01/a015_question.mp3",
               "correctCount": 5,
               "objects": [
                 {
-                  "sprite": "sprites/objects/parrot.png",
-                  "isTappable": false,
-                  "id": "parrot_d0"
+                  "sprite": "sprites/objects/tiger.png",
+                  "isTappable": true,
+                  "id": "tiger_0"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "isTappable": true,
+                  "id": "tiger_1"
                 },
                 {
                   "sprite": "sprites/objects/tiger.png",
                   "isTappable": true,
                   "id": "tiger_2"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "isTappable": true,
-                  "id": "tiger_0"
                 },
                 {
                   "sprite": "sprites/objects/tiger.png",
@@ -426,25 +400,14 @@
                   "sprite": "sprites/objects/tiger.png",
                   "isTappable": true,
                   "id": "tiger_4"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "isTappable": false,
-                  "id": "parrot_d1"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "isTappable": true,
-                  "id": "tiger_1"
                 }
               ],
-              "distractors": [
-                "parrot_d0",
-                "parrot_d1"
-              ],
+              "distractors": [],
               "feedbackCorrect": "You found all 5!",
               "feedbackWrong": "Look carefully and try again!",
-              "backgroundColor": "#E8F5E9"
+              "backgroundColor": "#E8F5E9",
+              "countOnTap": true,
+              "successVO": "5 tigers!"
             }
           },
           {
@@ -1510,24 +1473,19 @@
               "sfxFail": "audio/sfx/try_again.mp3"
             },
             "templateData": {
-              "question": "Tap all the dolphins!",
+              "question": "Tap 6 dolphins!",
               "questionAudio": "audio/u02/a011_question.mp3",
               "correctCount": 6,
               "objects": [
                 {
-                  "sprite": "sprites/objects/octopus.png",
-                  "isTappable": false,
-                  "id": "octopus_d0"
+                  "sprite": "sprites/objects/dolphin.png",
+                  "isTappable": true,
+                  "id": "dolphin_0"
                 },
                 {
                   "sprite": "sprites/objects/dolphin.png",
                   "isTappable": true,
                   "id": "dolphin_1"
-                },
-                {
-                  "sprite": "sprites/objects/dolphin.png",
-                  "isTappable": true,
-                  "id": "dolphin_5"
                 },
                 {
                   "sprite": "sprites/objects/dolphin.png",
@@ -1542,32 +1500,20 @@
                 {
                   "sprite": "sprites/objects/dolphin.png",
                   "isTappable": true,
-                  "id": "dolphin_0"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "isTappable": false,
-                  "id": "octopus_d2"
+                  "id": "dolphin_4"
                 },
                 {
                   "sprite": "sprites/objects/dolphin.png",
                   "isTappable": true,
-                  "id": "dolphin_4"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "isTappable": false,
-                  "id": "octopus_d1"
+                  "id": "dolphin_5"
                 }
               ],
-              "distractors": [
-                "octopus_d0",
-                "octopus_d2",
-                "octopus_d1"
-              ],
+              "distractors": [],
               "feedbackCorrect": "You found all 6!",
               "feedbackWrong": "Look carefully and try again!",
-              "backgroundColor": "#E8F5E9"
+              "backgroundColor": "#E8F5E9",
+              "countOnTap": true,
+              "successVO": "6 dolphins!"
             }
           },
           {
@@ -1637,49 +1583,24 @@
               "sfxFail": "audio/sfx/try_again.mp3"
             },
             "templateData": {
-              "question": "Tap all the octopuss!",
+              "question": "Tap 7 octopuses!",
               "questionAudio": "audio/u02/a012_question.mp3",
               "correctCount": 7,
               "objects": [
                 {
                   "sprite": "sprites/objects/octopus.png",
                   "isTappable": true,
+                  "id": "octopus_0"
+                },
+                {
+                  "sprite": "sprites/objects/octopus.png",
+                  "isTappable": true,
                   "id": "octopus_1"
                 },
                 {
-                  "sprite": "sprites/objects/zebra.png",
-                  "isTappable": false,
-                  "id": "zebra_d1"
-                },
-                {
                   "sprite": "sprites/objects/octopus.png",
                   "isTappable": true,
-                  "id": "octopus_6"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "isTappable": false,
-                  "id": "zebra_d2"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "isTappable": false,
-                  "id": "zebra_d0"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "isTappable": true,
-                  "id": "octopus_5"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "isTappable": true,
-                  "id": "octopus_4"
-                },
-                {
-                  "sprite": "sprites/objects/octopus.png",
-                  "isTappable": true,
-                  "id": "octopus_0"
+                  "id": "octopus_2"
                 },
                 {
                   "sprite": "sprites/objects/octopus.png",
@@ -1689,17 +1610,25 @@
                 {
                   "sprite": "sprites/objects/octopus.png",
                   "isTappable": true,
-                  "id": "octopus_2"
+                  "id": "octopus_4"
+                },
+                {
+                  "sprite": "sprites/objects/octopus.png",
+                  "isTappable": true,
+                  "id": "octopus_5"
+                },
+                {
+                  "sprite": "sprites/objects/octopus.png",
+                  "isTappable": true,
+                  "id": "octopus_6"
                 }
               ],
-              "distractors": [
-                "zebra_d1",
-                "zebra_d2",
-                "zebra_d0"
-              ],
+              "distractors": [],
               "feedbackCorrect": "You found all 7!",
               "feedbackWrong": "Look carefully and try again!",
-              "backgroundColor": "#E8F5E9"
+              "backgroundColor": "#E8F5E9",
+              "countOnTap": true,
+              "successVO": "7 octopuses!"
             }
           },
           {
@@ -1773,7 +1702,7 @@
               "sfxFail": "audio/sfx/try_again.mp3"
             },
             "templateData": {
-              "question": "Tap all the zebras!",
+              "question": "Tap 8 zebras!",
               "questionAudio": "audio/u02/a013_question.mp3",
               "correctCount": 8,
               "objects": [
@@ -1785,7 +1714,27 @@
                 {
                   "sprite": "sprites/objects/zebra.png",
                   "isTappable": true,
+                  "id": "zebra_1"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "isTappable": true,
+                  "id": "zebra_2"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "isTappable": true,
                   "id": "zebra_3"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "isTappable": true,
+                  "id": "zebra_4"
+                },
+                {
+                  "sprite": "sprites/objects/zebra.png",
+                  "isTappable": true,
+                  "id": "zebra_5"
                 },
                 {
                   "sprite": "sprites/objects/zebra.png",
@@ -1796,57 +1745,14 @@
                   "sprite": "sprites/objects/zebra.png",
                   "isTappable": true,
                   "id": "zebra_7"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "isTappable": true,
-                  "id": "zebra_1"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "isTappable": true,
-                  "id": "zebra_4"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "isTappable": false,
-                  "id": "tiger_d3"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "isTappable": false,
-                  "id": "tiger_d0"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "isTappable": false,
-                  "id": "tiger_d1"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "isTappable": false,
-                  "id": "tiger_d2"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "isTappable": true,
-                  "id": "zebra_2"
-                },
-                {
-                  "sprite": "sprites/objects/zebra.png",
-                  "isTappable": true,
-                  "id": "zebra_5"
                 }
               ],
-              "distractors": [
-                "tiger_d3",
-                "tiger_d0",
-                "tiger_d1",
-                "tiger_d2"
-              ],
+              "distractors": [],
               "feedbackCorrect": "You found all 8!",
               "feedbackWrong": "Look carefully and try again!",
-              "backgroundColor": "#E8F5E9"
+              "backgroundColor": "#E8F5E9",
+              "countOnTap": true,
+              "successVO": "8 zebras!"
             }
           },
           {
@@ -1924,30 +1830,10 @@
               "sfxFail": "audio/sfx/try_again.mp3"
             },
             "templateData": {
-              "question": "Tap all the tigers!",
+              "question": "Tap 9 tigers!",
               "questionAudio": "audio/u02/a014_question.mp3",
               "correctCount": 9,
               "objects": [
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "isTappable": true,
-                  "id": "tiger_4"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "isTappable": false,
-                  "id": "parrot_d0"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "isTappable": false,
-                  "id": "parrot_d1"
-                },
-                {
-                  "sprite": "sprites/objects/tiger.png",
-                  "isTappable": true,
-                  "id": "tiger_8"
-                },
                 {
                   "sprite": "sprites/objects/tiger.png",
                   "isTappable": true,
@@ -1956,7 +1842,7 @@
                 {
                   "sprite": "sprites/objects/tiger.png",
                   "isTappable": true,
-                  "id": "tiger_6"
+                  "id": "tiger_1"
                 },
                 {
                   "sprite": "sprites/objects/tiger.png",
@@ -1966,12 +1852,12 @@
                 {
                   "sprite": "sprites/objects/tiger.png",
                   "isTappable": true,
-                  "id": "tiger_1"
+                  "id": "tiger_3"
                 },
                 {
-                  "sprite": "sprites/objects/parrot.png",
-                  "isTappable": false,
-                  "id": "parrot_d3"
+                  "sprite": "sprites/objects/tiger.png",
+                  "isTappable": true,
+                  "id": "tiger_4"
                 },
                 {
                   "sprite": "sprites/objects/tiger.png",
@@ -1981,28 +1867,25 @@
                 {
                   "sprite": "sprites/objects/tiger.png",
                   "isTappable": true,
+                  "id": "tiger_6"
+                },
+                {
+                  "sprite": "sprites/objects/tiger.png",
+                  "isTappable": true,
                   "id": "tiger_7"
                 },
                 {
                   "sprite": "sprites/objects/tiger.png",
                   "isTappable": true,
-                  "id": "tiger_3"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "isTappable": false,
-                  "id": "parrot_d2"
+                  "id": "tiger_8"
                 }
               ],
-              "distractors": [
-                "parrot_d0",
-                "parrot_d1",
-                "parrot_d3",
-                "parrot_d2"
-              ],
+              "distractors": [],
               "feedbackCorrect": "You found all 9!",
               "feedbackWrong": "Look carefully and try again!",
-              "backgroundColor": "#E8F5E9"
+              "backgroundColor": "#E8F5E9",
+              "countOnTap": true,
+              "successVO": "9 tigers!"
             }
           },
           {
@@ -2084,14 +1967,19 @@
               "sfxFail": "audio/sfx/try_again.mp3"
             },
             "templateData": {
-              "question": "Tap all the parrots!",
+              "question": "Tap 10 parrots!",
               "questionAudio": "audio/u02/a015_question.mp3",
               "correctCount": 10,
               "objects": [
                 {
                   "sprite": "sprites/objects/parrot.png",
                   "isTappable": true,
-                  "id": "parrot_4"
+                  "id": "parrot_0"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "isTappable": true,
+                  "id": "parrot_1"
                 },
                 {
                   "sprite": "sprites/objects/parrot.png",
@@ -2101,37 +1989,12 @@
                 {
                   "sprite": "sprites/objects/parrot.png",
                   "isTappable": true,
-                  "id": "parrot_8"
-                },
-                {
-                  "sprite": "sprites/objects/fish.png",
-                  "isTappable": false,
-                  "id": "fish_d2"
-                },
-                {
-                  "sprite": "sprites/objects/fish.png",
-                  "isTappable": false,
-                  "id": "fish_d3"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "isTappable": true,
                   "id": "parrot_3"
                 },
                 {
                   "sprite": "sprites/objects/parrot.png",
                   "isTappable": true,
-                  "id": "parrot_7"
-                },
-                {
-                  "sprite": "sprites/objects/fish.png",
-                  "isTappable": false,
-                  "id": "fish_d0"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "isTappable": true,
-                  "id": "parrot_0"
+                  "id": "parrot_4"
                 },
                 {
                   "sprite": "sprites/objects/parrot.png",
@@ -2139,41 +2002,32 @@
                   "id": "parrot_5"
                 },
                 {
-                  "sprite": "sprites/objects/fish.png",
-                  "isTappable": false,
-                  "id": "fish_d4"
-                },
-                {
-                  "sprite": "sprites/objects/parrot.png",
-                  "isTappable": true,
-                  "id": "parrot_9"
-                },
-                {
                   "sprite": "sprites/objects/parrot.png",
                   "isTappable": true,
                   "id": "parrot_6"
                 },
                 {
-                  "sprite": "sprites/objects/fish.png",
-                  "isTappable": false,
-                  "id": "fish_d1"
+                  "sprite": "sprites/objects/parrot.png",
+                  "isTappable": true,
+                  "id": "parrot_7"
                 },
                 {
                   "sprite": "sprites/objects/parrot.png",
                   "isTappable": true,
-                  "id": "parrot_1"
+                  "id": "parrot_8"
+                },
+                {
+                  "sprite": "sprites/objects/parrot.png",
+                  "isTappable": true,
+                  "id": "parrot_9"
                 }
               ],
-              "distractors": [
-                "fish_d2",
-                "fish_d3",
-                "fish_d0",
-                "fish_d4",
-                "fish_d1"
-              ],
+              "distractors": [],
               "feedbackCorrect": "You found all 10!",
               "feedbackWrong": "Look carefully and try again!",
-              "backgroundColor": "#E8F5E9"
+              "backgroundColor": "#E8F5E9",
+              "countOnTap": true,
+              "successVO": "10 parrots!"
             }
           },
           {

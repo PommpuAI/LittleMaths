@@ -127,6 +127,13 @@ public class VoiceGuide : MonoBehaviour {
         if (!string.IsNullOrWhiteSpace(text)) Enqueue(text);
     }
 
+    /// <summary>Speaks a bare number ("1", "2", …) using the num_N fragment clips.
+    /// Interrupts any current speech so rapid taps always voice the latest count.</summary>
+    public void SpeakNumber(int n) {
+        StopAll();
+        Enqueue(n.ToString());
+    }
+
     public void Stop() => StopAll();
 
     public void PrewarmQuestion(string text) {
@@ -168,8 +175,14 @@ public class VoiceGuide : MonoBehaviour {
     }
 
     private static bool TryGetFragments(string text, out string[] keys) {
+        // Bare number "7" — counting voice-over while tapping objects
+        var m = Regex.Match(text, @"^(\d+)$");
+        if (m.Success) {
+            keys = new[] { "num_" + m.Groups[1].Value };
+            return true;
+        }
         // "5 + 3 = ?"  or  "5 - 3 = ?"
-        var m = Regex.Match(text, @"^(\d+) ([+\-]) (\d+) = \?$");
+        m = Regex.Match(text, @"^(\d+) ([+\-]) (\d+) = \?$");
         if (m.Success) {
             string op = m.Groups[2].Value == "+" ? "sfx_plus" : "sfx_minus";
             keys = new[] { "num_" + m.Groups[1].Value, op, "num_" + m.Groups[3].Value, "sfx_equals" };

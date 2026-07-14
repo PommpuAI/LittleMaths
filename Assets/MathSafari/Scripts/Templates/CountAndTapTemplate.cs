@@ -83,7 +83,12 @@ public class CountAndTapTemplate : BaseTemplate {
         }
 
         if (_selected.Contains(id)) { _selected.Remove(id); card.Deselect(); }
-        else                        { _selected.Add(id);    card.Select();   }
+        else {
+            _selected.Add(id);
+            card.Select();
+            // Intro-style activities count out loud with each tap: "1", "2", "3"…
+            if (_data.countOnTap) VoiceGuide.Instance?.SpeakNumber(_selected.Count);
+        }
     }
 
     protected override string GetVoicePrompt() => _data?.question;
@@ -109,7 +114,15 @@ public class CountAndTapTemplate : BaseTemplate {
         if (correct) {
             if (_feedbackText != null) _feedbackText.text = _data.feedbackCorrect;
             _checkButton.interactable = false;
-            LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
+            // Recap VO ("3 giraffes!") first, then the reward screen 0.3 s after it ends.
+            if (!string.IsNullOrEmpty(_data.successVO) && VoiceGuide.Instance != null) {
+                VoiceGuide.Instance.SpeakQuestion(_data.successVO, () => {
+                    if (this != null && gameObject != null)
+                        LeanTween.delayedCall(gameObject, 0.3f, () => Complete(true));
+                });
+            } else {
+                LeanTween.delayedCall(gameObject, 1.2f, () => Complete(true));
+            }
         } else {
             if (_feedbackText != null) _feedbackText.text = _data.feedbackWrong;
             RecordWrong();
