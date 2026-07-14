@@ -12,11 +12,25 @@ public class MainMenuController : MonoBehaviour {
     [SerializeField] private TMP_Text _activitiesCompletedText;
     [SerializeField] private TMP_Text _starsCollectedText;
 
+    // Full welcome on the first menu visit of the session, shorter nudges after.
+    private static bool _welcomed;
+    private static readonly string[] ReturnPhrases = {
+        "What should we play next?",
+        "Ready for more math fun?",
+        "Let's keep exploring!",
+    };
+
     private IEnumerator Start() {
         _playButton.onClick.AddListener(OnContinuePath);
         if (_topicsButton != null)  _topicsButton.onClick.AddListener(() => Load("Topics"));
         if (_worldsButton != null)  _worldsButton.onClick.AddListener(() => Load("UnitMap"));
         if (_settingsButton != null) _settingsButton.onClick.AddListener(OnSettings);
+
+        string greeting = _welcomed
+            ? ReturnPhrases[Random.Range(0, ReturnPhrases.Length)]
+            : "Welcome to Math Safari!";
+        _welcomed = true;
+        VoiceGuide.Instance?.SpeakQuestion(greeting);
 
         yield return new WaitUntil(() =>
             GameManager.Instance != null && GameManager.Instance.Path.IsBuilt);

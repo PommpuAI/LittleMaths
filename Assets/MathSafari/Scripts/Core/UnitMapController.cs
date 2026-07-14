@@ -14,6 +14,8 @@ public class UnitMapController : MonoBehaviour {
                 GameManager.Instance.Screens.Show("MainMenu"));
         }
 
+        VoiceGuide.Instance?.SpeakQuestion("Pick a world to explore!");
+
         if (!GameManager.Instance.Curriculum.IsLoaded) {
             Debug.LogError("[UnitMapController] Curriculum not loaded!");
             return;

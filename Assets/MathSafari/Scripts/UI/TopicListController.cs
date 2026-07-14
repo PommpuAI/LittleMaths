@@ -40,6 +40,8 @@ public class TopicListController : MonoBehaviour {
         yield return new WaitUntil(() =>
             GameManager.Instance != null && GameManager.Instance.Topics.IsLoaded);
 
+        VoiceGuide.Instance?.SpeakQuestion("Which topic should we explore today?");
+
         var catalog = GameManager.Instance.Topics.Catalog;
         BuildGradeTabs(catalog);
         BuildTopicGrid();

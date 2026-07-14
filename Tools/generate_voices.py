@@ -75,10 +75,20 @@ ENCOURAGE_PHRASES = [
 HINT_PHRASE      = "Here's a clue!"
 TUTORIAL_PHRASE  = "Follow along with me!"
 
+# Screen greetings (MainMenuController, TopicListController, UnitMapController)
+UI_PHRASES = [
+    "Welcome to Math Safari!",
+    "What should we play next?",
+    "Ready for more math fun?",
+    "Let's keep exploring!",
+    "Which topic should we explore today?",
+    "Pick a world to explore!",
+]
+
 ALL_COMMON = (
     CORRECT_PHRASES + WRONG_PHRASES + INACTIVE_PHRASES +
     STREAK_PHRASES + FAST_PHRASES + ENCOURAGE_PHRASES +
-    [HINT_PHRASE, TUTORIAL_PHRASE]
+    UI_PHRASES + [HINT_PHRASE, TUTORIAL_PHRASE]
 )
 
 # ── Fragment definitions ──────────────────────────────────────────────────────
