@@ -276,6 +276,12 @@ def collect_recaps():
                     n    = td.get("targetCount")
                     add(f"{n} {noun}!", f"{n} {_NOUN_TTS.get(noun, noun)}!")
 
+            elif t == "SORT_AND_CLASSIFY":
+                # Bucket name spoken on every correct drop: "Circles!", "Red!"…
+                for bucket in td.get("buckets", []):
+                    if bucket.get("label"):
+                        add(bucket["label"] + "!")
+
             elif t == "SHAPE_INTRO":
                 # Mirrors ShapeIntroTemplate.GetVoicePrompt — spoken per shape page.
                 for shape in td.get("shapes", []):

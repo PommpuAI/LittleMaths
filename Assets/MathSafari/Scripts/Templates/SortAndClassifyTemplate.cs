@@ -108,15 +108,23 @@ public class SortAndClassifyTemplate : BaseTemplate {
         if (itemType == acceptType) {
             var drag = itemGO.GetComponent<DraggableSortItem>();
             if (drag != null) drag.PlaceInto(zone.ItemsContainer != null ? zone.ItemsContainer : zone.transform);
-            
+
             // Correct drop: scale up and down (punch scale)
             LTHelper.PunchScale(zone.gameObject, Vector3.one * 0.15f, 0.3f);
-            
+
             GameManager.Instance.Audio.PlaySFX("audio/sfx/pop.mp3");
             _correctlyPlaced++;
+
+            // Speak the bucket's name on every correct drop: "Circles!", "Red!"…
+            var bucket = _data.buckets.Find(b => b.id == zone.BucketId);
+            string bucketVO = string.IsNullOrEmpty(bucket?.label) ? null : bucket.label + "!";
+
             if (_correctlyPlaced >= _data.items.Count) {
-                VoiceGuide.Instance?.Stop();
-                LeanTween.delayedCall(gameObject, 0.5f, () => Complete(true));
+                // Final drop: bucket VO first, reward screen 0.3 s after it ends.
+                CompleteWithRecap(bucketVO, 0.5f);
+            } else if (bucketVO != null) {
+                // Interrupts the previous label so rapid sorting always voices the latest.
+                VoiceGuide.Instance?.SpeakQuestion(bucketVO);
             }
         } else {
             RecordWrong();
