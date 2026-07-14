@@ -15,7 +15,17 @@ public class ActivityLoader : MonoBehaviour {
             _currentTemplate.OnComplete -= HandleActivityComplete;
             _currentTemplate = null;
         }
-        if (_currentInstance != null) Destroy(_currentInstance);
+        // Exit via the template rather than a raw Destroy: OnExit stops the voice
+        // NOW and marks the template as exited, so its deferred OnDestroy won't
+        // stop the next activity's question VO. (_currentTemplate is already null
+        // here on the reward-screen path — HandleActivityComplete cleared it —
+        // so resolve the template from the instance.)
+        if (_currentInstance != null) {
+            var oldTemplate = _currentInstance.GetComponent<IActivityTemplate>();
+            if (oldTemplate != null) oldTemplate.OnExit();
+            else Destroy(_currentInstance);
+            _currentInstance = null;
+        }
 
         string prefabName = "Template_" + data.templateType;
         GameObject prefab = Resources.Load<GameObject>("Prefabs/Templates/" + prefabName);

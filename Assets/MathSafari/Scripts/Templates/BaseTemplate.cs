@@ -23,6 +23,7 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
 
     protected ActivityData _meta;
     protected int          _wrongAnswers;
+    private   bool         _exited;
 
     private const int HintThreshold = 3;   // wrong answers before hint gesture
 
@@ -64,6 +65,7 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
     }
 
     public virtual void OnExit() {
+        _exited = true;
         InactivityMonitor.Instance?.Unregister();
         HandGestureUI.Instance?.Hide();
         VoiceGuide.Instance?.Stop();
@@ -71,6 +73,10 @@ public abstract class BaseTemplate : MonoBehaviour, IActivityTemplate {
     }
 
     protected virtual void OnDestroy() {
+        // If OnExit already cleaned up, skip: Destroy() defers OnDestroy to end of
+        // frame, by which time the NEXT activity may have started its question VO —
+        // stopping the voice here would silence it.
+        if (_exited) return;
         InactivityMonitor.Instance?.Unregister();
         HandGestureUI.Instance?.Hide();
         VoiceGuide.Instance?.Stop();

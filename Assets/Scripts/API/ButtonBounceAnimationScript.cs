@@ -20,6 +20,11 @@ public class ButtonBounceAnimationScript : MonoBehaviour, IPointerDownHandler, I
     private Button button;
     private bool canClick = true;
 
+    // Drag tracking: a press that turns into a drag (e.g. scrolling a list of
+    // buttons) must not fire onClick when the bounce tween completes.
+    private PointerEventData _pressEvent;
+    private bool _draggedDuringPress;
+
     public UnityEvent OnClickWithoutAnimation;
 
     [SerializeField]
@@ -53,6 +58,8 @@ Debug.LogWarning("Exception in ButtonBounceAnimationScript : " + ex.Message);
 
             if (button.interactable && canClick)
             {
+                _pressEvent = eventData;
+                _draggedDuringPress = false;
                 try
                 {
                     if (button.spriteState.pressedSprite != null)
@@ -82,6 +89,11 @@ Debug.LogWarning("Exception in ButtonBounceAnimationScript : " + ex.Message);
 
     public void OnPointerUp(PointerEventData eventData)
     {
+        // Latch the drag state at release; _pressEvent is cleared so ButtonAction
+        // reads this snapshot instead of an event that may be reused for a new gesture.
+        _draggedDuringPress = eventData.dragging;
+        _pressEvent = null;
+
         if (button == null)
             return;
 
@@ -155,6 +167,17 @@ Debug.LogWarning("Exception in ButtonBounceAnimationScript : " + ex.Message);
         {
             button.image.sprite = UnPressed;
         }
+
+        // If the press became a drag (pointer still down and dragging, or it was
+        // dragging when released), the user was scrolling — swallow the click.
+        bool dragged = _pressEvent != null ? _pressEvent.dragging : _draggedDuringPress;
+        if (dragged)
+        {
+            button.enabled = true;
+            canClick = true;
+            return;
+        }
+
         button.onClick.Invoke();
     }
 
