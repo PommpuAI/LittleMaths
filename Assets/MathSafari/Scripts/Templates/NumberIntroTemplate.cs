@@ -12,19 +12,67 @@ public class NumberIntroTemplate : BaseTemplate {
     [SerializeField] private Transform   _objectsContainer;
     [SerializeField] private GameObject  _objectPrefab;
     [SerializeField] private Button      _continueButton;
+    [SerializeField] private Color       _highlightColor = new Color(1f, 0.82f, 0.2f); // warm gold
 
     private string _numberWord;
     private bool   _completed;
+    private Color  _numberBaseColor;
 
     protected override string GetVoicePrompt() =>
         _numberWord != null ? $"The number {_numberWord}!" : null;
 
-    // Intro is passive — once the number VO finishes, move on by itself after 2 s.
+    // Intro is passive. Sequence once the opening "The number X!" VO finishes:
+    //   1. Reinforce with "This is number X!" for extra engagement.
+    //   2. Pulse + colour-flash the big number while that VO plays so the child's
+    //      eye is drawn to the digit being named.
+    //   3. Auto-advance 2 s after the reinforcement VO ends.
     // The Continue button stays as a skip for impatient fingers.
     protected override void OnQuestionVoiceDone() {
+        string reinforceVO = _numberWord != null ? $"This is number {_numberWord}!" : null;
+
+        if (!string.IsNullOrEmpty(reinforceVO) && VoiceGuide.Instance != null) {
+            StartNumberHighlight();
+            VoiceGuide.Instance.SpeakQuestion(reinforceVO, () => {
+                if (this == null || gameObject == null) return;
+                StopNumberHighlight();
+                AutoAdvance();
+            });
+        } else {
+            AutoAdvance();
+        }
+    }
+
+    private void AutoAdvance() {
         LeanTween.delayedCall(gameObject, 2f, () => {
             if (!_completed) { _completed = true; Complete(true); }
         });
+    }
+
+    // Looping pulse + warm colour flash on the big number, driving attention
+    // while "This is number X!" plays. Cancelled/reset by StopNumberHighlight.
+    private void StartNumberHighlight() {
+        if (_numberText == null) return;
+        var go = _numberText.gameObject;
+        LeanTween.cancel(go);
+        go.transform.localScale = Vector3.one;
+        _numberBaseColor = _numberText.color;
+
+        LeanTween.scale(go, Vector3.one * 1.25f, 0.4f)
+            .setEase(LeanTweenType.easeInOutSine)
+            .setLoopPingPong();
+
+        LeanTween.value(go, c => { if (_numberText != null) _numberText.color = c; },
+                        _numberBaseColor, _highlightColor, 0.4f)
+            .setEase(LeanTweenType.easeInOutSine)
+            .setLoopPingPong();
+    }
+
+    private void StopNumberHighlight() {
+        if (_numberText == null) return;
+        var go = _numberText.gameObject;
+        LeanTween.cancel(go);
+        LeanTween.scale(go, Vector3.one, 0.15f);
+        _numberText.color = _numberBaseColor;
     }
 
     protected override void OnPopulate(JToken data) {

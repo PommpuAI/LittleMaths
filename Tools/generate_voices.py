@@ -205,6 +205,9 @@ def collect_questions():
             nw = td.get("numberWord")
             if nw:
                 questions.add(f"The number {nw}!")
+                # Reinforcement VO played after the opening intro line while the
+                # big digit pulses (see NumberIntroTemplate.OnQuestionVoiceDone).
+                questions.add(f"This is number {nw}!")
 
             for qq in td.get("questions", []):
                 if isinstance(qq, dict):
