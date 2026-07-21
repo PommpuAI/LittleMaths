@@ -607,7 +607,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282815860
+    rgba: 4278939445
   m_fontColor: {r: 0.20784314, g: 0.43529412, b: 0.043137256, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -2147,6 +2147,8 @@ RectTransform:
   - {fileID: 2925571546466707392}
   - {fileID: 4983963303716278868}
   - {fileID: 1589688102772351449}
+  - {fileID: 8813881775376083941}
+  - {fileID: 5331807986976319253}
   - {fileID: 6315858284448420459}
   - {fileID: 8048773499378197842}
   m_Father: {fileID: 8348873794495870662}
@@ -2563,6 +2565,96 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!1001 &5153358873256338686
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8258055584558615004}
+    m_Modifications:
+    - target: {fileID: 329685822267017932, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_Name
+      value: Confetti ground cute (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 550485708474558160, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_BoundingSphereOverride.w
+      value: 1.18664444e+27
+      objectReference: {fileID: 0}
+    - target: {fileID: 550485708474558160, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: NaN
+      objectReference: {fileID: 0}
+    - target: {fileID: 550485708474558160, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_BoundingSphereOverride.y
+      value: 7.3977174e+31
+      objectReference: {fileID: 0}
+    - target: {fileID: 550485708474558160, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 247862930
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 425
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -200
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2146013401178770289, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: lengthInSec
+      value: 4
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+--- !u!4 &5331807986976319253 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+  m_PrefabInstance: {fileID: 5153358873256338686}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &5258527204031096862
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2581,11 +2673,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 931758449130320623, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: lengthInSec
-      value: 2
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1564201578157175634, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_Name
       value: Confetti ground simple
+      objectReference: {fileID: 0}
+    - target: {fileID: 1622942229344722766, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: m_BoundingSphereOverride.w
+      value: NaN
+      objectReference: {fileID: 0}
+    - target: {fileID: 1622942229344722766, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: NaN
+      objectReference: {fileID: 0}
+    - target: {fileID: 1622942229344722766, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: m_BoundingSphereOverride.y
+      value: NaN
+      objectReference: {fileID: 0}
+    - target: {fileID: 1622942229344722766, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: NaN
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalScale.x
@@ -2699,11 +2807,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 931758449130320623, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: lengthInSec
-      value: 2
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1564201578157175634, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_Name
       value: Confetti ground simple (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1622942229344722766, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: m_BoundingSphereOverride.w
+      value: 4.6186397e+27
+      objectReference: {fileID: 0}
+    - target: {fileID: 1622942229344722766, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: 4.5907e-41
+      objectReference: {fileID: 0}
+    - target: {fileID: 1622942229344722766, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: m_BoundingSphereOverride.y
+      value: -1.4018533e+17
+      objectReference: {fileID: 0}
+    - target: {fileID: 1622942229344722766, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 4.5758e-41
       objectReference: {fileID: 0}
     - target: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
       propertyPath: m_LocalScale.x
@@ -2798,4 +2922,94 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 2259792181126625909, guid: 687dda4625d82e9458d5f1c4d9a5cce7, type: 3}
   m_PrefabInstance: {fileID: 8137610757383790375}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8370847334657550350
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 8258055584558615004}
+    m_Modifications:
+    - target: {fileID: 329685822267017932, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_Name
+      value: Confetti ground cute
+      objectReference: {fileID: 0}
+    - target: {fileID: 550485708474558160, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_BoundingSphereOverride.w
+      value: 4.3368087e-19
+      objectReference: {fileID: 0}
+    - target: {fileID: 550485708474558160, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_BoundingSphereOverride.x
+      value: 0.0000000018626451
+      objectReference: {fileID: 0}
+    - target: {fileID: 550485708474558160, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_BoundingSphereOverride.y
+      value: 4.5474735e-13
+      objectReference: {fileID: 0}
+    - target: {fileID: 550485708474558160, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 4.440892e-16
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 300
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -425
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -200
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2146013401178770289, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+      propertyPath: lengthInSec
+      value: 4
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+--- !u!4 &8813881775376083941 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1043158951071138795, guid: 3572452f3f0d73f43aedc50a7ed68212, type: 3}
+  m_PrefabInstance: {fileID: 8370847334657550350}
   m_PrefabAsset: {fileID: 0}
