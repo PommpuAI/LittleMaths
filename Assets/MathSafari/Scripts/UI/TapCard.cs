@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using MathSafari;
 
 public class TapCard : MonoBehaviour, IPointerClickHandler {
     public event System.Action OnTap;
@@ -47,7 +48,8 @@ public class TapCard : MonoBehaviour, IPointerClickHandler {
             _glowRing.sprite = _defaultGlowRingSprite;
             LTHelper.FadeImage(_glowRing, 1f, 0.15f);
         }
-        LTHelper.PunchScale(gameObject, Vector3.one * 0.1f, 0.2f);
+        // Bounce is handled on the physical tap (OnPointerClick) so it fires on
+        // every tap, not only selections — avoids a double punch here.
     }
 
     public void Deselect() {
@@ -90,5 +92,10 @@ public class TapCard : MonoBehaviour, IPointerClickHandler {
 
     public bool IsSelected => _selected;
 
-    public void OnPointerClick(PointerEventData eventData) => OnTap?.Invoke();
+    public void OnPointerClick(PointerEventData eventData) {
+        // Tap feedback: a springy bounce + a light "pop" on every tap.
+        GameManager.Instance?.Audio?.PlayTap();
+        LTHelper.PunchScale(gameObject, Vector3.one * 0.12f, 0.25f);
+        OnTap?.Invoke();
+    }
 }

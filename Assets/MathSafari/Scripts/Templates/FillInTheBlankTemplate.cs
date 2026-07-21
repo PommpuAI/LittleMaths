@@ -75,4 +75,17 @@ public class FillInTheBlankTemplate : BaseTemplate {
             if (_feedbackText != null) _feedbackText.text = "Try again!";
         }
     }
+
+    // Hint after 3 wrong / inactivity: tap the option matching the correct answer.
+    protected override void ShowHint() {
+        if (_data?.options == null || _optionButtons == null) return;
+        for (int i = 0; i < _optionButtons.Length && i < _data.options.Count; i++) {
+            if (int.TryParse(_data.options[i], out int v) && v == _data.correctAnswer) {
+                var btn = _optionButtons[i];
+                if (btn != null && btn.gameObject.activeInHierarchy)
+                    HandGestureUI.Instance?.ShowTap(btn.GetComponent<RectTransform>());
+                return;
+            }
+        }
+    }
 }

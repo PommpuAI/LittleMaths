@@ -139,6 +139,26 @@ public class SortAndClassifyTemplate : BaseTemplate {
             GameManager.Instance.Audio.PlaySFX("audio/sfx/wrong.mp3");
         }
     }
+
+    // Hint after 3 wrong / inactivity: drag an unsorted item into its bucket.
+    protected override void ShowHint() {
+        DraggableSortItem item = null;
+        foreach (Transform t in _itemBank) {
+            var d = t.GetComponent<DraggableSortItem>();
+            if (d != null && d.enabled) { item = d; break; }
+        }
+        if (item == null) return;
+
+        BucketDropZone targetZone = null;
+        foreach (Transform t in _bucketsContainer) {
+            var z = t.GetComponent<BucketDropZone>();
+            if (z != null && z.AcceptType == item.ItemType) { targetZone = z; break; }
+        }
+        if (targetZone == null) return;
+
+        HandGestureUI.Instance?.ShowDrag(
+            item.GetComponent<RectTransform>(), targetZone.GetComponent<RectTransform>());
+    }
 }
 
 public class BucketDropZone : MonoBehaviour, IDropHandler {

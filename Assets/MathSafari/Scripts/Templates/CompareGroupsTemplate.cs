@@ -54,4 +54,13 @@ public class CompareGroupsTemplate : BaseTemplate {
             });
         }
     }
+
+    // Hint after 3 wrong / inactivity: tap the group panel that is the answer.
+    protected override void ShowHint() {
+        if (_data == null) return;
+        var panel = _data.correctAnswer == "A" ? _panelA : _panelB;
+        if (panel == null) return;
+        var rt = panel.GetComponent<RectTransform>();
+        if (rt != null) HandGestureUI.Instance?.ShowTap(rt);
+    }
 }

@@ -89,4 +89,18 @@ public class NumberOrderTemplate : BaseTemplate {
             if (_feedbackText != null) _feedbackText.text = "Find the right order!";
         }
     }
+
+    // Hint after 3 wrong / inactivity: tap the number card that comes next in order.
+    protected override void ShowHint() {
+        if (_sortedOrder == null || _nextSlot >= _sortedOrder.Count) return;
+        string expected = _sortedOrder[_nextSlot].ToString();
+        foreach (var card in _poolCards) {
+            if (card == null || !card.activeSelf) continue;
+            var lbl = card.GetComponentInChildren<TMP_Text>();
+            if (lbl != null && lbl.text == expected) {
+                HandGestureUI.Instance?.ShowTap(card.GetComponent<RectTransform>());
+                return;
+            }
+        }
+    }
 }

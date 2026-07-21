@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using Newtonsoft.Json.Linq;
 using TMPro;
 using UnityEngine;
@@ -14,9 +15,14 @@ public class NumberIntroTemplate : BaseTemplate {
     [SerializeField] private Button      _continueButton;
     [SerializeField] private Color       _highlightColor = new Color(1f, 0.82f, 0.2f); // warm gold
 
+    // Above this count, skip the object-by-object count-along (too long / not
+    // a small-number teaching moment). The reinforcement VO still plays.
+    private const int MaxCountAlong = 10;
+
     private string _numberWord;
     private bool   _completed;
     private Color  _numberBaseColor;
+    private readonly List<GameObject> _objectGOs = new();
 
     protected override string GetVoicePrompt() =>
         _numberWord != null ? $"The number {_numberWord}!" : null;
@@ -25,7 +31,7 @@ public class NumberIntroTemplate : BaseTemplate {
     //   1. Reinforce with "This is number X!" for extra engagement.
     //   2. Pulse + colour-flash the big number while that VO plays so the child's
     //      eye is drawn to the digit being named.
-    //   3. Auto-advance 2 s after the reinforcement VO ends.
+    //   3. Count the objects one-by-one (glow + "one, two, three…"), then advance.
     // The Continue button stays as a skip for impatient fingers.
     protected override void OnQuestionVoiceDone() {
         string reinforceVO = _numberWord != null ? $"This is number {_numberWord}!" : null;
@@ -35,7 +41,7 @@ public class NumberIntroTemplate : BaseTemplate {
             VoiceGuide.Instance.SpeakQuestion(reinforceVO, () => {
                 if (this == null || gameObject == null) return;
                 StopNumberHighlight();
-                AutoAdvance();
+                StartCountAlong();
             });
         } else {
             AutoAdvance();
@@ -46,6 +52,33 @@ public class NumberIntroTemplate : BaseTemplate {
         LeanTween.delayedCall(gameObject, 2f, () => {
             if (!_completed) { _completed = true; Complete(true); }
         });
+    }
+
+    // Count the displayed objects one-by-one: each pops with a "num" VO
+    // ("one", "two", …) so the child associates the digit with the quantity.
+    // Skipped for large counts — those fall back to a plain auto-advance.
+    private void StartCountAlong() {
+        int n = _objectGOs.Count;
+        if (n == 0 || n > MaxCountAlong) { AutoAdvance(); return; }
+
+        const float interval = 0.6f;
+        for (int i = 0; i < n; i++) {
+            int c = i;
+            LeanTween.delayedCall(gameObject, c * interval, () => {
+                GlowObject(_objectGOs[c]);
+                VoiceGuide.Instance?.SpeakNumber(c + 1);
+            });
+        }
+
+        // Advance shortly after the last object is counted.
+        LeanTween.delayedCall(gameObject, n * interval + 0.6f, () => {
+            if (!_completed) { _completed = true; Complete(true); }
+        });
+    }
+
+    private void GlowObject(GameObject go) {
+        if (go == null) return;
+        LTHelper.PunchScale(go, Vector3.one * 0.5f, 0.45f);
     }
 
     // Looping pulse + warm colour flash on the big number, driving attention
@@ -94,6 +127,7 @@ public class NumberIntroTemplate : BaseTemplate {
         });
 
         // Clear any existing children
+        _objectGOs.Clear();
         foreach (Transform child in _objectsContainer) {
             Destroy(child.gameObject);
         }
@@ -120,6 +154,7 @@ public class NumberIntroTemplate : BaseTemplate {
         foreach (var obj in d.objects) {
             var go  = Instantiate(_objectPrefab, _objectsContainer);
             BaseTemplate.EnableInstance(go);
+            _objectGOs.Add(go);
             var img = go.GetComponent<Image>();
             SpriteLoader.Load(obj.sprite, s => { if (img != null) img.sprite = s; });
         }

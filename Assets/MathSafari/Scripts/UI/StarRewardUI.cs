@@ -57,6 +57,11 @@ public class StarRewardUI : MonoBehaviour {
             LeanTween.scale(_panel, Vector3.one, 0.35f).setEase(LeanTweenType.easeOutBack);
         }
 
+        // Pacing for the one-by-one star reveal (shared by stars + confetti timing).
+        const float firstStarDelay = 0.45f;
+        const float starInterval   = 0.4f;
+        int shownStars = _stars != null ? Mathf.Min(_stars.Length, earned) : earned;
+
         if (earned > 0) {
             GameManager.Instance?.Audio.PlayWin();
 
@@ -67,8 +72,9 @@ public class StarRewardUI : MonoBehaviour {
                 }
             }
 
-            // Play confetti after a 1.0 second delay (once all star punch animations finish)
-            LeanTween.delayedCall(_panel != null ? _panel : gameObject, 1.0f, () => {
+            // Confetti bursts right after the last star lands.
+            float confettiDelay = firstStarDelay + shownStars * starInterval + 0.15f;
+            LeanTween.delayedCall(_panel != null ? _panel : gameObject, confettiDelay, () => {
                 if (_confettiParticles != null) {
                     foreach (var ps in _confettiParticles) {
                         if (ps != null) ps.Play();
@@ -88,12 +94,13 @@ public class StarRewardUI : MonoBehaviour {
                 _stars[i].color = new Color(0.35f, 0.35f, 0.35f);
                 _stars[i].transform.localScale = Vector3.one;
             }
-            for (int i = 0; i < _stars.Length && i < earned; i++) {
+            for (int i = 0; i < shownStars; i++) {
                 int c = i;
-                LeanTween.delayedCall(_panel != null ? _panel : gameObject, 0.4f + c * 0.22f, () => {
+                LeanTween.delayedCall(_panel != null ? _panel : gameObject, firstStarDelay + c * starInterval, () => {
                     LTHelper.ColorImage(_stars[c], Color.yellow, 0.18f);
-                    LTHelper.PunchScale(_stars[c].gameObject, Vector3.one * 0.5f, 0.3f);
-                    GameManager.Instance?.Audio.PlayStar();
+                    LTHelper.PunchScale(_stars[c].gameObject, Vector3.one * 0.6f, 0.35f);
+                    // Rising "ding" — each star climbs in pitch for a satisfying build-up.
+                    GameManager.Instance?.Audio.PlayStar(1f + c * 0.18f);
                 });
             }
         }

@@ -103,17 +103,39 @@ namespace MathSafari {
         public void PlayCollect() => PlayResources(SfxCollect);
         public void PlayButton()  => PlayResources(SfxButton);
 
-        private void PlayResources(string resourcePath) {
-            if (_sfxSource == null) return;
+        /// <summary>Star "ding" at a custom pitch — used for the rising count-up on the reward screen.</summary>
+        public void PlayStar(float pitch) => PlayResourcesPitched(SfxStar, pitch, 1f);
+
+        /// <summary>Light, slightly-random "pop" for tapping game objects.</summary>
+        public void PlayTap() => PlayResourcesPitched(SfxCollect, UnityEngine.Random.Range(1.2f, 1.45f), 0.5f);
+
+        private AudioClip GetClip(string resourcePath) {
             if (!_cache.TryGetValue(resourcePath, out var clip)) {
                 clip = Resources.Load<AudioClip>(resourcePath);
                 if (clip == null) {
                     Debug.LogWarning($"[AudioManager] SFX not found: Resources/{resourcePath}");
-                    return;
+                    return null;
                 }
                 _cache[resourcePath] = clip;
             }
-            _sfxSource.PlayOneShot(clip);
+            return clip;
+        }
+
+        private void PlayResources(string resourcePath) {
+            if (_sfxSource == null) return;
+            var clip = GetClip(resourcePath);
+            if (clip != null) _sfxSource.PlayOneShot(clip);
+        }
+
+        // Plays a one-shot at a custom pitch/volume on a throwaway AudioSource so
+        // it doesn't retro-shift other SFX still ringing on the shared source.
+        private void PlayResourcesPitched(string resourcePath, float pitch, float volume) {
+            var clip = GetClip(resourcePath);
+            if (clip == null) return;
+            var src = CreateSource(false);
+            src.pitch = pitch;
+            src.PlayOneShot(clip, volume);
+            Destroy(src, clip.length / Mathf.Max(0.05f, pitch) + 0.2f);
         }
 
         // ── Generic path-based API (used by ActivityLoader, older templates) ──────

@@ -143,4 +143,14 @@ public class QuizMultipleChoiceTemplate : BaseTemplate {
     private void FlashButton(Button btn, Color flashColor) {
         LTHelper.ColorImageFlash(btn.image, flashColor, 0.2f, Color.white, 0.3f);
     }
+
+    // Hint after 3 wrong / inactivity: tap the correct option for the current question.
+    protected override void ShowHint() {
+        if (_data?.questions == null || _qIndex >= _data.questions.Count) return;
+        int correct = _data.questions[_qIndex].correctIndex;
+        if (_optionButtons == null || correct < 0 || correct >= _optionButtons.Length) return;
+        var btn = _optionButtons[correct];
+        if (btn != null && btn.gameObject.activeInHierarchy)
+            HandGestureUI.Instance?.ShowTap(btn.GetComponent<RectTransform>());
+    }
 }

@@ -72,6 +72,26 @@ public class MatchNumberToGroupTemplate : BaseTemplate {
             GameManager.Instance.Audio.PlaySFX("audio/sfx/wrong.mp3");
         }
     }
+
+    // Hint after 3 wrong / inactivity: drag an unmatched number to its group.
+    protected override void ShowHint() {
+        DraggableNumber num = null;
+        foreach (Transform t in _numbersColumn) {
+            var d = t.GetComponent<DraggableNumber>();
+            if (d != null && d.enabled) { num = d; break; }
+        }
+        if (num == null) return;
+
+        GroupDropZone targetZone = null;
+        foreach (Transform t in _groupsColumn) {
+            var z = t.GetComponent<GroupDropZone>();
+            if (z != null && z.ExpectedNumber == num.Number) { targetZone = z; break; }
+        }
+        if (targetZone == null) return;
+
+        HandGestureUI.Instance?.ShowDrag(
+            num.GetComponent<RectTransform>(), targetZone.GetComponent<RectTransform>());
+    }
 }
 
 public class DraggableNumber : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler {
@@ -129,6 +149,7 @@ public class DraggableNumber : MonoBehaviour, IBeginDragHandler, IDragHandler, I
 
 public class GroupDropZone : MonoBehaviour, IDropHandler {
     private int _expectedNumber;
+    public int ExpectedNumber => _expectedNumber;
     private System.Action<int, int, GameObject, GroupDropZone> _onDrop;
 
     public void Setup(int expectedNumber, List<string> sprites, System.Action<int, int, GameObject, GroupDropZone> onDrop) {

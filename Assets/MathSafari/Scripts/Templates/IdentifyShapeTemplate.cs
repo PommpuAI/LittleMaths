@@ -124,6 +124,18 @@ public class IdentifyShapeTemplate : BaseTemplate {
         }
     }
 
+    // Hint after 3 wrong / inactivity: tap the first correct shape not yet selected.
+    protected override void ShowHint() {
+        if (_data?.shapesToShow == null) return;
+        for (int i = 0; i < _data.shapesToShow.Count && i < _cards.Count; i++) {
+            if (_data.shapesToShow[i].isTarget && !_selectedIndices.Contains(i)) {
+                var card = _cards[i];
+                if (card != null) HandGestureUI.Instance?.ShowTap(card.GetComponent<RectTransform>());
+                return;
+            }
+        }
+    }
+
     protected override int CalculateStars(bool allCorrect) {
         if (!allCorrect) return 0;
         int max = _meta != null ? _meta.starsAvailable : 3;

@@ -143,6 +143,18 @@ public class NumberLineTemplate : BaseTemplate {
         }
     }
 
+    // Hint after 3 wrong / inactivity: point at the button that moves the hopper
+    // toward the answer, or the Check button once it has landed on it.
+    protected override void ShowHint() {
+        if (_data == null) return;
+        Button target = null;
+        if      (_currentPos < _data.correctAnswer) target = _forwardBtn;
+        else if (_currentPos > _data.correctAnswer) target = _backBtn;
+        else                                        target = _checkBtn;
+        if (target != null && target.gameObject.activeInHierarchy)
+            HandGestureUI.Instance?.ShowTap(target.GetComponent<RectTransform>());
+    }
+
     private void UpdatePaths() {
         foreach (var p in _spawnedPaths) {
             if (p != null) Destroy(p);

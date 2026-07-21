@@ -140,6 +140,19 @@ public class AdditionVisualTemplate : BaseTemplate {
         }
     }
 
+    // Hint after 3 wrong / inactivity: tap the answer button matching correctAnswer.
+    protected override void ShowHint() {
+        if (_data?.options == null || _answerButtons == null) return;
+        for (int i = 0; i < _answerButtons.Length && i < _data.options.Count; i++) {
+            if (int.TryParse(_data.options[i], out int v) && v == _data.correctAnswer) {
+                var btn = _answerButtons[i];
+                if (btn != null && btn.gameObject.activeInHierarchy)
+                    HandGestureUI.Instance?.ShowTap(btn.GetComponent<RectTransform>());
+                return;
+            }
+        }
+    }
+
     private void AnimateMerge() {
         if (_mergeTarget == null) return;
 
