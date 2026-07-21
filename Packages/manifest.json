@@ -1,5 +1,11 @@
 {
   "dependencies": {
+    "com.google.external-dependency-manager": "https://github.com/googlesamples/unity-jar-resolver.git?path=upm",
+    "com.google.android.appbundle": "https://github.com/google/play-unity-plugins.git?path=GooglePlayPlugins/com.google.android.appbundle",
+    "com.google.play.common": "https://github.com/google/play-unity-plugins.git?path=GooglePlayPlugins/com.google.play.common",
+    "com.google.play.core": "https://github.com/google/play-unity-plugins.git?path=GooglePlayPlugins/com.google.play.core",
+    "com.google.play.review": "https://github.com/google/play-unity-plugins.git?path=GooglePlayPlugins/com.google.play.review",
+    "com.unity.mobile.notifications": "2.3.2",
     "com.unity.2d.sprite": "1.0.0",
     "com.unity.collab-proxy": "2.12.4",
     "com.unity.feature.development": "1.0.2",

@@ -19,6 +19,7 @@ namespace MathSafari {
         void Awake() {
             if (Instance != null) { Destroy(gameObject); return; }
             Instance = this;
+            RatingPrompt.CountLaunch();
             InitManagers();
         }
 
@@ -33,6 +34,7 @@ namespace MathSafari {
             Voice      = GetOrAdd<VoiceGuide>();
             Inactivity = GetOrAdd<InactivityMonitor>();
             Tutorial   = GetOrAdd<TutorialManager>();
+            GetOrAdd<NotificationReminder>();
 
             // HandGestureUI needs its own Canvas — create it separately
             if (FindFirstObjectByType<HandGestureUI>() == null) {

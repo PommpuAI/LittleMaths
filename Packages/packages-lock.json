@@ -1,5 +1,48 @@
 {
   "dependencies": {
+    "com.google.android.appbundle": {
+      "version": "https://github.com/google/play-unity-plugins.git?path=GooglePlayPlugins/com.google.android.appbundle",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "44826dae71af5266669e5d5c775ee44aa0eae518"
+    },
+    "com.google.external-dependency-manager": {
+      "version": "https://github.com/googlesamples/unity-jar-resolver.git?path=upm",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "32c34224fd3f34c813c97c69508d2a3930105dc7"
+    },
+    "com.google.play.common": {
+      "version": "https://github.com/google/play-unity-plugins.git?path=GooglePlayPlugins/com.google.play.common",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.google.android.appbundle": "1.9.0"
+      },
+      "hash": "44826dae71af5266669e5d5c775ee44aa0eae518"
+    },
+    "com.google.play.core": {
+      "version": "https://github.com/google/play-unity-plugins.git?path=GooglePlayPlugins/com.google.play.core",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.google.android.appbundle": "1.9.0",
+        "com.google.external-dependency-manager": "1.2.172"
+      },
+      "hash": "44826dae71af5266669e5d5c775ee44aa0eae518"
+    },
+    "com.google.play.review": {
+      "version": "https://github.com/google/play-unity-plugins.git?path=GooglePlayPlugins/com.google.play.review",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {
+        "com.google.play.common": "1.8.1",
+        "com.google.play.core": "1.8.1"
+      },
+      "hash": "44826dae71af5266669e5d5c775ee44aa0eae518"
+    },
     "com.unity.2d.sprite": {
       "version": "1.0.0",
       "depth": 0,
@@ -93,6 +136,15 @@
       "depth": 2,
       "source": "registry",
       "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.mobile.notifications": {
+      "version": "2.3.2",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.modules.androidjni": "1.0.0"
+      },
       "url": "https://packages.unity.com"
     },
     "com.unity.multiplayer.center": {

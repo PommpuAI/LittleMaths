@@ -35,6 +35,11 @@ public class MainMenuController : MonoBehaviour {
         yield return new WaitUntil(() =>
             GameManager.Instance != null && GameManager.Instance.Path.IsBuilt);
         RefreshPathProgress();
+
+        // Native store-rating popup on the second app launch — a few seconds in,
+        // so the welcome VO and menu land first.
+        yield return new WaitForSeconds(3f);
+        RatingPrompt.MaybeRequest(this);
     }
 
     private void RefreshPathProgress() {
