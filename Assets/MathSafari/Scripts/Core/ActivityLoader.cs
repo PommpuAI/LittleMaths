@@ -10,6 +10,40 @@ public class ActivityLoader : MonoBehaviour {
 
     public void SetTemplateParent(Transform parent) => _templateParent = parent;
 
+#if TRAILER_CAPTURE
+    private GameObject _showcaseInstance;
+
+    // Trailer-only: mount a template purely for display — populate it but do NOT
+    // subscribe to OnComplete, so intro templates that auto-finish never trigger
+    // the reward screen or the auto-advance flow. Lets the showcase step through
+    // every template cleanly.
+    public void ShowcaseMount(ActivityData data) {
+        if (_showcaseInstance != null) {
+            var old = _showcaseInstance.GetComponent<IActivityTemplate>();
+            if (old != null) old.OnExit(); else Destroy(_showcaseInstance);
+            _showcaseInstance = null;
+        }
+
+        string prefabName = "Template_" + data.templateType;
+        var prefab = Resources.Load<GameObject>("Prefabs/Templates/" + prefabName);
+        if (prefab == null) { Debug.LogError($"[Showcase] Prefab not found: {prefabName}"); return; }
+
+        _showcaseInstance = Instantiate(prefab, _templateParent);
+        var t = _showcaseInstance.GetComponent<IActivityTemplate>();
+        if (t == null) { Debug.LogError($"[Showcase] No IActivityTemplate on {prefabName}"); return; }
+
+        JToken td = (data.extraFields != null && data.extraFields.ContainsKey("templateData"))
+            ? data.extraFields["templateData"] : null;
+        t.Populate(td, data);   // no OnComplete subscription — display only
+        RefreshHUD();
+
+        if (data.audio != null) {
+            GameManager.Instance.Audio.PlayNarration(data.audio.narration);
+            GameManager.Instance.Audio.PlayMusic(data.audio.bgMusic);
+        }
+    }
+#endif
+
     public void LoadActivity(ActivityData data) {
         if (_currentTemplate != null) {
             _currentTemplate.OnComplete -= HandleActivityComplete;

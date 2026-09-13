@@ -14,6 +14,7 @@ public class GameScreenController : MonoBehaviour {
 
         gm.Loader.SetTemplateParent(_templateParent);
 
+#if !TRAILER_CAPTURE
         var current = gm.Curriculum.CurrentActivity;
         if (current == null) {
             Debug.LogError("[GameScreen] No activity selected — returning to menu.");
@@ -22,5 +23,8 @@ public class GameScreenController : MonoBehaviour {
             return;
         }
         gm.Loader.LoadActivity(current);
+#endif
+        // Trailer capture: the showcase driver mounts templates itself, so no
+        // auto-load here (which would subscribe OnComplete and start rewards).
     }
 }

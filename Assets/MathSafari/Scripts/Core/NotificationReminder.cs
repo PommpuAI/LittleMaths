@@ -35,7 +35,11 @@ namespace MathSafari {
         };
 
         private void Start() {
+#if !TRAILER_CAPTURE
+            // Skipped in trailer-capture builds so the iOS permission prompt
+            // never appears over the recorded footage.
             RequestPermission();
+#endif
             Reschedule();
         }
 
