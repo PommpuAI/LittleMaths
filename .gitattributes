@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+TrailerCapture/**/*.wav filter=lfs diff=lfs merge=lfs -text
+TrailerCapture/*.mp4 filter=lfs diff=lfs merge=lfs -text
+TrailerCapture/*.wav filter=lfs diff=lfs merge=lfs -text
+TrailerCapture/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
